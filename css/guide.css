@@ -6,6 +6,7 @@
 }
 
 .guide-layout { display: grid; grid-template-columns: 220px 1fr; gap: 36px; align-items: start; padding-bottom: 72px; }
+.guide-layout > * { min-width: 0; }
 @media (max-width: 860px) { .guide-layout { grid-template-columns: 1fr; } }
 
 .guide-toc {

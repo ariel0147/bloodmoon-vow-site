@@ -1,0 +1,2181 @@
+{
+  "items": [
+    {
+      "id": "wpn_warrior_1",
+      "name": "Iron Longsword",
+      "slot": "weapon",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "atk": 8
+      },
+      "buyPrice": 120
+    },
+    {
+      "id": "wpn_warrior_2",
+      "name": "Knight Blade",
+      "slot": "weapon",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 6,
+      "baseStats": {
+        "atk": 16
+      },
+      "buyPrice": 600
+    },
+    {
+      "id": "wpn_mage_1",
+      "name": "Ashwood Staff",
+      "slot": "weapon",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "atk": 8
+      },
+      "buyPrice": 120
+    },
+    {
+      "id": "wpn_mage_2",
+      "name": "Moonlit Staff",
+      "slot": "weapon",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 6,
+      "baseStats": {
+        "atk": 16
+      },
+      "buyPrice": 600
+    },
+    {
+      "id": "wpn_archer_1",
+      "name": "Hunter Bow",
+      "slot": "weapon",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "atk": 8
+      },
+      "buyPrice": 120
+    },
+    {
+      "id": "wpn_archer_2",
+      "name": "Ranger Longbow",
+      "slot": "weapon",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 6,
+      "baseStats": {
+        "atk": 16
+      },
+      "buyPrice": 600
+    },
+    {
+      "id": "wpn_assassin_1",
+      "name": "Twin Daggers",
+      "slot": "weapon",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "atk": 8
+      },
+      "buyPrice": 120
+    },
+    {
+      "id": "wpn_assassin_2",
+      "name": "Shadow Fangs",
+      "slot": "weapon",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 6,
+      "baseStats": {
+        "atk": 16
+      },
+      "buyPrice": 600
+    },
+    {
+      "id": "shield_1",
+      "name": "Oak Shield",
+      "slot": "shield",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 8
+      },
+      "buyPrice": 100
+    },
+    {
+      "id": "shield_2",
+      "name": "Azure Kite Shield",
+      "slot": "shield",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 6,
+      "baseStats": {
+        "def": 16
+      },
+      "buyPrice": 500
+    },
+    {
+      "id": "orb_1",
+      "name": "Glass Orb",
+      "slot": "shield",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "atk": 4,
+        "mp": 30
+      },
+      "buyPrice": 100
+    },
+    {
+      "id": "orb_2",
+      "name": "Star Orb",
+      "slot": "shield",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 6,
+      "baseStats": {
+        "atk": 8,
+        "mp": 60
+      },
+      "buyPrice": 500
+    },
+    {
+      "id": "helm_1",
+      "name": "Leather Helm",
+      "slot": "helm",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 3
+      },
+      "buyPrice": 60
+    },
+    {
+      "id": "helm_2",
+      "name": "Azure Helm",
+      "slot": "helm",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 6,
+      "baseStats": {
+        "def": 6
+      },
+      "buyPrice": 300
+    },
+    {
+      "id": "armor_1",
+      "name": "Leather Armor",
+      "slot": "armor",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 6,
+        "hp": 20
+      },
+      "buyPrice": 150
+    },
+    {
+      "id": "armor_2",
+      "name": "Azure Armor",
+      "slot": "armor",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 6,
+      "baseStats": {
+        "def": 12,
+        "hp": 40
+      },
+      "buyPrice": 700
+    },
+    {
+      "id": "gloves_1",
+      "name": "Leather Gloves",
+      "slot": "gloves",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 2
+      },
+      "buyPrice": 50
+    },
+    {
+      "id": "gloves_2",
+      "name": "Azure Gloves",
+      "slot": "gloves",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 6,
+      "baseStats": {
+        "def": 4
+      },
+      "buyPrice": 250
+    },
+    {
+      "id": "pants_1",
+      "name": "Leather Greaves",
+      "slot": "pants",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 4
+      },
+      "buyPrice": 80
+    },
+    {
+      "id": "pants_2",
+      "name": "Azure Greaves",
+      "slot": "pants",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 6,
+      "baseStats": {
+        "def": 8
+      },
+      "buyPrice": 400
+    },
+    {
+      "id": "boots_1",
+      "name": "Leather Boots",
+      "slot": "boots",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 2
+      },
+      "buyPrice": 50
+    },
+    {
+      "id": "helm_warrior_1",
+      "name": "Steel Knight Helm",
+      "slot": "helm",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 3
+      },
+      "buyPrice": 60
+    },
+    {
+      "id": "armor_warrior_1",
+      "name": "Steel Knight Plate",
+      "slot": "armor",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 6,
+        "hp": 20
+      },
+      "buyPrice": 150
+    },
+    {
+      "id": "gloves_warrior_1",
+      "name": "Steel Knight Gauntlets",
+      "slot": "gloves",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 2
+      },
+      "buyPrice": 50
+    },
+    {
+      "id": "pants_warrior_1",
+      "name": "Steel Knight Greaves",
+      "slot": "pants",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 4
+      },
+      "buyPrice": 80
+    },
+    {
+      "id": "boots_warrior_1",
+      "name": "Steel Knight Boots",
+      "slot": "boots",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 2
+      },
+      "buyPrice": 50
+    },
+    {
+      "id": "helm_mage_1",
+      "name": "Apprentice Circlet",
+      "slot": "helm",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 3
+      },
+      "buyPrice": 60
+    },
+    {
+      "id": "armor_mage_1",
+      "name": "Apprentice Robe",
+      "slot": "armor",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 6,
+        "hp": 20
+      },
+      "buyPrice": 150
+    },
+    {
+      "id": "gloves_mage_1",
+      "name": "Apprentice Gloves",
+      "slot": "gloves",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 2
+      },
+      "buyPrice": 50
+    },
+    {
+      "id": "pants_mage_1",
+      "name": "Apprentice Leggings",
+      "slot": "pants",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 4
+      },
+      "buyPrice": 80
+    },
+    {
+      "id": "boots_mage_1",
+      "name": "Apprentice Boots",
+      "slot": "boots",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 2
+      },
+      "buyPrice": 50
+    },
+    {
+      "id": "helm_archer_1",
+      "name": "Ranger Hood",
+      "slot": "helm",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 3
+      },
+      "buyPrice": 60
+    },
+    {
+      "id": "armor_archer_1",
+      "name": "Ranger Jerkin",
+      "slot": "armor",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 6,
+        "hp": 20
+      },
+      "buyPrice": 150
+    },
+    {
+      "id": "gloves_archer_1",
+      "name": "Ranger Bracers",
+      "slot": "gloves",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 2
+      },
+      "buyPrice": 50
+    },
+    {
+      "id": "pants_archer_1",
+      "name": "Ranger Leggings",
+      "slot": "pants",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 4
+      },
+      "buyPrice": 80
+    },
+    {
+      "id": "boots_archer_1",
+      "name": "Ranger Boots",
+      "slot": "boots",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 2
+      },
+      "buyPrice": 50
+    },
+    {
+      "id": "helm_assassin_1",
+      "name": "Shadow Hood",
+      "slot": "helm",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 3
+      },
+      "buyPrice": 60
+    },
+    {
+      "id": "armor_assassin_1",
+      "name": "Shadow Vest",
+      "slot": "armor",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 6,
+        "hp": 20
+      },
+      "buyPrice": 150
+    },
+    {
+      "id": "gloves_assassin_1",
+      "name": "Shadow Gloves",
+      "slot": "gloves",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 2
+      },
+      "buyPrice": 50
+    },
+    {
+      "id": "pants_assassin_1",
+      "name": "Shadow Pants",
+      "slot": "pants",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 4
+      },
+      "buyPrice": 80
+    },
+    {
+      "id": "boots_assassin_1",
+      "name": "Shadow Boots",
+      "slot": "boots",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 1,
+      "baseStats": {
+        "def": 2
+      },
+      "buyPrice": 50
+    },
+    {
+      "id": "boots_2",
+      "name": "Azure Boots",
+      "slot": "boots",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 6,
+      "baseStats": {
+        "def": 4
+      },
+      "buyPrice": 250
+    },
+    {
+      "id": "ring_1",
+      "name": "Ring of Vigor",
+      "slot": "ring",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 5,
+      "baseStats": {
+        "hp": 30
+      },
+      "buyPrice": 400
+    },
+    {
+      "id": "wpn_warrior_3",
+      "name": "Knight's Greatsword",
+      "slot": "weapon",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 15,
+      "baseStats": {
+        "atk": 30
+      },
+      "buyPrice": 1800
+    },
+    {
+      "id": "wpn_mage_3",
+      "name": "Knight's Staff",
+      "slot": "weapon",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 15,
+      "baseStats": {
+        "atk": 30
+      },
+      "buyPrice": 1800
+    },
+    {
+      "id": "wpn_archer_3",
+      "name": "Knight's Longbow",
+      "slot": "weapon",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 15,
+      "baseStats": {
+        "atk": 30
+      },
+      "buyPrice": 1800
+    },
+    {
+      "id": "wpn_assassin_3",
+      "name": "Knight's Daggers",
+      "slot": "weapon",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 15,
+      "baseStats": {
+        "atk": 30
+      },
+      "buyPrice": 1800
+    },
+    {
+      "id": "shield_3",
+      "name": "Knight's Kite Shield",
+      "slot": "shield",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 15,
+      "baseStats": {
+        "def": 30
+      },
+      "buyPrice": 1500
+    },
+    {
+      "id": "orb_3",
+      "name": "Knight's Orb",
+      "slot": "shield",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 15,
+      "baseStats": {
+        "atk": 15,
+        "mp": 114
+      },
+      "buyPrice": 1500
+    },
+    {
+      "id": "helm_3",
+      "name": "Knight's Helm",
+      "slot": "helm",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 15,
+      "baseStats": {
+        "def": 11
+      },
+      "buyPrice": 900
+    },
+    {
+      "id": "armor_3",
+      "name": "Knight's Armor",
+      "slot": "armor",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 15,
+      "baseStats": {
+        "def": 23,
+        "hp": 76
+      },
+      "buyPrice": 2100
+    },
+    {
+      "id": "gloves_3",
+      "name": "Knight's Gloves",
+      "slot": "gloves",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 15,
+      "baseStats": {
+        "def": 8
+      },
+      "buyPrice": 750
+    },
+    {
+      "id": "pants_3",
+      "name": "Knight's Greaves",
+      "slot": "pants",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 15,
+      "baseStats": {
+        "def": 15
+      },
+      "buyPrice": 1200
+    },
+    {
+      "id": "boots_3",
+      "name": "Knight's Boots",
+      "slot": "boots",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 15,
+      "baseStats": {
+        "def": 8
+      },
+      "buyPrice": 750
+    },
+    {
+      "id": "wpn_warrior_4",
+      "name": "Runed Greatsword",
+      "slot": "weapon",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "atk": 54
+      },
+      "buyPrice": 4800
+    },
+    {
+      "id": "wpn_mage_4",
+      "name": "Runed Staff",
+      "slot": "weapon",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "atk": 54
+      },
+      "buyPrice": 4800
+    },
+    {
+      "id": "wpn_archer_4",
+      "name": "Runed Longbow",
+      "slot": "weapon",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "atk": 54
+      },
+      "buyPrice": 4800
+    },
+    {
+      "id": "wpn_assassin_4",
+      "name": "Runed Daggers",
+      "slot": "weapon",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "atk": 54
+      },
+      "buyPrice": 4800
+    },
+    {
+      "id": "shield_4",
+      "name": "Runed Kite Shield",
+      "slot": "shield",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "def": 54
+      },
+      "buyPrice": 4000
+    },
+    {
+      "id": "orb_4",
+      "name": "Runed Orb",
+      "slot": "shield",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "atk": 27,
+        "mp": 204
+      },
+      "buyPrice": 4000
+    },
+    {
+      "id": "wpn_warrior_5",
+      "name": "Crimson Greatsword",
+      "slot": "weapon",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 50,
+      "baseStats": {
+        "atk": 90
+      },
+      "buyPrice": 12000
+    },
+    {
+      "id": "wpn_mage_5",
+      "name": "Crimson Staff",
+      "slot": "weapon",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 50,
+      "baseStats": {
+        "atk": 90
+      },
+      "buyPrice": 12000
+    },
+    {
+      "id": "wpn_archer_5",
+      "name": "Crimson Longbow",
+      "slot": "weapon",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 50,
+      "baseStats": {
+        "atk": 90
+      },
+      "buyPrice": 12000
+    },
+    {
+      "id": "wpn_assassin_5",
+      "name": "Crimson Daggers",
+      "slot": "weapon",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 50,
+      "baseStats": {
+        "atk": 90
+      },
+      "buyPrice": 12000
+    },
+    {
+      "id": "shield_5",
+      "name": "Crimson Kite Shield",
+      "slot": "shield",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 50,
+      "baseStats": {
+        "def": 90
+      },
+      "buyPrice": 10000
+    },
+    {
+      "id": "orb_5",
+      "name": "Crimson Orb",
+      "slot": "shield",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 50,
+      "baseStats": {
+        "atk": 45,
+        "mp": 336
+      },
+      "buyPrice": 10000
+    },
+    {
+      "id": "helm_5",
+      "name": "Crimson Helm",
+      "slot": "helm",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 50,
+      "baseStats": {
+        "def": 34
+      },
+      "buyPrice": 6000
+    },
+    {
+      "id": "armor_5",
+      "name": "Crimson Armor",
+      "slot": "armor",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 50,
+      "baseStats": {
+        "def": 67,
+        "hp": 224
+      },
+      "buyPrice": 14000
+    },
+    {
+      "id": "gloves_5",
+      "name": "Crimson Gloves",
+      "slot": "gloves",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 50,
+      "baseStats": {
+        "def": 22
+      },
+      "buyPrice": 5000
+    },
+    {
+      "id": "pants_5",
+      "name": "Crimson Greaves",
+      "slot": "pants",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 50,
+      "baseStats": {
+        "def": 45
+      },
+      "buyPrice": 8000
+    },
+    {
+      "id": "boots_5",
+      "name": "Crimson Boots",
+      "slot": "boots",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 50,
+      "baseStats": {
+        "def": 22
+      },
+      "buyPrice": 5000
+    },
+    {
+      "id": "wpn_warrior_6",
+      "name": "Citadel Greatsword",
+      "slot": "weapon",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "atk": 139
+      },
+      "buyPrice": 27000
+    },
+    {
+      "id": "wpn_mage_6",
+      "name": "Citadel Staff",
+      "slot": "weapon",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "atk": 139
+      },
+      "buyPrice": 27000
+    },
+    {
+      "id": "wpn_archer_6",
+      "name": "Citadel Longbow",
+      "slot": "weapon",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "atk": 139
+      },
+      "buyPrice": 27000
+    },
+    {
+      "id": "wpn_assassin_6",
+      "name": "Citadel Daggers",
+      "slot": "weapon",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "atk": 139
+      },
+      "buyPrice": 27000
+    },
+    {
+      "id": "shield_6",
+      "name": "Citadel Kite Shield",
+      "slot": "shield",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "def": 139
+      },
+      "buyPrice": 22500
+    },
+    {
+      "id": "orb_6",
+      "name": "Citadel Orb",
+      "slot": "shield",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "atk": 70,
+        "mp": 522
+      },
+      "buyPrice": 22500
+    },
+    {
+      "id": "wpn_warrior_7",
+      "name": "Abyssal Greatsword",
+      "slot": "weapon",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 100,
+      "baseStats": {
+        "atk": 200
+      },
+      "buyPrice": 54000
+    },
+    {
+      "id": "wpn_mage_7",
+      "name": "Abyssal Staff",
+      "slot": "weapon",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 100,
+      "baseStats": {
+        "atk": 200
+      },
+      "buyPrice": 54000
+    },
+    {
+      "id": "wpn_archer_7",
+      "name": "Abyssal Longbow",
+      "slot": "weapon",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 100,
+      "baseStats": {
+        "atk": 200
+      },
+      "buyPrice": 54000
+    },
+    {
+      "id": "wpn_assassin_7",
+      "name": "Abyssal Daggers",
+      "slot": "weapon",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 100,
+      "baseStats": {
+        "atk": 200
+      },
+      "buyPrice": 54000
+    },
+    {
+      "id": "shield_7",
+      "name": "Abyssal Kite Shield",
+      "slot": "shield",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 100,
+      "baseStats": {
+        "def": 200
+      },
+      "buyPrice": 45000
+    },
+    {
+      "id": "orb_7",
+      "name": "Abyssal Orb",
+      "slot": "shield",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 100,
+      "baseStats": {
+        "atk": 100,
+        "mp": 750
+      },
+      "buyPrice": 45000
+    },
+    {
+      "id": "helm_7",
+      "name": "Abyssal Helm",
+      "slot": "helm",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 100,
+      "baseStats": {
+        "def": 75
+      },
+      "buyPrice": 27000
+    },
+    {
+      "id": "armor_7",
+      "name": "Abyssal Armor",
+      "slot": "armor",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 100,
+      "baseStats": {
+        "def": 150,
+        "hp": 500
+      },
+      "buyPrice": 63000
+    },
+    {
+      "id": "gloves_7",
+      "name": "Abyssal Gloves",
+      "slot": "gloves",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 100,
+      "baseStats": {
+        "def": 50
+      },
+      "buyPrice": 22500
+    },
+    {
+      "id": "pants_7",
+      "name": "Abyssal Greaves",
+      "slot": "pants",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 100,
+      "baseStats": {
+        "def": 100
+      },
+      "buyPrice": 36000
+    },
+    {
+      "id": "boots_7",
+      "name": "Abyssal Boots",
+      "slot": "boots",
+      "classIds": [
+        "warrior",
+        "mage",
+        "archer",
+        "assassin"
+      ],
+      "levelReq": 100,
+      "baseStats": {
+        "def": 50
+      },
+      "buyPrice": 22500
+    },
+    {
+      "id": "wpn_warrior_8",
+      "name": "Voidforged Greatsword",
+      "slot": "weapon",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "atk": 272
+      },
+      "buyPrice": 97200
+    },
+    {
+      "id": "wpn_mage_8",
+      "name": "Voidcaller Staff",
+      "slot": "weapon",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "atk": 272
+      },
+      "buyPrice": 97200
+    },
+    {
+      "id": "wpn_archer_8",
+      "name": "Riftwind Longbow",
+      "slot": "weapon",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "atk": 272
+      },
+      "buyPrice": 97200
+    },
+    {
+      "id": "wpn_assassin_8",
+      "name": "Voidshade Daggers",
+      "slot": "weapon",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "atk": 272
+      },
+      "buyPrice": 97200
+    },
+    {
+      "id": "shield_8",
+      "name": "Voidforged Bulwark",
+      "slot": "shield",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "def": 272
+      },
+      "buyPrice": 81000
+    },
+    {
+      "id": "orb_8",
+      "name": "Voidcaller Orb",
+      "slot": "shield",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "atk": 136,
+        "mp": 1020
+      },
+      "buyPrice": 81000
+    },
+    {
+      "id": "helm_warrior_2",
+      "name": "Runeguard Helm",
+      "slot": "helm",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "def": 20
+      },
+      "buyPrice": 2400
+    },
+    {
+      "id": "armor_warrior_2",
+      "name": "Runeguard Plate",
+      "slot": "armor",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "def": 41,
+        "hp": 136
+      },
+      "buyPrice": 5600
+    },
+    {
+      "id": "gloves_warrior_2",
+      "name": "Runeguard Gauntlets",
+      "slot": "gloves",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "def": 14
+      },
+      "buyPrice": 2000
+    },
+    {
+      "id": "pants_warrior_2",
+      "name": "Runeguard Greaves",
+      "slot": "pants",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "def": 27
+      },
+      "buyPrice": 3200
+    },
+    {
+      "id": "boots_warrior_2",
+      "name": "Runeguard Sabatons",
+      "slot": "boots",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "def": 14
+      },
+      "buyPrice": 2000
+    },
+    {
+      "id": "helm_mage_2",
+      "name": "Runeweaver Circlet",
+      "slot": "helm",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "def": 20
+      },
+      "buyPrice": 2400
+    },
+    {
+      "id": "armor_mage_2",
+      "name": "Runeweaver Robe",
+      "slot": "armor",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "def": 41,
+        "hp": 136
+      },
+      "buyPrice": 5600
+    },
+    {
+      "id": "gloves_mage_2",
+      "name": "Runeweaver Wraps",
+      "slot": "gloves",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "def": 14
+      },
+      "buyPrice": 2000
+    },
+    {
+      "id": "pants_mage_2",
+      "name": "Runeweaver Leggings",
+      "slot": "pants",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "def": 27
+      },
+      "buyPrice": 3200
+    },
+    {
+      "id": "boots_mage_2",
+      "name": "Runeweaver Slippers",
+      "slot": "boots",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "def": 14
+      },
+      "buyPrice": 2000
+    },
+    {
+      "id": "helm_archer_2",
+      "name": "Wildstalker Hood",
+      "slot": "helm",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "def": 20
+      },
+      "buyPrice": 2400
+    },
+    {
+      "id": "armor_archer_2",
+      "name": "Wildstalker Jerkin",
+      "slot": "armor",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "def": 41,
+        "hp": 136
+      },
+      "buyPrice": 5600
+    },
+    {
+      "id": "gloves_archer_2",
+      "name": "Wildstalker Bracers",
+      "slot": "gloves",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "def": 14
+      },
+      "buyPrice": 2000
+    },
+    {
+      "id": "pants_archer_2",
+      "name": "Wildstalker Leggings",
+      "slot": "pants",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "def": 27
+      },
+      "buyPrice": 3200
+    },
+    {
+      "id": "boots_archer_2",
+      "name": "Wildstalker Boots",
+      "slot": "boots",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "def": 14
+      },
+      "buyPrice": 2000
+    },
+    {
+      "id": "helm_assassin_2",
+      "name": "Nightblade Mask",
+      "slot": "helm",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "def": 20
+      },
+      "buyPrice": 2400
+    },
+    {
+      "id": "armor_assassin_2",
+      "name": "Nightblade Vest",
+      "slot": "armor",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "def": 41,
+        "hp": 136
+      },
+      "buyPrice": 5600
+    },
+    {
+      "id": "gloves_assassin_2",
+      "name": "Nightblade Grips",
+      "slot": "gloves",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "def": 14
+      },
+      "buyPrice": 2000
+    },
+    {
+      "id": "pants_assassin_2",
+      "name": "Nightblade Pants",
+      "slot": "pants",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "def": 27
+      },
+      "buyPrice": 3200
+    },
+    {
+      "id": "boots_assassin_2",
+      "name": "Nightblade Treads",
+      "slot": "boots",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 30,
+      "baseStats": {
+        "def": 14
+      },
+      "buyPrice": 2000
+    },
+    {
+      "id": "helm_warrior_3",
+      "name": "Warden Greathelm",
+      "slot": "helm",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "def": 52
+      },
+      "buyPrice": 13500
+    },
+    {
+      "id": "armor_warrior_3",
+      "name": "Warden Plate",
+      "slot": "armor",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "def": 104,
+        "hp": 348
+      },
+      "buyPrice": 31500
+    },
+    {
+      "id": "gloves_warrior_3",
+      "name": "Warden Gauntlets",
+      "slot": "gloves",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "def": 35
+      },
+      "buyPrice": 11250
+    },
+    {
+      "id": "pants_warrior_3",
+      "name": "Warden Greaves",
+      "slot": "pants",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "def": 70
+      },
+      "buyPrice": 18000
+    },
+    {
+      "id": "boots_warrior_3",
+      "name": "Warden Sabatons",
+      "slot": "boots",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "def": 35
+      },
+      "buyPrice": 11250
+    },
+    {
+      "id": "helm_mage_3",
+      "name": "Starcaller Circlet",
+      "slot": "helm",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "def": 52
+      },
+      "buyPrice": 13500
+    },
+    {
+      "id": "armor_mage_3",
+      "name": "Starcaller Robe",
+      "slot": "armor",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "def": 104,
+        "hp": 348
+      },
+      "buyPrice": 31500
+    },
+    {
+      "id": "gloves_mage_3",
+      "name": "Starcaller Gloves",
+      "slot": "gloves",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "def": 35
+      },
+      "buyPrice": 11250
+    },
+    {
+      "id": "pants_mage_3",
+      "name": "Starcaller Leggings",
+      "slot": "pants",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "def": 70
+      },
+      "buyPrice": 18000
+    },
+    {
+      "id": "boots_mage_3",
+      "name": "Starcaller Boots",
+      "slot": "boots",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "def": 35
+      },
+      "buyPrice": 11250
+    },
+    {
+      "id": "helm_archer_3",
+      "name": "Stormwind Hood",
+      "slot": "helm",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "def": 52
+      },
+      "buyPrice": 13500
+    },
+    {
+      "id": "armor_archer_3",
+      "name": "Stormwind Jerkin",
+      "slot": "armor",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "def": 104,
+        "hp": 348
+      },
+      "buyPrice": 31500
+    },
+    {
+      "id": "gloves_archer_3",
+      "name": "Stormwind Bracers",
+      "slot": "gloves",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "def": 35
+      },
+      "buyPrice": 11250
+    },
+    {
+      "id": "pants_archer_3",
+      "name": "Stormwind Leggings",
+      "slot": "pants",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "def": 70
+      },
+      "buyPrice": 18000
+    },
+    {
+      "id": "boots_archer_3",
+      "name": "Stormwind Boots",
+      "slot": "boots",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "def": 35
+      },
+      "buyPrice": 11250
+    },
+    {
+      "id": "helm_assassin_3",
+      "name": "Duskreaver Hood",
+      "slot": "helm",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "def": 52
+      },
+      "buyPrice": 13500
+    },
+    {
+      "id": "armor_assassin_3",
+      "name": "Duskreaver Vest",
+      "slot": "armor",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "def": 104,
+        "hp": 348
+      },
+      "buyPrice": 31500
+    },
+    {
+      "id": "gloves_assassin_3",
+      "name": "Duskreaver Gloves",
+      "slot": "gloves",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "def": 35
+      },
+      "buyPrice": 11250
+    },
+    {
+      "id": "pants_assassin_3",
+      "name": "Duskreaver Pants",
+      "slot": "pants",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "def": 70
+      },
+      "buyPrice": 18000
+    },
+    {
+      "id": "boots_assassin_3",
+      "name": "Duskreaver Boots",
+      "slot": "boots",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 75,
+      "baseStats": {
+        "def": 35
+      },
+      "buyPrice": 11250
+    },
+    {
+      "id": "helm_warrior_4",
+      "name": "Voidforged Helm",
+      "slot": "helm",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "def": 102
+      },
+      "buyPrice": 48600
+    },
+    {
+      "id": "armor_warrior_4",
+      "name": "Voidforged Plate",
+      "slot": "armor",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "def": 204,
+        "hp": 680
+      },
+      "buyPrice": 113400
+    },
+    {
+      "id": "gloves_warrior_4",
+      "name": "Voidforged Gauntlets",
+      "slot": "gloves",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "def": 68
+      },
+      "buyPrice": 40500
+    },
+    {
+      "id": "pants_warrior_4",
+      "name": "Voidforged Greaves",
+      "slot": "pants",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "def": 136
+      },
+      "buyPrice": 64800
+    },
+    {
+      "id": "boots_warrior_4",
+      "name": "Voidforged Sabatons",
+      "slot": "boots",
+      "classIds": [
+        "warrior"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "def": 68
+      },
+      "buyPrice": 40500
+    },
+    {
+      "id": "helm_mage_4",
+      "name": "Voidcaller Crown",
+      "slot": "helm",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "def": 102
+      },
+      "buyPrice": 48600
+    },
+    {
+      "id": "armor_mage_4",
+      "name": "Voidcaller Robe",
+      "slot": "armor",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "def": 204,
+        "hp": 680
+      },
+      "buyPrice": 113400
+    },
+    {
+      "id": "gloves_mage_4",
+      "name": "Voidcaller Gloves",
+      "slot": "gloves",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "def": 68
+      },
+      "buyPrice": 40500
+    },
+    {
+      "id": "pants_mage_4",
+      "name": "Voidcaller Leggings",
+      "slot": "pants",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "def": 136
+      },
+      "buyPrice": 64800
+    },
+    {
+      "id": "boots_mage_4",
+      "name": "Voidcaller Boots",
+      "slot": "boots",
+      "classIds": [
+        "mage"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "def": 68
+      },
+      "buyPrice": 40500
+    },
+    {
+      "id": "helm_archer_4",
+      "name": "Riftwind Hood",
+      "slot": "helm",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "def": 102
+      },
+      "buyPrice": 48600
+    },
+    {
+      "id": "armor_archer_4",
+      "name": "Riftwind Jerkin",
+      "slot": "armor",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "def": 204,
+        "hp": 680
+      },
+      "buyPrice": 113400
+    },
+    {
+      "id": "gloves_archer_4",
+      "name": "Riftwind Bracers",
+      "slot": "gloves",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "def": 68
+      },
+      "buyPrice": 40500
+    },
+    {
+      "id": "pants_archer_4",
+      "name": "Riftwind Leggings",
+      "slot": "pants",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "def": 136
+      },
+      "buyPrice": 64800
+    },
+    {
+      "id": "boots_archer_4",
+      "name": "Riftwind Boots",
+      "slot": "boots",
+      "classIds": [
+        "archer"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "def": 68
+      },
+      "buyPrice": 40500
+    },
+    {
+      "id": "helm_assassin_4",
+      "name": "Voidshade Cowl",
+      "slot": "helm",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "def": 102
+      },
+      "buyPrice": 48600
+    },
+    {
+      "id": "armor_assassin_4",
+      "name": "Voidshade Vest",
+      "slot": "armor",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "def": 204,
+        "hp": 680
+      },
+      "buyPrice": 113400
+    },
+    {
+      "id": "gloves_assassin_4",
+      "name": "Voidshade Gloves",
+      "slot": "gloves",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "def": 68
+      },
+      "buyPrice": 40500
+    },
+    {
+      "id": "pants_assassin_4",
+      "name": "Voidshade Pants",
+      "slot": "pants",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "def": 136
+      },
+      "buyPrice": 64800
+    },
+    {
+      "id": "boots_assassin_4",
+      "name": "Voidshade Boots",
+      "slot": "boots",
+      "classIds": [
+        "assassin"
+      ],
+      "levelReq": 125,
+      "baseStats": {
+        "def": 68
+      },
+      "buyPrice": 40500
+    }
+  ],
+  "gearTiers": [
+    {
+      "tier": 1,
+      "minLevel": 1
+    },
+    {
+      "tier": 2,
+      "minLevel": 30
+    },
+    {
+      "tier": 3,
+      "minLevel": 75
+    },
+    {
+      "tier": 4,
+      "minLevel": 125
+    }
+  ],
+  "rarities": {
+    "common": {
+      "mult": 1,
+      "options": 0
+    },
+    "rare": {
+      "mult": 1.15,
+      "options": 1
+    },
+    "epic": {
+      "mult": 1.35,
+      "options": 2
+    },
+    "legendary": {
+      "mult": 1.6,
+      "options": 3
+    }
+  },
+  "optionPool": [
+    {
+      "stat": "STR",
+      "min": 1,
+      "max": 5
+    },
+    {
+      "stat": "DEF",
+      "min": 1,
+      "max": 5
+    },
+    {
+      "stat": "AGI",
+      "min": 1,
+      "max": 5
+    },
+    {
+      "stat": "INT",
+      "min": 1,
+      "max": 5
+    },
+    {
+      "stat": "hp",
+      "min": 10,
+      "max": 40
+    },
+    {
+      "stat": "critPct",
+      "min": 1,
+      "max": 3
+    }
+  ]
+}

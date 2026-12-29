@@ -1,0 +1,26 @@
+{
+  "categories": [
+    "ascension",
+    "slayer",
+    "bosses",
+    "exploration",
+    "forge",
+    "collection"
+  ],
+  "tiers": [
+    "bronze",
+    "silver",
+    "gold",
+    "azure",
+    "legend"
+  ],
+  "total": 103,
+  "byCategory": {
+    "ascension": 18,
+    "slayer": 23,
+    "bosses": 12,
+    "exploration": 8,
+    "forge": 22,
+    "collection": 20
+  }
+}

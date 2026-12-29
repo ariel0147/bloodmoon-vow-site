@@ -1,0 +1,292 @@
+{
+  "pets": [
+    {
+      "id": "pet_moonfang",
+      "name": {
+        "en": "Moonfang",
+        "he": "ניב-ירח"
+      },
+      "lean": {
+        "en": "Offense",
+        "he": "התקפה"
+      },
+      "tier": 2,
+      "forms": [
+        {
+          "form": 1,
+          "stats": {
+            "atkPct": 2,
+            "defPct": 0,
+            "hpPct": 0,
+            "critPct": 0,
+            "goldPct": 0,
+            "dropPct": 0,
+            "lootRadius": 0
+          },
+          "ability": {
+            "kind": "strike",
+            "cooldownMs": 8000,
+            "range": 6,
+            "damageMult": 0.5,
+            "defBuff": 0,
+            "buffMs": 0,
+            "effect": null,
+            "effectMs": 0,
+            "effectPower": 0
+          },
+          "evolveCost": [
+            {
+              "itemId": "shard_starlit",
+              "qty": 20
+            }
+          ]
+        },
+        {
+          "form": 2,
+          "stats": {
+            "atkPct": 3,
+            "defPct": 0,
+            "hpPct": 0,
+            "critPct": 1,
+            "goldPct": 0,
+            "dropPct": 0,
+            "lootRadius": 0
+          },
+          "ability": {
+            "kind": "strike",
+            "cooldownMs": 7000,
+            "range": 6,
+            "damageMult": 0.7,
+            "defBuff": 0,
+            "buffMs": 0,
+            "effect": "slow",
+            "effectMs": 2000,
+            "effectPower": 0.2
+          },
+          "evolveCost": [
+            {
+              "itemId": "core_voidbound",
+              "qty": 8
+            }
+          ]
+        },
+        {
+          "form": 3,
+          "stats": {
+            "atkPct": 5,
+            "defPct": 0,
+            "hpPct": 0,
+            "critPct": 2,
+            "goldPct": 0,
+            "dropPct": 0,
+            "lootRadius": 0
+          },
+          "ability": {
+            "kind": "strike",
+            "cooldownMs": 6000,
+            "range": 6,
+            "damageMult": 0.9,
+            "defBuff": 0,
+            "buffMs": 0,
+            "effect": "slow",
+            "effectMs": 2500,
+            "effectPower": 0.3
+          },
+          "evolveCost": null
+        }
+      ]
+    },
+    {
+      "id": "pet_ashwing",
+      "name": {
+        "en": "Ashwing",
+        "he": "כנף-אפר"
+      },
+      "lean": {
+        "en": "Defense",
+        "he": "הגנה"
+      },
+      "tier": 3,
+      "forms": [
+        {
+          "form": 1,
+          "stats": {
+            "atkPct": 0,
+            "defPct": 3,
+            "hpPct": 2,
+            "critPct": 0,
+            "goldPct": 0,
+            "dropPct": 0,
+            "lootRadius": 0
+          },
+          "ability": {
+            "kind": "ward",
+            "cooldownMs": 20000,
+            "range": 0,
+            "damageMult": 0,
+            "defBuff": 0.15,
+            "buffMs": 4000,
+            "effect": null,
+            "effectMs": 0,
+            "effectPower": 0
+          },
+          "evolveCost": [
+            {
+              "itemId": "shard_starlit",
+              "qty": 30
+            }
+          ]
+        },
+        {
+          "form": 2,
+          "stats": {
+            "atkPct": 0,
+            "defPct": 5,
+            "hpPct": 4,
+            "critPct": 0,
+            "goldPct": 0,
+            "dropPct": 0,
+            "lootRadius": 0
+          },
+          "ability": {
+            "kind": "ward",
+            "cooldownMs": 16000,
+            "range": 2.5,
+            "damageMult": 0,
+            "defBuff": 0.2,
+            "buffMs": 5000,
+            "effect": "slow",
+            "effectMs": 2000,
+            "effectPower": 0.3
+          },
+          "evolveCost": [
+            {
+              "itemId": "core_voidbound",
+              "qty": 12
+            }
+          ]
+        },
+        {
+          "form": 3,
+          "stats": {
+            "atkPct": 0,
+            "defPct": 7,
+            "hpPct": 6,
+            "critPct": 0,
+            "goldPct": 0,
+            "dropPct": 0,
+            "lootRadius": 0
+          },
+          "ability": {
+            "kind": "ward",
+            "cooldownMs": 15000,
+            "range": 3,
+            "damageMult": 0,
+            "defBuff": 0.25,
+            "buffMs": 6000,
+            "effect": "stun",
+            "effectMs": 1000,
+            "effectPower": 0
+          },
+          "evolveCost": null
+        }
+      ]
+    },
+    {
+      "id": "pet_nyxscale",
+      "name": {
+        "en": "Nyxscale",
+        "he": "קשקשת-ליל"
+      },
+      "lean": {
+        "en": "Offense",
+        "he": "התקפה"
+      },
+      "tier": 4,
+      "forms": [
+        {
+          "form": 1,
+          "stats": {
+            "atkPct": 3,
+            "defPct": 0,
+            "hpPct": 0,
+            "critPct": 1,
+            "goldPct": 0,
+            "dropPct": 0,
+            "lootRadius": 0
+          },
+          "ability": {
+            "kind": "strike",
+            "cooldownMs": 7000,
+            "range": 6,
+            "damageMult": 0.7,
+            "defBuff": 0,
+            "buffMs": 0,
+            "effect": null,
+            "effectMs": 0,
+            "effectPower": 0
+          },
+          "evolveCost": [
+            {
+              "itemId": "shard_starlit",
+              "qty": 50
+            }
+          ]
+        },
+        {
+          "form": 2,
+          "stats": {
+            "atkPct": 5,
+            "defPct": 0,
+            "hpPct": 0,
+            "critPct": 2,
+            "goldPct": 0,
+            "dropPct": 0,
+            "lootRadius": 0
+          },
+          "ability": {
+            "kind": "strike",
+            "cooldownMs": 6500,
+            "range": 6,
+            "damageMult": 0.9,
+            "defBuff": 0,
+            "buffMs": 0,
+            "effect": "bleed",
+            "effectMs": 3000,
+            "effectPower": 0.1
+          },
+          "evolveCost": [
+            {
+              "itemId": "core_voidbound",
+              "qty": 25
+            }
+          ]
+        },
+        {
+          "form": 3,
+          "stats": {
+            "atkPct": 7,
+            "defPct": 0,
+            "hpPct": 0,
+            "critPct": 2,
+            "goldPct": 0,
+            "dropPct": 0,
+            "lootRadius": 0
+          },
+          "ability": {
+            "kind": "strike",
+            "cooldownMs": 6000,
+            "range": 6,
+            "damageMult": 1,
+            "defBuff": 0,
+            "buffMs": 0,
+            "effect": "bleed",
+            "effectMs": 4000,
+            "effectPower": 0.1
+          },
+          "evolveCost": null
+        }
+      ]
+    }
+  ]
+}

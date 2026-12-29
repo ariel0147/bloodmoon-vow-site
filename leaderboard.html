@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leaderboards — Bloodmoon Vow</title>
+<meta name="description" content="Bloodmoon Vow leaderboards by level, resets and zone — opening once the game can report player data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Frank+Ruhl+Libre:wght@600;700&family=Inter:wght@400;500;600;700&family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .page-head { padding: 48px 0 20px; text-align: center; }
+  .lb-tabs { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-bottom: 22px; }
+  .lb-tab { padding: 8px 16px; border: 1px solid rgba(201,162,74,0.4); border-radius: 999px; background: none; color: var(--text-dim); cursor: pointer; font-size: 0.85rem; }
+  .lb-tab.active { background: var(--gold); color: #1a1406; border-color: var(--gold); }
+  .lb-search { display: block; margin: 0 auto 22px; max-width: 320px; width: 100%; padding: 10px 14px; border-radius: 6px; border: 1px solid rgba(201,162,74,0.35); background: var(--bg-panel); color: var(--text); }
+  .lb-empty { text-align: center; max-width: 560px; margin: 10px auto 0; padding: 48px 28px; }
+  .lb-empty h3 { margin: 0 0 10px; color: var(--gold-bright); }
+  .lb-empty p { color: var(--text-dim); margin: 0 0 8px; }
+  tr.top1 td:first-child, tr.top2 td:first-child, tr.top3 td:first-child { font-weight: 800; }
+  tr.top1 { background: rgba(240,180,60,0.1); }
+  tr.top2 { background: rgba(200,204,214,0.08); }
+  tr.top3 { background: rgba(213,110,70,0.08); }
+</style>
+</head>
+<body>
+<div id="site-nav" data-page="leaderboard"></div>
+
+<section class="page-head">
+  <div class="wrap">
+    <h2 class="glow-sub" data-i18n="nav.leaderboard"></h2>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="lb-tabs" id="lbTabs"></div>
+    <input class="lb-search" id="lbSearch" type="search" data-i18n-ph="search.leaderboardPlaceholder">
+    <div id="lbBody"></div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+
+<script src="js/i18n.js"></script>
+<script src="js/common.js"></script>
+<script src="js/nav.js"></script>
+<script>
+(async function () {
+  const data = await BVCommon.fetchJSON('data/leaderboard.json');
+  const tabs = [
+    { id: 'overall', label: { en: 'Overall', he: 'כללי' } },
+    { id: 'warrior', label: { en: 'Warrior', he: 'לוחם' } },
+    { id: 'mage', label: { en: 'Mage', he: 'קוסמת' } },
+    { id: 'archer', label: { en: 'Archer', he: 'קשתית' } },
+    { id: 'assassin', label: { en: 'Assassin', he: 'מתנקש' } },
+  ];
+  let active = 'overall';
+
+  function rowsFor(tab) {
+    return tab === 'overall' ? data.overall : (data.byClass[tab] || []);
+  }
+
+  function renderTabs(lang) {
+    const el = document.getElementById('lbTabs');
+    el.innerHTML = '';
+    tabs.forEach((t) => {
+      const btn = document.createElement('button');
+      btn.className = 'lb-tab' + (t.id === active ? ' active' : '');
+      btn.textContent = BVCommon.pick(t.label, lang);
+      btn.addEventListener('click', () => { active = t.id; renderAll(); });
+      el.appendChild(btn);
+    });
+  }
+
+  function renderBody(lang) {
+    const body = document.getElementById('lbBody');
+    const rows = rowsFor(active);
+    if (!data.enabled || rows.length === 0) {
+      body.innerHTML = `<div class="frame lb-empty">
+        <div class="frame-corner tl"></div><div class="frame-corner tr"></div>
+        <div class="frame-corner bl"></div><div class="frame-corner br"></div>
+        <h3>${lang === 'he' ? 'הטבלאות ייפתחו בקרוב' : 'Leaderboards open soon'}</h3>
+        <p>${lang === 'he'
+          ? 'המשחק שומר כרגע רק על המכשיר שלך — אין עדיין שרת שמדווח נתוני שחקנים. ברגע שזה ישתנה, הטבלה הזו תתמלא.'
+          : 'The game currently saves only to your own device — there is no server reporting player data yet. Once that changes, this table will fill in.'}</p>
+      </div>`;
+      return;
+    }
+    const q = (document.getElementById('lbSearch').value || '').toLowerCase();
+    const filtered = rows.filter((r) => r.name.toLowerCase().includes(q));
+    const table = document.createElement('table');
+    table.innerHTML = `<thead><tr>
+      <th>#</th><th>${lang === 'he' ? 'שם' : 'Player'}</th>
+      <th>${lang === 'he' ? 'דמות' : 'Class'}</th>
+      <th>${lang === 'he' ? 'רמה' : 'Level'}</th>
+      <th>${lang === 'he' ? 'ריסטים' : 'Resets'}</th>
+      <th>${lang === 'he' ? 'אזור' : 'Zone'}</th>
+    </tr></thead><tbody></tbody>`;
+    const tbody = table.querySelector('tbody');
+    filtered.forEach((r, i) => {
+      const tr = document.createElement('tr');
+      if (i === 0) tr.className = 'top1'; else if (i === 1) tr.className = 'top2'; else if (i === 2) tr.className = 'top3';
+      [i + 1, r.name, r.class, r.level, r.resets, r.zone].forEach((val) => {
+        const td = document.createElement('td');
+        td.textContent = val;
+        tr.appendChild(td);
+      });
+      tbody.appendChild(tr);
+    });
+    body.innerHTML = '';
+    const wrap = document.createElement('div');
+    wrap.className = 'table-scroll frame';
+    wrap.appendChild(table);
+    body.appendChild(wrap);
+  }
+
+  function renderAll() {
+    const lang = BVI18n.getLang();
+    renderTabs(lang);
+    renderBody(lang);
+    window.BVI18n.applyStrings(document.body);
+  }
+
+  document.getElementById('lbSearch').addEventListener('input', () => renderBody(BVI18n.getLang()));
+  renderAll();
+  document.addEventListener('bv:langchange', renderAll);
+})();
+</script>
+</body>
+</html>

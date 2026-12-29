@@ -1,0 +1,75 @@
+{
+  "vipTiers": [
+    {
+      "tier": 1,
+      "days": 30,
+      "priceDiamonds": 300,
+      "xpBonus": 0.1,
+      "bankSlots": 20,
+      "cosmetics": [
+        "frame_vip1"
+      ]
+    },
+    {
+      "tier": 2,
+      "days": 30,
+      "priceDiamonds": 600,
+      "xpBonus": 0.2,
+      "bankSlots": 40,
+      "cosmetics": [
+        "frame_vip2",
+        "name_vip2"
+      ]
+    },
+    {
+      "tier": 3,
+      "days": 30,
+      "priceDiamonds": 900,
+      "xpBonus": 0.3,
+      "bankSlots": 60,
+      "cosmetics": [
+        "frame_vip3",
+        "name_vip3",
+        "aura_vip3"
+      ]
+    }
+  ],
+  "battlePass": {
+    "priceUsd": 2.99,
+    "tierCount": 30,
+    "seasonDays": 30
+  },
+  "diamondPacks": [
+    {
+      "id": "pack_100",
+      "diamonds": 100,
+      "bonusDiamonds": 0,
+      "priceUsd": 0.99
+    },
+    {
+      "id": "pack_550",
+      "diamonds": 550,
+      "bonusDiamonds": 50,
+      "priceUsd": 4.99
+    },
+    {
+      "id": "pack_1200",
+      "diamonds": 1200,
+      "bonusDiamonds": 200,
+      "priceUsd": 9.99
+    },
+    {
+      "id": "pack_2600",
+      "diamonds": 2600,
+      "bonusDiamonds": 600,
+      "priceUsd": 19.99
+    },
+    {
+      "id": "pack_7000",
+      "diamonds": 7000,
+      "bonusDiamonds": 2000,
+      "priceUsd": 49.99
+    }
+  ],
+  "cosmeticCount": 39
+}

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>News &amp; Updates — Bloodmoon Vow</title>
+<meta name="description" content="What's live in Bloodmoon Vow right now, what's planned next, and the full update history.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Frank+Ruhl+Libre:wght@600;700&family=Inter:wght@400;500;600;700&family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .page-head { padding: 48px 0 20px; text-align: center; }
+  .news-col { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
+  .news-card { padding: 20px 22px; }
+  .news-card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+  .news-card p { margin: 6px 0 0; color: var(--text-dim); }
+  .news-card .meta { display: flex; gap: 10px; align-items: center; margin-bottom: 4px; }
+  .news-card .date { color: var(--text-dim); font-size: 0.8rem; }
+  .feature-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .feature-list li { padding: 10px 14px; border-inline-start: 3px solid var(--azure-glow); background: rgba(41,174,250,0.06); border-radius: 4px; }
+  .empty-state { text-align: center; padding: 30px 20px; color: var(--text-dim); }
+</style>
+</head>
+<body>
+<div id="site-nav" data-page="news"></div>
+
+<section class="page-head">
+  <div class="wrap">
+    <h2 class="glow-sub" data-i18n="nav.news"></h2>
+    <p style="color:var(--text-dim)" id="versionLine">&nbsp;</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap news-col">
+    <div class="frame news-card">
+      <div class="frame-corner tl"></div><div class="frame-corner br"></div>
+      <h3 data-i18n="news.current" style="color:var(--gold-bright)"></h3>
+      <ul class="feature-list" id="currentFeatures"></ul>
+    </div>
+
+    <div class="frame news-card">
+      <div class="frame-corner tl"></div><div class="frame-corner br"></div>
+      <h3 data-i18n="news.next" style="color:var(--gold-bright)"></h3>
+      <div id="nextUpdateBody" class="empty-state"></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head"><h2 data-i18n="news.history"></h2></div>
+    <div class="news-col" id="historyList"></div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+
+<script src="js/i18n.js"></script>
+<script src="js/common.js"></script>
+<script src="js/nav.js"></script>
+<script>
+(async function () {
+  const news = await BVCommon.fetchJSON('data/news.json');
+
+  function render() {
+    const lang = BVI18n.getLang();
+    document.getElementById('versionLine').textContent = news.currentVersion;
+
+    const cf = document.getElementById('currentFeatures');
+    cf.innerHTML = '';
+    news.currentFeatures.forEach((f) => {
+      const li = document.createElement('li');
+      li.textContent = BVCommon.pick(f, lang);
+      cf.appendChild(li);
+    });
+
+    const nextBody = document.getElementById('nextUpdateBody');
+    if (!news.nextUpdate || news.nextUpdate.length === 0) {
+      nextBody.textContent = BVCommon.pick(news.nextUpdateNote, lang);
+    } else {
+      nextBody.className = '';
+      nextBody.innerHTML = '';
+      news.nextUpdate.forEach((item) => {
+        const row = document.createElement('div');
+        row.className = 'news-card';
+        const tag = document.createElement('span');
+        tag.className = 'status-tag status-' + item.status;
+        tag.textContent = item.status;
+        const h = document.createElement('h3');
+        h.textContent = BVCommon.pick(item.title, lang);
+        const p = document.createElement('p');
+        p.textContent = BVCommon.pick(item.desc, lang);
+        row.append(tag, h, p);
+        nextBody.appendChild(row);
+      });
+    }
+
+    const list = document.getElementById('historyList');
+    list.innerHTML = '';
+    news.history.forEach((h) => {
+      const card = document.createElement('div');
+      card.className = 'frame news-card';
+      card.innerHTML = `<div class="frame-corner tl"></div><div class="frame-corner br"></div>
+        <div class="meta"><span class="status-tag tag-${h.tag}">${h.tag}</span><span class="date">${h.date}</span></div>
+        <h3></h3><p></p>`;
+      card.querySelector('h3').textContent = BVCommon.pick(h.title, lang);
+      card.querySelector('p').textContent = BVCommon.pick(h.desc, lang);
+      list.appendChild(card);
+    });
+  }
+
+  render();
+  document.addEventListener('bv:langchange', render);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,850 @@
+{
+  "byZone": {
+    "zone_ashen_outskirts": {
+      "count": 9,
+      "totalXp": 37418,
+      "totalGold": 4550,
+      "quests": [
+        {
+          "order": 1,
+          "target": "mon_goblin_raider",
+          "count": 40,
+          "levelReq": 1,
+          "rewards": {
+            "xp": 2044,
+            "gold": 160,
+            "items": [],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 2,
+          "target": "mon_goblin_spearman",
+          "count": 40,
+          "levelReq": 1,
+          "rewards": {
+            "xp": 1394,
+            "gold": 100,
+            "items": [],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 3,
+          "target": "mon_goblin_archer",
+          "count": 40,
+          "levelReq": 1,
+          "rewards": {
+            "xp": 2416,
+            "gold": 180,
+            "items": [],
+            "permanentStats": {
+              "STR": 1,
+              "DEF": 1,
+              "AGI": 1,
+              "INT": 1
+            }
+          }
+        },
+        {
+          "order": 4,
+          "target": "mon_goblin_shaman",
+          "count": 25,
+          "levelReq": 3,
+          "rewards": {
+            "xp": 3000,
+            "gold": 220,
+            "items": [],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 5,
+          "target": "mon_vampire_bat",
+          "count": 30,
+          "levelReq": 4,
+          "rewards": {
+            "xp": 3800,
+            "gold": 280,
+            "items": [],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 6,
+          "target": "mon_ironjaw_wolf",
+          "count": 20,
+          "levelReq": 5,
+          "rewards": {
+            "xp": 4400,
+            "gold": 330,
+            "items": [],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 7,
+          "target": "mon_black_bear",
+          "count": 15,
+          "levelReq": 6,
+          "rewards": {
+            "xp": 5000,
+            "gold": 380,
+            "items": [],
+            "permanentStats": {
+              "STR": 1,
+              "DEF": 1,
+              "AGI": 1,
+              "INT": 1
+            }
+          }
+        },
+        {
+          "order": 8,
+          "target": "mon_chaos_bear",
+          "count": 1,
+          "levelReq": 8,
+          "rewards": {
+            "xp": 13392,
+            "gold": 2800,
+            "items": [
+              {
+                "itemId": "charm_warding",
+                "qty": 1
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 90,
+          "target": "mon_goblin_spearman",
+          "count": 80,
+          "levelReq": 1,
+          "rewards": {
+            "xp": 1972,
+            "gold": 100,
+            "items": [],
+            "permanentStats": null
+          }
+        }
+      ]
+    },
+    "zone_whispering_wood": {
+      "count": 8,
+      "totalXp": 116388,
+      "totalGold": 12930,
+      "quests": [
+        {
+          "order": 1,
+          "target": "mon_fungal_brute",
+          "count": 25,
+          "levelReq": 10,
+          "rewards": {
+            "xp": 3390,
+            "gold": 300,
+            "items": [
+              {
+                "itemId": "jewel_azure",
+                "qty": 1
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 2,
+          "target": "mon_fungal_brute",
+          "count": 45,
+          "levelReq": 10,
+          "rewards": {
+            "xp": 6100,
+            "gold": 540,
+            "items": [
+              {
+                "itemId": "jewel_azure",
+                "qty": 1
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 3,
+          "target": "mon_dire_wolf",
+          "count": 35,
+          "levelReq": 10,
+          "rewards": {
+            "xp": 7350,
+            "gold": 630,
+            "items": [
+              {
+                "itemId": "jewel_azure",
+                "qty": 1
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 4,
+          "target": "mon_dire_wolf",
+          "count": 55,
+          "levelReq": 10,
+          "rewards": {
+            "xp": 11550,
+            "gold": 990,
+            "items": [
+              {
+                "itemId": "jewel_azure",
+                "qty": 2
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 5,
+          "target": "mon_thorn_archer",
+          "count": 40,
+          "levelReq": 10,
+          "rewards": {
+            "xp": 10990,
+            "gold": 920,
+            "items": [
+              {
+                "itemId": "jewel_azure",
+                "qty": 1
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 6,
+          "target": "mon_thorn_archer",
+          "count": 65,
+          "levelReq": 10,
+          "rewards": {
+            "xp": 17860,
+            "gold": 1500,
+            "items": [
+              {
+                "itemId": "jewel_azure",
+                "qty": 2
+              }
+            ],
+            "permanentStats": {
+              "STR": 1,
+              "DEF": 1,
+              "AGI": 1,
+              "INT": 1
+            }
+          }
+        },
+        {
+          "order": 7,
+          "target": "mon_elder_treant",
+          "count": 1,
+          "levelReq": 18,
+          "rewards": {
+            "xp": 36144,
+            "gold": 7000,
+            "items": [
+              {
+                "itemId": "charm_warding",
+                "qty": 1
+              }
+            ],
+            "permanentStats": null,
+            "pet": "pet_moonfang"
+          }
+        },
+        {
+          "order": 90,
+          "target": "mon_dire_wolf",
+          "count": 80,
+          "levelReq": 10,
+          "rewards": {
+            "xp": 23004,
+            "gold": 1050,
+            "items": [],
+            "permanentStats": null
+          }
+        }
+      ]
+    },
+    "zone_sunken_crypts": {
+      "count": 8,
+      "totalXp": 347434,
+      "totalGold": 36560,
+      "quests": [
+        {
+          "order": 1,
+          "target": "mon_drowned_knight",
+          "count": 60,
+          "levelReq": 25,
+          "rewards": {
+            "xp": 16440,
+            "gold": 1620,
+            "items": [
+              {
+                "itemId": "jewel_radiance",
+                "qty": 1
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 2,
+          "target": "mon_drowned_knight",
+          "count": 90,
+          "levelReq": 25,
+          "rewards": {
+            "xp": 24660,
+            "gold": 2430,
+            "items": [
+              {
+                "itemId": "jewel_radiance",
+                "qty": 1
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 3,
+          "target": "mon_crypt_stalker",
+          "count": 80,
+          "levelReq": 25,
+          "rewards": {
+            "xp": 29280,
+            "gold": 2800,
+            "items": [
+              {
+                "itemId": "jewel_radiance",
+                "qty": 1
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 4,
+          "target": "mon_crypt_stalker",
+          "count": 115,
+          "levelReq": 25,
+          "rewards": {
+            "xp": 42090,
+            "gold": 4030,
+            "items": [
+              {
+                "itemId": "jewel_radiance",
+                "qty": 2
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 5,
+          "target": "mon_bone_mage",
+          "count": 95,
+          "levelReq": 25,
+          "rewards": {
+            "xp": 43890,
+            "gold": 4090,
+            "items": [
+              {
+                "itemId": "jewel_radiance",
+                "qty": 1
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 6,
+          "target": "mon_bone_mage",
+          "count": 145,
+          "levelReq": 25,
+          "rewards": {
+            "xp": 66990,
+            "gold": 6240,
+            "items": [
+              {
+                "itemId": "jewel_radiance",
+                "qty": 2
+              }
+            ],
+            "permanentStats": {
+              "STR": 2,
+              "DEF": 2,
+              "AGI": 2,
+              "INT": 2
+            }
+          }
+        },
+        {
+          "order": 7,
+          "target": "mon_sunken_lich",
+          "count": 1,
+          "levelReq": 35,
+          "rewards": {
+            "xp": 69984,
+            "gold": 12600,
+            "items": [
+              {
+                "itemId": "charm_warding",
+                "qty": 1
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 90,
+          "target": "mon_crypt_stalker",
+          "count": 110,
+          "levelReq": 25,
+          "rewards": {
+            "xp": 54100,
+            "gold": 2750,
+            "items": [],
+            "permanentStats": null
+          }
+        }
+      ]
+    },
+    "zone_crimson_wastes": {
+      "count": 8,
+      "totalXp": 1143168,
+      "totalGold": 105860,
+      "quests": [
+        {
+          "order": 1,
+          "target": "mon_lava_golem",
+          "count": 140,
+          "levelReq": 45,
+          "rewards": {
+            "xp": 64260,
+            "gold": 5920,
+            "items": [
+              {
+                "itemId": "jewel_legend",
+                "qty": 1
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 2,
+          "target": "mon_lava_golem",
+          "count": 220,
+          "levelReq": 45,
+          "rewards": {
+            "xp": 100980,
+            "gold": 9310,
+            "items": [
+              {
+                "itemId": "jewel_legend",
+                "qty": 2
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 3,
+          "target": "mon_fire_salamander",
+          "count": 180,
+          "levelReq": 45,
+          "rewards": {
+            "xp": 106920,
+            "gold": 9480,
+            "items": [
+              {
+                "itemId": "jewel_legend",
+                "qty": 1
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 4,
+          "target": "mon_fire_salamander",
+          "count": 280,
+          "levelReq": 45,
+          "rewards": {
+            "xp": 166320,
+            "gold": 14740,
+            "items": [
+              {
+                "itemId": "jewel_legend",
+                "qty": 2
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 5,
+          "target": "mon_fire_giant",
+          "count": 220,
+          "levelReq": 45,
+          "rewards": {
+            "xp": 158400,
+            "gold": 14110,
+            "items": [
+              {
+                "itemId": "jewel_legend",
+                "qty": 2
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 6,
+          "target": "mon_fire_giant",
+          "count": 340,
+          "levelReq": 45,
+          "rewards": {
+            "xp": 244800,
+            "gold": 21800,
+            "items": [
+              {
+                "itemId": "jewel_legend",
+                "qty": 3
+              }
+            ],
+            "permanentStats": {
+              "STR": 2,
+              "DEF": 2,
+              "AGI": 2,
+              "INT": 2
+            }
+          }
+        },
+        {
+          "order": 7,
+          "target": "mon_phoenix",
+          "count": 1,
+          "levelReq": 58,
+          "rewards": {
+            "xp": 115488,
+            "gold": 19600,
+            "items": [
+              {
+                "itemId": "charm_warding",
+                "qty": 1
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 90,
+          "target": "mon_fire_salamander",
+          "count": 260,
+          "levelReq": 45,
+          "rewards": {
+            "xp": 186000,
+            "gold": 10900,
+            "items": [],
+            "permanentStats": null
+          }
+        }
+      ]
+    },
+    "zone_azure_citadel": {
+      "count": 8,
+      "totalXp": 3503520,
+      "totalGold": 258700,
+      "quests": [
+        {
+          "order": 1,
+          "target": "mon_fallen_paladin",
+          "count": 340,
+          "levelReq": 70,
+          "rewards": {
+            "xp": 239580,
+            "gold": 17140,
+            "items": [
+              {
+                "itemId": "jewel_legend",
+                "qty": 3
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 2,
+          "target": "mon_fallen_paladin",
+          "count": 500,
+          "levelReq": 70,
+          "rewards": {
+            "xp": 352330,
+            "gold": 25200,
+            "items": [
+              {
+                "itemId": "jewel_legend",
+                "qty": 4
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 3,
+          "target": "mon_gargoyle",
+          "count": 420,
+          "levelReq": 70,
+          "rewards": {
+            "xp": 357360,
+            "gold": 24990,
+            "items": [
+              {
+                "itemId": "jewel_legend",
+                "qty": 3
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 4,
+          "target": "mon_gargoyle",
+          "count": 630,
+          "levelReq": 70,
+          "rewards": {
+            "xp": 536040,
+            "gold": 37490,
+            "items": [
+              {
+                "itemId": "jewel_legend",
+                "qty": 5
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 5,
+          "target": "mon_storm_sentinel",
+          "count": 520,
+          "levelReq": 70,
+          "rewards": {
+            "xp": 520680,
+            "gold": 35670,
+            "items": [
+              {
+                "itemId": "jewel_legend",
+                "qty": 4
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 6,
+          "target": "mon_storm_sentinel",
+          "count": 780,
+          "levelReq": 70,
+          "rewards": {
+            "xp": 781010,
+            "gold": 53510,
+            "items": [
+              {
+                "itemId": "jewel_legend",
+                "qty": 6
+              }
+            ],
+            "permanentStats": {
+              "STR": 3,
+              "DEF": 3,
+              "AGI": 3,
+              "INT": 3
+            }
+          }
+        },
+        {
+          "order": 7,
+          "target": "mon_storm_king",
+          "count": 1,
+          "levelReq": 85,
+          "rewards": {
+            "xp": 173520,
+            "gold": 28000,
+            "items": [
+              {
+                "itemId": "charm_warding",
+                "qty": 1
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 90,
+          "target": "mon_gargoyle",
+          "count": 600,
+          "levelReq": 70,
+          "rewards": {
+            "xp": 543000,
+            "gold": 36700,
+            "items": [],
+            "permanentStats": null
+          }
+        }
+      ]
+    },
+    "zone_abyssal_rift": {
+      "count": 8,
+      "totalXp": 10720584,
+      "totalGold": 638650,
+      "quests": [
+        {
+          "order": 1,
+          "target": "mon_void_horror",
+          "count": 780,
+          "levelReq": 100,
+          "rewards": {
+            "xp": 721310,
+            "gold": 39780,
+            "items": [
+              {
+                "itemId": "jewel_legend",
+                "qty": 6
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 2,
+          "target": "mon_void_horror",
+          "count": 1180,
+          "levelReq": 100,
+          "rewards": {
+            "xp": 1091210,
+            "gold": 60180,
+            "items": [
+              {
+                "itemId": "jewel_legend",
+                "qty": 9
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 3,
+          "target": "mon_rift_hound",
+          "count": 980,
+          "levelReq": 100,
+          "rewards": {
+            "xp": 1142930,
+            "gold": 61250,
+            "items": [
+              {
+                "itemId": "jewel_legend",
+                "qty": 8
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 4,
+          "target": "mon_rift_hound",
+          "count": 1470,
+          "levelReq": 100,
+          "rewards": {
+            "xp": 1714390,
+            "gold": 91880,
+            "items": [
+              {
+                "itemId": "jewel_legend",
+                "qty": 12
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 5,
+          "target": "mon_crystal_seer",
+          "count": 1180,
+          "levelReq": 100,
+          "rewards": {
+            "xp": 1670000,
+            "gold": 87320,
+            "items": [
+              {
+                "itemId": "jewel_legend",
+                "qty": 9
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 6,
+          "target": "mon_crystal_seer",
+          "count": 1760,
+          "levelReq": 100,
+          "rewards": {
+            "xp": 2490840,
+            "gold": 130240,
+            "items": [
+              {
+                "itemId": "jewel_legend",
+                "qty": 14
+              }
+            ],
+            "permanentStats": {
+              "STR": 4,
+              "DEF": 4,
+              "AGI": 4,
+              "INT": 4
+            }
+          }
+        },
+        {
+          "order": 7,
+          "target": "mon_abyss_lord",
+          "count": 1,
+          "levelReq": 125,
+          "rewards": {
+            "xp": 275904,
+            "gold": 42000,
+            "items": [
+              {
+                "itemId": "charm_warding",
+                "qty": 1
+              }
+            ],
+            "permanentStats": null
+          }
+        },
+        {
+          "order": 90,
+          "target": "mon_rift_hound",
+          "count": 1400,
+          "levelReq": 100,
+          "rewards": {
+            "xp": 1614000,
+            "gold": 126000,
+            "items": [],
+            "permanentStats": null
+          }
+        }
+      ]
+    }
+  }
+}

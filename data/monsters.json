@@ -1,0 +1,884 @@
+{
+  "monsters": [
+    {
+      "id": "mon_goblin_raider",
+      "name": "Rustblade Goblin",
+      "zoneId": "zone_ashen_outskirts",
+      "level": 3,
+      "hp": 120,
+      "damage": 10,
+      "defense": 2,
+      "attackType": "melee",
+      "isBoss": false,
+      "xp": 22,
+      "gold": [
+        3,
+        8
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "A straightforward melee fight — no special mechanic to dodge.",
+        "he": "קרב מגע פשוט — אין מכניקה מיוחדת להתחמק ממנה."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_goblin_spearman",
+      "name": "Bonespear Scout",
+      "zoneId": "zone_ashen_outskirts",
+      "level": 2,
+      "hp": 70,
+      "damage": 7,
+      "defense": 1,
+      "attackType": "melee",
+      "isBoss": false,
+      "xp": 15,
+      "gold": [
+        2,
+        5
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "A straightforward melee fight — no special mechanic to dodge.",
+        "he": "קרב מגע פשוט — אין מכניקה מיוחדת להתחמק ממנה."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_goblin_archer",
+      "name": "Thicket Sniper",
+      "zoneId": "zone_ashen_outskirts",
+      "level": 4,
+      "hp": 90,
+      "damage": 8,
+      "defense": 1,
+      "attackType": "ranged",
+      "isBoss": false,
+      "xp": 26,
+      "gold": [
+        4,
+        9
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Fires from range and backs away if you close the distance — rush it down or burst it before it kites. Keeps its distance and backs off if you get close — gap-closers or ranged damage work best.",
+        "he": "יורה מרחוק ונסוג אם מתקרבים אליו — כדאי לרוץ עליו או לחסל אותו מהר לפני שהוא בורח. שומר מרחק ונסוג אם מתקרבים — כדאי יכולות שסוגרות מרחק או נזק מרחוק."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_goblin_shaman",
+      "name": "Fever-Swamp Shaman",
+      "zoneId": "zone_ashen_outskirts",
+      "level": 5,
+      "hp": 95,
+      "damage": 12,
+      "defense": 1,
+      "attackType": "ranged",
+      "isBoss": false,
+      "xp": 32,
+      "gold": [
+        5,
+        11
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Fires from range and backs away if you close the distance — rush it down or burst it before it kites. Buffs nearby allies’ damage — kill it first in a mixed group. Keeps its distance and backs off if you get close — gap-closers or ranged damage work best.",
+        "he": "יורה מרחוק ונסוג אם מתקרבים אליו — כדאי לרוץ עליו או לחסל אותו מהר לפני שהוא בורח. מחזק את בני הקבוצה לידו בנזק — כדאי לחסל אותו ראשון בקבוצה מעורבת. שומר מרחק ונסוג אם מתקרבים — כדאי יכולות שסוגרות מרחק או נזק מרחוק."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_vampire_bat",
+      "name": "Nightwing Bat",
+      "zoneId": "zone_ashen_outskirts",
+      "level": 6,
+      "hp": 150,
+      "damage": 16,
+      "defense": 2,
+      "attackType": "melee",
+      "isBoss": false,
+      "xp": 40,
+      "gold": [
+        6,
+        13
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Hunts in a pack that flanks from the sides — pull it to a corner so only one side can reach you. Its hit poisons for 3/s over 4s — a cleanse or healing skill keeps the tick from stacking up.",
+        "he": "צד בלהקה שמתפצלת מהצדדים — כדאי למשוך אותו לפינה כך שרק צד אחד יגיע אליכם. הפגיעה שלו מרעילה (3 לשנייה למשך 4 שניות) — ריפוי שומר על החיים."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_black_bear",
+      "name": "Shadowclaw Bear",
+      "zoneId": "zone_ashen_outskirts",
+      "level": 7,
+      "hp": 380,
+      "damage": 36,
+      "defense": 6,
+      "attackType": "melee",
+      "isBoss": false,
+      "xp": 70,
+      "gold": [
+        9,
+        20
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Winds up then charges a long rush for 1x-ish impact — step sideways, not back, to dodge it.",
+        "he": "נטען ואז משגר ריצה ארוכה — כדאי לזוז הצידה, לא אחורה, כדי להתחמק."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_ironjaw_wolf",
+      "name": "Ironjaw Wolf",
+      "zoneId": "zone_ashen_outskirts",
+      "level": 8,
+      "hp": 440,
+      "damage": 21,
+      "defense": 5,
+      "attackType": "melee",
+      "isBoss": false,
+      "xp": 85,
+      "gold": [
+        10,
+        22
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Hunts in a pack that flanks from the sides — pull it to a corner so only one side can reach you.",
+        "he": "צד בלהקה שמתפצלת מהצדדים — כדאי למשוך אותו לפינה כך שרק צד אחד יגיע אליכם."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_chaos_bear",
+      "name": "Ursus, Stormheart",
+      "zoneId": "zone_ashen_outskirts",
+      "level": 10,
+      "hp": 6315,
+      "damage": 68,
+      "defense": 12,
+      "attackType": "boss",
+      "isBoss": true,
+      "xp": 1116,
+      "gold": [
+        120,
+        280
+      ],
+      "respawnMs": 120000,
+      "attacks": [
+        {
+          "en": "Ground Slam: a telegraphed smash dealing 2.5x damage in a 2.5-tile radius, every 6s.",
+          "he": "הכאת קרקע: מכה מסומנת מראש בנזק פי 2.5 ברדיוס 2.5 משבצות, כל 6 שניות."
+        }
+      ],
+      "tip": {
+        "en": "The first real boss check — just step out of the telegraphed circle before it lands and keep attacking otherwise.",
+        "he": "המבחן הרציני הראשון — פשוט לצאת מהעיגול המסומן לפני שהוא נופל ולהמשיך להתקיף בשאר הזמן."
+      },
+      "titleLocalized": {
+        "en": "Ursus, Stormheart",
+        "he": "אורסוס, לב-הסערה"
+      }
+    },
+    {
+      "id": "mon_fungal_brute",
+      "name": "Fungal Brute",
+      "zoneId": "zone_whispering_wood",
+      "level": 12,
+      "hp": 521,
+      "damage": 40,
+      "defense": 10,
+      "attackType": "melee",
+      "isBoss": false,
+      "xp": 113,
+      "gold": [
+        14,
+        34
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Winds up then charges a long rush for 1x-ish impact — step sideways, not back, to dodge it.",
+        "he": "נטען ואז משגר ריצה ארוכה — כדאי לזוז הצידה, לא אחורה, כדי להתחמק."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_dire_wolf",
+      "name": "Dire Wolf",
+      "zoneId": "zone_whispering_wood",
+      "level": 18,
+      "hp": 508,
+      "damage": 38,
+      "defense": 14,
+      "attackType": "melee",
+      "isBoss": false,
+      "xp": 175,
+      "gold": [
+        22,
+        50
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Hunts in a pack that flanks from the sides — pull it to a corner so only one side can reach you.",
+        "he": "צד בלהקה שמתפצלת מהצדדים — כדאי למשוך אותו לפינה כך שרק צד אחד יגיע אליכם."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_thorn_archer",
+      "name": "Thorn Archer",
+      "zoneId": "zone_whispering_wood",
+      "level": 23,
+      "hp": 854,
+      "damage": 64,
+      "defense": 18,
+      "attackType": "ranged",
+      "isBoss": false,
+      "xp": 229,
+      "gold": [
+        28,
+        64
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Fires from range and backs away if you close the distance — rush it down or burst it before it kites. Keeps its distance and backs off if you get close — gap-closers or ranged damage work best.",
+        "he": "יורה מרחוק ונסוג אם מתקרבים אליו — כדאי לרוץ עליו או לחסל אותו מהר לפני שהוא בורח. שומר מרחק ונסוג אם מתקרבים — כדאי יכולות שסוגרות מרחק או נזק מרחוק."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_mosshide_bear",
+      "name": "Mosshide Bear",
+      "zoneId": "zone_whispering_wood",
+      "level": 14,
+      "hp": 650,
+      "damage": 44,
+      "defense": 16,
+      "attackType": "melee",
+      "isBoss": false,
+      "xp": 140,
+      "gold": [
+        16,
+        38
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Winds up then charges a long rush for 1x-ish impact — step sideways, not back, to dodge it.",
+        "he": "נטען ואז משגר ריצה ארוכה — כדאי לזוז הצידה, לא אחורה, כדי להתחמק."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_elder_treant",
+      "name": "Elder Treant",
+      "zoneId": "zone_whispering_wood",
+      "level": 25,
+      "hp": 18900,
+      "damage": 164,
+      "defense": 30,
+      "attackType": "boss",
+      "isBoss": true,
+      "xp": 3012,
+      "gold": [
+        300,
+        700
+      ],
+      "respawnMs": 120000,
+      "attacks": [
+        {
+          "en": "Ground Slam: 2.5x damage in a 2.5-tile radius, every 6s, with a 1.2s telegraph.",
+          "he": "הכאת קרקע: נזק פי 2.5 ברדיוס 2.5 משבצות, כל 6 שניות, עם סימון של 1.2 שניות."
+        }
+      ],
+      "tip": {
+        "en": "Same slam pattern as the first boss but hits much harder — come in with more HP and DEF than you think you need.",
+        "he": "אותה הכאת קרקע כמו הבוס הראשון אבל חזקה בהרבה — כדאי להגיע עם יותר חיים והגנה ממה שנראה הכרחי."
+      },
+      "titleLocalized": {
+        "en": "Elder Treant",
+        "he": "עץ-הקדמונים"
+      }
+    },
+    {
+      "id": "mon_drowned_knight",
+      "name": "Drowned Knight",
+      "zoneId": "zone_sunken_crypts",
+      "level": 27,
+      "hp": 1384,
+      "damage": 89,
+      "defense": 22,
+      "attackType": "melee",
+      "isBoss": false,
+      "xp": 274,
+      "gold": [
+        32,
+        76
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Winds up then charges a long rush for 1x-ish impact — step sideways, not back, to dodge it.",
+        "he": "נטען ואז משגר ריצה ארוכה — כדאי לזוז הצידה, לא אחורה, כדי להתחמק."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_crypt_stalker",
+      "name": "Crypt Stalker",
+      "zoneId": "zone_sunken_crypts",
+      "level": 35,
+      "hp": 1142,
+      "damage": 75,
+      "defense": 28,
+      "attackType": "melee",
+      "isBoss": false,
+      "xp": 366,
+      "gold": [
+        42,
+        98
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Hunts in a pack that flanks from the sides — pull it to a corner so only one side can reach you.",
+        "he": "צד בלהקה שמתפצלת מהצדדים — כדאי למשוך אותו לפינה כך שרק צד אחד יגיע אליכם."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_bone_mage",
+      "name": "Bone Mage",
+      "zoneId": "zone_sunken_crypts",
+      "level": 43,
+      "hp": 1839,
+      "damage": 122,
+      "defense": 34,
+      "attackType": "ranged",
+      "isBoss": false,
+      "xp": 462,
+      "gold": [
+        52,
+        120
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Fires from range and backs away if you close the distance — rush it down or burst it before it kites. Keeps its distance and backs off if you get close — gap-closers or ranged damage work best.",
+        "he": "יורה מרחוק ונסוג אם מתקרבים אליו — כדאי לרוץ עליו או לחסל אותו מהר לפני שהוא בורח. שומר מרחק ונסוג אם מתקרבים — כדאי יכולות שסוגרות מרחק או נזק מרחוק."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_grave_bat",
+      "name": "Grave Bat",
+      "zoneId": "zone_sunken_crypts",
+      "level": 30,
+      "hp": 1250,
+      "damage": 80,
+      "defense": 24,
+      "attackType": "melee",
+      "isBoss": false,
+      "xp": 310,
+      "gold": [
+        36,
+        84
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Hunts in a pack that flanks from the sides — pull it to a corner so only one side can reach you. Its hit poisons for 6/s over 4s — a cleanse or healing skill keeps the tick from stacking up.",
+        "he": "צד בלהקה שמתפצלת מהצדדים — כדאי למשוך אותו לפינה כך שרק צד אחד יגיע אליכם. הפגיעה שלו מרעילה (6 לשנייה למשך 4 שניות) — ריפוי שומר על החיים."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_sunken_lich",
+      "name": "Sunken Lich",
+      "zoneId": "zone_sunken_crypts",
+      "level": 45,
+      "hp": 38910,
+      "damage": 302,
+      "defense": 54,
+      "attackType": "boss",
+      "isBoss": true,
+      "xp": 5832,
+      "gold": [
+        540,
+        1260
+      ],
+      "respawnMs": 120000,
+      "attacks": [
+        {
+          "en": "Ground Slam: 2.5x damage in a 2.5-tile radius, every 6s.",
+          "he": "הכאת קרקע: נזק פי 2.5 ברדיוס 2.5 משבצות, כל 6 שניות."
+        }
+      ],
+      "tip": {
+        "en": "A big jump in raw numbers (38,910 HP, 302 damage) — this is where under-levelled heroes first get one-shot by the slam if they stand in it.",
+        "he": "קפיצה גדולה במספרים הגולמיים (38,910 חיים, 302 נזק) — כאן גיבורים ברמה נמוכה מדי עלולים למות ממכה אחת אם עומדים בהכאת הקרקע."
+      },
+      "titleLocalized": {
+        "en": "Sunken Lich",
+        "he": "הליץ’ הטבוע"
+      }
+    },
+    {
+      "id": "mon_lava_golem",
+      "name": "Lava Golem",
+      "zoneId": "zone_crimson_wastes",
+      "level": 47,
+      "hp": 2737,
+      "damage": 158,
+      "defense": 38,
+      "attackType": "melee",
+      "isBoss": false,
+      "xp": 510,
+      "gold": [
+        56,
+        132
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Winds up then charges a long rush for 1x-ish impact — step sideways, not back, to dodge it.",
+        "he": "נטען ואז משגר ריצה ארוכה — כדאי לזוז הצידה, לא אחורה, כדי להתחמק."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_red_orc_swordsman",
+      "name": "Red Orc Swordsman",
+      "zoneId": "zone_crimson_wastes",
+      "level": 49,
+      "hp": 1700,
+      "damage": 195,
+      "defense": 36,
+      "attackType": "melee",
+      "isBoss": false,
+      "xp": 555,
+      "gold": [
+        60,
+        142
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "A straightforward melee fight — no special mechanic to dodge.",
+        "he": "קרב מגע פשוט — אין מכניקה מיוחדת להתחמק ממנה."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_red_orc_archer",
+      "name": "Red Orc Archer",
+      "zoneId": "zone_crimson_wastes",
+      "level": 50,
+      "hp": 1500,
+      "damage": 150,
+      "defense": 28,
+      "attackType": "ranged",
+      "isBoss": false,
+      "xp": 545,
+      "gold": [
+        58,
+        138
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Fires from range and backs away if you close the distance — rush it down or burst it before it kites. Keeps its distance and backs off if you get close — gap-closers or ranged damage work best.",
+        "he": "יורה מרחוק ונסוג אם מתקרבים אליו — כדאי לרוץ עליו או לחסל אותו מהר לפני שהוא בורח. שומר מרחק ונסוג אם מתקרבים — כדאי יכולות שסוגרות מרחק או נזק מרחוק."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_red_orc_shaman",
+      "name": "Red Orc Shaman",
+      "zoneId": "zone_crimson_wastes",
+      "level": 52,
+      "hp": 2100,
+      "damage": 95,
+      "defense": 34,
+      "attackType": "ranged",
+      "isBoss": false,
+      "xp": 480,
+      "gold": [
+        60,
+        140
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Fires from range and backs away if you close the distance — rush it down or burst it before it kites. Buffs nearby allies’ damage — kill it first in a mixed group. Keeps its distance and backs off if you get close — gap-closers or ranged damage work best.",
+        "he": "יורה מרחוק ונסוג אם מתקרבים אליו — כדאי לרוץ עליו או לחסל אותו מהר לפני שהוא בורח. מחזק את בני הקבוצה לידו בנזק — כדאי לחסל אותו ראשון בקבוצה מעורבת. שומר מרחק ונסוג אם מתקרבים — כדאי יכולות שסוגרות מרחק או נזק מרחוק."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_red_orc_axeman",
+      "name": "Red Orc Axeman",
+      "zoneId": "zone_crimson_wastes",
+      "level": 55,
+      "hp": 3500,
+      "damage": 330,
+      "defense": 46,
+      "attackType": "melee",
+      "isBoss": false,
+      "xp": 680,
+      "gold": [
+        68,
+        160
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Winds up then charges a long rush for 1x-ish impact — step sideways, not back, to dodge it.",
+        "he": "נטען ואז משגר ריצה ארוכה — כדאי לזוז הצידה, לא אחורה, כדי להתחמק."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_fire_salamander",
+      "name": "Fire Salamander",
+      "zoneId": "zone_crimson_wastes",
+      "level": 59,
+      "hp": 2700,
+      "damage": 188,
+      "defense": 44,
+      "attackType": "melee",
+      "isBoss": false,
+      "xp": 660,
+      "gold": [
+        70,
+        164
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "A straightforward melee fight — no special mechanic to dodge.",
+        "he": "קרב מגע פשוט — אין מכניקה מיוחדת להתחמק ממנה."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_fire_giant",
+      "name": "Fire Giant",
+      "zoneId": "zone_crimson_wastes",
+      "level": 65,
+      "hp": 3400,
+      "damage": 260,
+      "defense": 58,
+      "attackType": "melee",
+      "isBoss": false,
+      "xp": 800,
+      "gold": [
+        85,
+        200
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Winds up then charges a long rush for 1x-ish impact — step sideways, not back, to dodge it.",
+        "he": "נטען ואז משגר ריצה ארוכה — כדאי לזוז הצידה, לא אחורה, כדי להתחמק."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_phoenix",
+      "name": "Phoenix",
+      "zoneId": "zone_crimson_wastes",
+      "level": 70,
+      "hp": 64000,
+      "damage": 500,
+      "defense": 90,
+      "attackType": "boss",
+      "isBoss": true,
+      "xp": 9900,
+      "gold": [
+        860,
+        2000
+      ],
+      "respawnMs": 120000,
+      "attacks": [
+        {
+          "en": "Ground Slam: 2.5x damage in a 2.5-tile radius, every 6s.",
+          "he": "הכאת קרקע: נזק פי 2.5 ברדיוס 2.5 משבצות, כל 6 שניות."
+        },
+        {
+          "en": "Self-heal: casts a 2s heal every 12s, restoring 4% of its max HP. Interrupt or burst through the cast, or the fight drags on forever.",
+          "he": "ריפוי עצמי: כל 12 שניות מטיל ריפוי של 2 שניות שמחזיר 4% מהחיים המקסימליים. חייבים להפריע לו או לפרוץ דרך הטעינה, אחרת הקרב לא נגמר."
+        }
+      ],
+      "tip": {
+        "en": "The real fight is the self-heal, not the slam — save burst damage for its casting window.",
+        "he": "הקרב האמיתי הוא הריפוי העצמי, לא הכאת הקרקע — כדאי לשמור נזק פרץ לחלון הטעינה שלו."
+      },
+      "titleLocalized": {
+        "en": "Phoenix",
+        "he": "עוף החול"
+      }
+    },
+    {
+      "id": "mon_fallen_paladin",
+      "name": "Fallen Paladin",
+      "zoneId": "zone_azure_citadel",
+      "level": 72,
+      "hp": 4644,
+      "damage": 249,
+      "defense": 58,
+      "attackType": "melee",
+      "isBoss": false,
+      "xp": 829,
+      "gold": [
+        86,
+        202
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Winds up then charges a long rush for 1x-ish impact — step sideways, not back, to dodge it.",
+        "he": "נטען ואז משגר ריצה ארוכה — כדאי לזוז הצידה, לא אחורה, כדי להתחמק."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_oathbreaker_knight",
+      "name": "Oathbreaker Knight",
+      "zoneId": "zone_azure_citadel",
+      "level": 78,
+      "hp": 4900,
+      "damage": 270,
+      "defense": 62,
+      "attackType": "melee",
+      "isBoss": false,
+      "xp": 900,
+      "gold": [
+        94,
+        220
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Winds up then charges a long rush for 1x-ish impact — step sideways, not back, to dodge it.",
+        "he": "נטען ואז משגר ריצה ארוכה — כדאי לזוז הצידה, לא אחורה, כדי להתחמק."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_gargoyle",
+      "name": "Gargoyle",
+      "zoneId": "zone_azure_citadel",
+      "level": 85,
+      "hp": 3425,
+      "damage": 252,
+      "defense": 68,
+      "attackType": "melee",
+      "isBoss": false,
+      "xp": 1001,
+      "gold": [
+        102,
+        238
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Hunts in a pack that flanks from the sides — pull it to a corner so only one side can reach you.",
+        "he": "צד בלהקה שמתפצלת מהצדדים — כדאי למשוך אותו לפינה כך שרק צד אחד יגיע אליכם."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_storm_sentinel",
+      "name": "Storm Sentinel",
+      "zoneId": "zone_azure_citadel",
+      "level": 98,
+      "hp": 5111,
+      "damage": 384,
+      "defense": 78,
+      "attackType": "ranged",
+      "isBoss": false,
+      "xp": 1178,
+      "gold": [
+        118,
+        274
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Fires from range and backs away if you close the distance — rush it down or burst it before it kites. Keeps its distance and backs off if you get close — gap-closers or ranged damage work best.",
+        "he": "יורה מרחוק ונסוג אם מתקרבים אליו — כדאי לרוץ עליו או לחסל אותו מהר לפני שהוא בורח. שומר מרחק ונסוג אם מתקרבים — כדאי יכולות שסוגרות מרחק או נזק מרחוק."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_storm_king",
+      "name": "Storm King",
+      "zoneId": "zone_azure_citadel",
+      "level": 100,
+      "hp": 104805,
+      "damage": 710,
+      "defense": 120,
+      "attackType": "boss",
+      "isBoss": true,
+      "xp": 14460,
+      "gold": [
+        1200,
+        2800
+      ],
+      "respawnMs": 120000,
+      "attacks": [
+        {
+          "en": "Ground Slam: 2.5x damage in a 2.5-tile radius, every 6s.",
+          "he": "הכאת קרקע: נזק פי 2.5 ברדיוס 2.5 משבצות, כל 6 שניות."
+        }
+      ],
+      "tip": {
+        "en": "Level 100, 104,805 HP and 710 damage — a pure gear and level check more than a new mechanic.",
+        "he": "רמה 100, 104,805 חיים ו-710 נזק — בעיקר מבחן ציוד ורמה ולא מכניקה חדשה."
+      },
+      "titleLocalized": {
+        "en": "Storm King",
+        "he": "מלך הסערה"
+      }
+    },
+    {
+      "id": "mon_void_horror",
+      "name": "Void Horror",
+      "zoneId": "zone_abyssal_rift",
+      "level": 102,
+      "hp": 7161,
+      "damage": 590,
+      "defense": 82,
+      "attackType": "melee",
+      "isBoss": false,
+      "xp": 1233,
+      "gold": [
+        122,
+        286
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Winds up then charges a long rush for 1x-ish impact — step sideways, not back, to dodge it.",
+        "he": "נטען ואז משגר ריצה ארוכה — כדאי לזוז הצידה, לא אחורה, כדי להתחמק."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_rift_hound",
+      "name": "Rift Hound",
+      "zoneId": "zone_abyssal_rift",
+      "level": 125,
+      "hp": 5535,
+      "damage": 573,
+      "defense": 100,
+      "attackType": "melee",
+      "isBoss": false,
+      "xp": 1555,
+      "gold": [
+        150,
+        350
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Hunts in a pack that flanks from the sides — pull it to a corner so only one side can reach you.",
+        "he": "צד בלהקה שמתפצלת מהצדדים — כדאי למשוך אותו לפינה כך שרק צד אחד יגיע אליכם."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_crystal_seer",
+      "name": "Crystal Seer",
+      "zoneId": "zone_abyssal_rift",
+      "level": 148,
+      "hp": 8540,
+      "damage": 595,
+      "defense": 118,
+      "attackType": "ranged",
+      "isBoss": false,
+      "xp": 1887,
+      "gold": [
+        178,
+        414
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Fires from range and backs away if you close the distance — rush it down or burst it before it kites. Keeps its distance and backs off if you get close — gap-closers or ranged damage work best.",
+        "he": "יורה מרחוק ונסוג אם מתקרבים אליו — כדאי לרוץ עליו או לחסל אותו מהר לפני שהוא בורח. שומר מרחק ונסוג אם מתקרבים — כדאי יכולות שסוגרות מרחק או נזק מרחוק."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_void_gargoyle",
+      "name": "Void Gargoyle",
+      "zoneId": "zone_abyssal_rift",
+      "level": 112,
+      "hp": 6300,
+      "damage": 330,
+      "defense": 90,
+      "attackType": "melee",
+      "isBoss": false,
+      "xp": 1380,
+      "gold": [
+        134,
+        312
+      ],
+      "respawnMs": 8000,
+      "attacks": null,
+      "tip": {
+        "en": "Hunts in a pack that flanks from the sides — pull it to a corner so only one side can reach you.",
+        "he": "צד בלהקה שמתפצלת מהצדדים — כדאי למשוך אותו לפינה כך שרק צד אחד יגיע אליכם."
+      },
+      "titleLocalized": null
+    },
+    {
+      "id": "mon_abyss_lord",
+      "name": "Abyss Lord",
+      "zoneId": "zone_abyssal_rift",
+      "level": 150,
+      "hp": 173685,
+      "damage": 1102,
+      "defense": 180,
+      "attackType": "boss",
+      "isBoss": true,
+      "xp": 22992,
+      "gold": [
+        1800,
+        4200
+      ],
+      "respawnMs": 120000,
+      "attacks": [
+        {
+          "en": "Ground Slam: 2.5x damage in a 2.5-tile radius, every 6s.",
+          "he": "הכאת קרקע: נזק פי 2.5 ברדיוס 2.5 משבצות, כל 6 שניות."
+        }
+      ],
+      "tip": {
+        "en": "The last boss of the main hunting grounds. Killing it drops the key to the secret challenge beyond.",
+        "he": "הבוס האחרון בשטחי הציד הראשיים. הריגתו מפילה את המפתח לאתגר הסודי שמעבר."
+      },
+      "titleLocalized": {
+        "en": "Abyss Lord",
+        "he": "אדון התהום"
+      }
+    }
+  ]
+}

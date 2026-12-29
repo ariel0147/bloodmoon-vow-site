@@ -1,0 +1,16 @@
+{
+  "levelCap": 150,
+  "reset": {
+    "baseLevel": 100,
+    "levelPerReset": 10,
+    "maxLevel": 150,
+    "bonusPerReset": 60,
+    "repeatableXpPerReset": 0.25
+  },
+  "xpBoostMult": 1.5,
+  "vipXpBonus": {
+    "1": 0.1,
+    "2": 0.2,
+    "3": 0.3
+  }
+}

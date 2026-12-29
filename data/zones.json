@@ -1,0 +1,166 @@
+{
+  "zones": [
+    {
+      "id": "zone_ashen_outskirts",
+      "name": {
+        "en": "Greenblade Depths",
+        "he": "מעמקי הלהב הירוק"
+      },
+      "levelRange": [
+        1,
+        10
+      ],
+      "blurb": {
+        "en": "The first hunting ground outside Haven Keep’s walls: goblin camps, wolves and bears in the burnt woodland around the city. Easy footing for a first hero, with one real test waiting at its heart.",
+        "he": "שטח הציד הראשון מחוץ לחומות הוון קיפ: מחנות גובלינים, זאבים ודובים ביער החרוך סביב העיר. קרקע קלה לגיבור ראשון, עם מבחן אמיתי אחד שמחכה בלב האזור."
+      },
+      "entry": {
+        "en": "Open from level 1 — walk out of Haven Keep through the Fading Arch.",
+        "he": "פתוח מרמה 1 — יוצאים מהוון קיפ דרך השער הדועך."
+      },
+      "monsterIds": [
+        "mon_goblin_raider",
+        "mon_goblin_spearman",
+        "mon_goblin_archer",
+        "mon_goblin_shaman",
+        "mon_vampire_bat",
+        "mon_black_bear",
+        "mon_ironjaw_wolf"
+      ],
+      "bossId": "mon_chaos_bear"
+    },
+    {
+      "id": "zone_whispering_wood",
+      "name": {
+        "en": "Whispering Wood",
+        "he": "יער הלחישות"
+      },
+      "levelRange": [
+        10,
+        25
+      ],
+      "blurb": {
+        "en": "A deeper, darker forest: brutes, dire wolves and a thorn archer that kites from range. The canopy blocks the sun and the Elder Treant blocks the road.",
+        "he": "יער עמוק וחשוך יותר: ברוטים, זאבי-אימה וקשת קוצים שבורח למרחק. הצמרת חוסמת את השמש ועץ-הקדמונים חוסם את הדרך."
+      },
+      "entry": {
+        "en": "Recommended level 10+. Continue west from Greenblade Depths.",
+        "he": "מומלץ רמה 10+. ממשיכים מערבה ממעמקי הלהב הירוק."
+      },
+      "monsterIds": [
+        "mon_fungal_brute",
+        "mon_dire_wolf",
+        "mon_thorn_archer",
+        "mon_mosshide_bear"
+      ],
+      "bossId": "mon_elder_treant"
+    },
+    {
+      "id": "zone_sunken_crypts",
+      "name": {
+        "en": "Sunken Crypts",
+        "he": "הקריפטות הטבועות"
+      },
+      "levelRange": [
+        25,
+        45
+      ],
+      "blurb": {
+        "en": "Flooded burial halls below the waterline. Drowned knights, bone mages and packing crypt stalkers guard a lich who never stopped ruling the dead.",
+        "he": "אולמות קבורה מוצפים מתחת לקו המים. אבירים טבועים, מכשפי עצמות ומארבי קריפטה שומרים על ליץ’ שלא הפסיק לשלוט במתים."
+      },
+      "entry": {
+        "en": "Recommended level 25+. Reached through the Hollow Path.",
+        "he": "מומלץ רמה 25+. מגיעים דרך השביל החלול."
+      },
+      "monsterIds": [
+        "mon_drowned_knight",
+        "mon_crypt_stalker",
+        "mon_bone_mage",
+        "mon_grave_bat"
+      ],
+      "bossId": "mon_sunken_lich"
+    },
+    {
+      "id": "zone_crimson_wastes",
+      "name": {
+        "en": "Crimson Wastes",
+        "he": "השממות הארגמניות"
+      },
+      "levelRange": [
+        45,
+        70
+      ],
+      "blurb": {
+        "en": "A scorched red desert of orc warbands, fire giants and salamanders, ruled by a Phoenix that heals itself mid-fight. The hardest gear check so far.",
+        "he": "מדבר אדום חרוך של כנופיות אורקים, ענקי אש וסלמנדרות, בשליטת עוף חול שמרפא את עצמו באמצע הקרב. מבחן הציוד הקשה ביותר עד כה."
+      },
+      "entry": {
+        "en": "Recommended level 45+. Reached through the Drowned Stair.",
+        "he": "מומלץ רמה 45+. מגיעים דרך המדרגה הטבועה."
+      },
+      "monsterIds": [
+        "mon_lava_golem",
+        "mon_red_orc_swordsman",
+        "mon_red_orc_archer",
+        "mon_red_orc_shaman",
+        "mon_red_orc_axeman",
+        "mon_fire_salamander",
+        "mon_fire_giant"
+      ],
+      "bossId": "mon_phoenix"
+    },
+    {
+      "id": "zone_azure_citadel",
+      "name": {
+        "en": "Azure Citadel",
+        "he": "המצודה התכולה"
+      },
+      "levelRange": [
+        70,
+        100
+      ],
+      "blurb": {
+        "en": "A fallen sky-fortress circled by an endless storm. Fallen paladins, gargoyles and a storm sentinel defend it for the Storm King, who never stopped answering the thunder.",
+        "he": "מצודת-שמיים נפולה מוקפת בסערה אינסופית. פלדינים נופלים, גרגויילים וזקיף-סערה מגנים עליה עבור מלך הסערה, שלא הפסיק לענות לרעם."
+      },
+      "entry": {
+        "en": "Recommended level 70+. Reached through the Cinder Breach.",
+        "he": "מומלץ רמה 70+. מגיעים דרך פרצת האפר."
+      },
+      "monsterIds": [
+        "mon_fallen_paladin",
+        "mon_oathbreaker_knight",
+        "mon_gargoyle",
+        "mon_storm_sentinel"
+      ],
+      "bossId": "mon_storm_king"
+    },
+    {
+      "id": "zone_abyssal_rift",
+      "name": {
+        "en": "Abyssal Rift",
+        "he": "הבקע התהומי"
+      },
+      "levelRange": [
+        100,
+        150
+      ],
+      "blurb": {
+        "en": "The last hunting ground: void horrors, rift hounds and a crystal seer around a tear in reality itself. The Abyss Lord rules here — and leaves behind a key to somewhere worse.",
+        "he": "שטח הציד האחרון: אימות תהום, כלבי בקע ורואת-בדולח סביב קרע במציאות עצמה. אדון התהום שולט כאן — ומשאיר אחריו מפתח למקום גרוע יותר."
+      },
+      "entry": {
+        "en": "Recommended level 100+. Reached through the Lightning Stair.",
+        "he": "מומלץ רמה 100+. מגיעים דרך מדרגת הברק."
+      },
+      "monsterIds": [
+        "mon_void_horror",
+        "mon_rift_hound",
+        "mon_crystal_seer",
+        "mon_void_gargoyle"
+      ],
+      "bossId": "mon_abyss_lord"
+    }
+  ]
+}

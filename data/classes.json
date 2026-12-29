@@ -1,0 +1,381 @@
+{
+  "classes": [
+    {
+      "id": "warrior",
+      "name": {
+        "en": "Warrior",
+        "he": "לוחם"
+      },
+      "tagline": {
+        "en": "Sword and shield. A tank built to outlast anything.",
+        "he": "חרב ומגן. טנק שבנוי לשרוד הכול."
+      },
+      "pros": {
+        "en": [
+          "Highest HP and DEF of any class",
+          "Four different stun/pull skills for crowd control",
+          "Forgiving to play — stands in melee and trades"
+        ],
+        "he": [
+          "הכי הרבה חיים והגנה מכל מחלקה",
+          "ארבע יכולות שונות של הלם/משיכה לשליטה בקבוצה",
+          "סלחני לשחק — עומד בקרב מגע ומחליף מכות"
+        ]
+      },
+      "cons": {
+        "en": [
+          "Lowest range — everything is melee",
+          "Lower single-target burst than assassin"
+        ],
+        "he": [
+          "הטווח הנמוך ביותר — הכול קרב מגע",
+          "פחות נזק-פרץ ממוקד מהמתנקש"
+        ]
+      },
+      "fit": {
+        "en": "New players, and anyone who wants to stand their ground instead of kiting.",
+        "he": "שחקנים חדשים, וכל מי שרוצה לעמוד במקום במקום לברוח."
+      },
+      "baseStats": {
+        "STR": 20,
+        "DEF": 15,
+        "AGI": 8,
+        "INT": 4
+      },
+      "base": {
+        "hp": 180,
+        "mp": 40
+      },
+      "primary": "STR",
+      "secondary": "DEF",
+      "recommended": {
+        "STR": 5,
+        "DEF": 4,
+        "AGI": 1,
+        "INT": 0
+      },
+      "statNames": {
+        "STR": {
+          "en": "Strength (STR)",
+          "he": "כוח (STR)"
+        },
+        "DEF": {
+          "en": "Defense (DEF)",
+          "he": "הגנה (DEF)"
+        },
+        "AGI": {
+          "en": "Agility (AGI)",
+          "he": "זריזות (AGI)"
+        },
+        "INT": {
+          "en": "Intellect (INT)",
+          "he": "תבונה (INT)"
+        }
+      },
+      "attackRange": 1.3,
+      "attackSpeedMs": 900,
+      "moveSpeed": 3.2,
+      "critBase": 0.05,
+      "critMult": 1.5,
+      "weapons": [
+        "sword",
+        "shield"
+      ],
+      "skillIds": [
+        "warrior_cleave",
+        "warrior_berserk",
+        "warrior_shield_bash",
+        "warrior_war_cry",
+        "warrior_charge",
+        "warrior_earthsplitter",
+        "warrior_azure_chains",
+        "warrior_whirlwind",
+        "warrior_unbroken_oath",
+        "warrior_titans_hammer",
+        "warrior_worldbreaker"
+      ]
+    },
+    {
+      "id": "mage",
+      "name": {
+        "en": "Mage",
+        "he": "קוסמת"
+      },
+      "tagline": {
+        "en": "Wide area spells, freezes and slows from a distance.",
+        "he": "כישופי שטח רחבים, הקפאות והאטות ממרחק."
+      },
+      "pros": {
+        "en": [
+          "Best AOE in the game — clears packs fast",
+          "Freeze and slow control multiple enemies at once",
+          "Longest attack range of the casters"
+        ],
+        "he": [
+          "ה-AOE הטוב ביותר במשחק — מנקה קבוצות מהר",
+          "הקפאה והאטה שולטות בכמה אויבים בבת אחת",
+          "הטווח הארוך ביותר מבין בעלי הכישוף"
+        ]
+      },
+      "cons": {
+        "en": [
+          "Lowest HP of any class",
+          "Mana-hungry — needs MP potions or regen gear"
+        ],
+        "he": [
+          "הכי מעט חיים מכל מחלקה",
+          "צורכת הרבה מאנה — דורשת שיקויי מאנה או ציוד התחדשות"
+        ]
+      },
+      "fit": {
+        "en": "Players who want to control a crowd of monsters rather than trade hits with one.",
+        "he": "שחקנים שרוצים לשלוט בקבוצת מפלצות ולא להחליף מכות עם אחת."
+      },
+      "baseStats": {
+        "STR": 4,
+        "DEF": 8,
+        "AGI": 8,
+        "INT": 24
+      },
+      "base": {
+        "hp": 140,
+        "mp": 120
+      },
+      "primary": "INT",
+      "secondary": "DEF",
+      "recommended": {
+        "STR": 0,
+        "DEF": 3,
+        "AGI": 1,
+        "INT": 6
+      },
+      "statNames": {
+        "STR": {
+          "en": "Strength (STR)",
+          "he": "כוח (STR)"
+        },
+        "DEF": {
+          "en": "Defense (DEF)",
+          "he": "הגנה (DEF)"
+        },
+        "AGI": {
+          "en": "Agility (AGI)",
+          "he": "זריזות (AGI)"
+        },
+        "INT": {
+          "en": "Intellect (INT)",
+          "he": "תבונה (INT)"
+        }
+      },
+      "attackRange": 6,
+      "attackSpeedMs": 1100,
+      "moveSpeed": 3,
+      "critBase": 0.05,
+      "critMult": 1.5,
+      "weapons": [
+        "staff"
+      ],
+      "skillIds": [
+        "mage_frost_nova",
+        "mage_chain_lightning",
+        "mage_arcane_storm",
+        "mage_fireball",
+        "mage_blink",
+        "mage_meteor",
+        "mage_frostlance",
+        "mage_pillar_of_flame",
+        "mage_winters_tomb",
+        "mage_stormcaller",
+        "mage_starfall"
+      ]
+    },
+    {
+      "id": "archer",
+      "name": {
+        "en": "Archer",
+        "he": "קשתית"
+      },
+      "tagline": {
+        "en": "Fast, precise, and always kiting from safety.",
+        "he": "מהירה, מדויקת, ותמיד בורחת ממרחק בטוח."
+      },
+      "pros": {
+        "en": [
+          "Longest range and fastest attack speed",
+          "Highest base crit chance of any class",
+          "Great mobility (roll) to keep distance"
+        ],
+        "he": [
+          "הטווח הארוך ביותר ומהירות ההתקפה המהירה ביותר",
+          "סיכוי הקריטי הבסיסי הגבוה ביותר מכל מחלקה",
+          "ניידות מצוינת (גלגול) לשמירת מרחק"
+        ]
+      },
+      "cons": {
+        "en": [
+          "Squishier than warrior or assassin in melee range",
+          "Needs room to kite — struggles when cornered"
+        ],
+        "he": [
+          "שבירה יותר מהלוחם או המתנקש בטווח קרוב",
+          "צריכה מקום לברוח — מתקשה כשנלכדת בפינה"
+        ]
+      },
+      "fit": {
+        "en": "Players who like to stay mobile and never take a hit they didn’t choose to.",
+        "he": "שחקנים שאוהבים להישאר ניידים ולא לקבל אף מכה שלא בחרו."
+      },
+      "baseStats": {
+        "STR": 12,
+        "DEF": 9,
+        "AGI": 22,
+        "INT": 5
+      },
+      "base": {
+        "hp": 160,
+        "mp": 60
+      },
+      "primary": "AGI",
+      "secondary": "STR",
+      "recommended": {
+        "STR": 4,
+        "DEF": 1,
+        "AGI": 5,
+        "INT": 0
+      },
+      "statNames": {
+        "STR": {
+          "en": "Strength (STR)",
+          "he": "כוח (STR)"
+        },
+        "DEF": {
+          "en": "Defense (DEF)",
+          "he": "הגנה (DEF)"
+        },
+        "AGI": {
+          "en": "Agility (AGI)",
+          "he": "זריזות (AGI)"
+        },
+        "INT": {
+          "en": "Intellect (INT)",
+          "he": "תבונה (INT)"
+        }
+      },
+      "attackRange": 7,
+      "attackSpeedMs": 750,
+      "moveSpeed": 3.4,
+      "critBase": 0.08,
+      "critMult": 1.6,
+      "weapons": [
+        "bow"
+      ],
+      "skillIds": [
+        "archer_power_shot",
+        "archer_earth_spikes",
+        "archer_trap",
+        "archer_rain_of_arrows",
+        "archer_roll",
+        "archer_eagle_eye",
+        "archer_multi_shot",
+        "archer_blazing_arrow",
+        "archer_heartseeker",
+        "archer_grasp_of_thorns",
+        "archer_thousand_arrows"
+      ]
+    },
+    {
+      "id": "assassin",
+      "name": {
+        "en": "Assassin",
+        "he": "מתנקש"
+      },
+      "tagline": {
+        "en": "Twin daggers, blinding speed, the biggest crits in the game.",
+        "he": "שתי פגיונות, מהירות מסנוורת, הקריטים הגדולים ביותר במשחק."
+      },
+      "pros": {
+        "en": [
+          "Highest crit chance and crit multiplier in the game",
+          "Fastest attack speed of any class",
+          "Stealth skill for a clean opening burst"
+        ],
+        "he": [
+          "סיכוי הקריטי והמכפיל הקריטי הגבוהים ביותר במשחק",
+          "מהירות ההתקפה המהירה ביותר מכל מחלקה",
+          "יכולת היעלמות לפתיחה נקייה בנזק פרץ"
+        ]
+      },
+      "cons": {
+        "en": [
+          "Melee range only, like the warrior, but with less HP",
+          "Damage swings harder between good and bad crit luck"
+        ],
+        "he": [
+          "טווח קרב מגע בלבד, כמו הלוחם, אך עם פחות חיים",
+          "הנזק קופץ יותר בין מזל קריטי טוב לרע"
+        ]
+      },
+      "fit": {
+        "en": "Players chasing the single highest hit number in the game and willing to play riskier for it.",
+        "he": "שחקנים שרודפים אחרי מספר המכה הגבוה ביותר במשחק ומוכנים לשחק מסוכן יותר בשביל זה."
+      },
+      "baseStats": {
+        "STR": 20,
+        "DEF": 9,
+        "AGI": 18,
+        "INT": 4
+      },
+      "base": {
+        "hp": 165,
+        "mp": 60
+      },
+      "primary": "STR",
+      "secondary": "AGI",
+      "recommended": {
+        "STR": 5,
+        "DEF": 1,
+        "AGI": 4,
+        "INT": 0
+      },
+      "statNames": {
+        "STR": {
+          "en": "Strength (STR)",
+          "he": "כוח (STR)"
+        },
+        "DEF": {
+          "en": "Defense (DEF)",
+          "he": "הגנה (DEF)"
+        },
+        "AGI": {
+          "en": "Agility (AGI)",
+          "he": "זריזות (AGI)"
+        },
+        "INT": {
+          "en": "Intellect (INT)",
+          "he": "תבונה (INT)"
+        }
+      },
+      "attackRange": 1.1,
+      "attackSpeedMs": 600,
+      "moveSpeed": 3.8,
+      "critBase": 0.1,
+      "critMult": 2,
+      "weapons": [
+        "daggers"
+      ],
+      "skillIds": [
+        "assassin_shadow_dash",
+        "assassin_vanish",
+        "assassin_poison_fan",
+        "assassin_blade_flurry",
+        "assassin_death_mark",
+        "assassin_shadow_clones",
+        "assassin_vipers_kiss",
+        "assassin_smoke_veil",
+        "assassin_reapers_toll",
+        "assassin_blade_tempest",
+        "assassin_requiem"
+      ]
+    }
+  ]
+}

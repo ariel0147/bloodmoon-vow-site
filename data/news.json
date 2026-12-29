@@ -1,0 +1,72 @@
+{
+  "currentVersion": "0.1.0 — Early Access (in development)",
+  "currentFeatures": [
+    { "en": "Four classes — Warrior, Mage, Archer, Assassin — each with its own stats and 11 skills.", "he": "ארבע דמויות — לוחם, קוסמת, קשתית, מתנקש — לכל אחת סטטים ו-11 מיומנויות משלה." },
+    { "en": "Six hunting grounds beyond Haven Keep, up to the Abyssal Rift (level 150), each with its own monsters, a zone boss, and a kill-quest chain — plus a secret final confrontation.", "he": "שישה שטחי ציד מעבר ל-Haven Keep, עד הבקע התהומי (רמה 150), לכל אחד מפלצות, בוס אזור ושרשרת משימות הריגה משלו — ועוד עימות סופי סודי." },
+    { "en": "Gear upgrades from +1 to +15 with jewels — a failed upgrade only drops one level, an item never breaks.", "he": "שדרוגי ציוד מ-+1 עד +15 עם אבנים — שדרוג שנכשל מוריד רק דרגה אחת, הפריט לעולם לא נשבר." },
+    { "en": "Resets past level 100 for a permanent, stacking bonus.", "he": "ריסטים מעבר לרמה 100 לקבלת בונוס קבוע ומצטבר." },
+    { "en": "Auto-hunt, free for every player — no VIP requirement.", "he": "ציד אוטומטי, חינמי לכל שחקן — בלי דרישת VIP." },
+    { "en": "Three tameable pets, each with its own evolution forms.", "he": "שלוש חיות מחמד לאילוף, לכל אחת צורות התפתחות משלה." },
+    { "en": "103 achievements across six categories, plus a Battle Pass with a free track for everyone.", "he": "103 הישגים בשישה קטגוריות, ועוד Battle Pass עם מסלול חינמי לכולם." },
+    { "en": "VIP tiers, cosmetics and an XP boost — never power — for sale.", "he": "דרגות VIP, קוסמטיקה ובוסט XP — לעולם לא כוח — למכירה." },
+    { "en": "Full English and Hebrew support, switchable anytime from the title screen.", "he": "תמיכה מלאה בעברית ובאנגלית, ניתן להחלפה בכל עת ממסך הפתיחה." }
+  ],
+  "nextUpdate": [],
+  "nextUpdateNote": { "en": "No publicly announced plans yet — check back soon.", "he": "אין עדיין תוכניות שפורסמו — בדקו שוב בקרוב." },
+  "history": [
+    {
+      "date": "2026-12-28",
+      "tag": "improve",
+      "title": { "en": "Confirm before selling upgraded gear", "he": "אישור לפני מכירת ציוד משודרג" },
+      "desc": { "en": "The shop now asks you to confirm before selling any item at +1 or higher, so an upgraded piece is never sold by mistake.", "he": "החנות מבקשת עכשיו אישור לפני מכירת פריט ברמת שדרוג +1 ומעלה, כדי שפריט משודרג לעולם לא יימכר בטעות." }
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "improve",
+      "title": { "en": "Haven Keep's throne room rebuilt", "he": "חדר כס המלוכה ב-Haven Keep נבנה מחדש" },
+      "desc": { "en": "The home town's throne room was redone to match its reference art.", "he": "חדר כס המלוכה בעיר הבית עוצב מחדש כך שיתאים לתמונת הייחוס." }
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "improve",
+      "title": { "en": "All four heroes re-rendered at higher resolution", "he": "ארבעת הגיבורים נרנדרו מחדש ברזולוציה גבוהה יותר" },
+      "desc": { "en": "Warrior, Mage, Archer and Assassin all got sharper 160px sprite frames.", "he": "ללוחם, לקוסמת, לקשתית ולמתנקש יש עכשיו פריימי ספרייט חדים יותר בגודל 160 פיקסל." }
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "new",
+      "title": { "en": "New in-game Settings panel", "he": "פאנל הגדרות חדש בתוך המשחק" },
+      "desc": { "en": "A shared Settings screen is now reachable from every scene, alongside a Play Store in-app review prompt.", "he": "מסך הגדרות משותף נגיש עכשיו מכל מסך, לצד בקשת דירוג בתוך האפליקציה." }
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "improve",
+      "title": { "en": "Real painted cosmetic frames and avatars", "he": "מסגרות ואווטארים קוסמטיים מצוירים אמיתיים" },
+      "desc": { "en": "Eight rarity-tiered profile frames and eight avatars replaced the earlier procedural look.", "he": "שמונה מסגרות פרופיל מדורגות-נדירות ושמונה אווטארים החליפו את המראה הפרוצדורלי הקודם." }
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "improve",
+      "title": { "en": "Painted top-bar HUD icons", "he": "אייקוני HUD מצוירים בשורה העליונה" },
+      "desc": { "en": "All eight top-bar icons (achievements, Battle Pass, VIP and more) were repainted by hand, retiring the old procedural set.", "he": "כל שמונת האייקונים בשורה העליונה (הישגים, Battle Pass, VIP ועוד) צוירו מחדש ביד, והחליפו את הסט הפרוצדורלי הישן." }
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "fix",
+      "title": { "en": "Haven Keep's stairs fixed", "he": "תוקנו המדרגות ב-Haven Keep" },
+      "desc": { "en": "The home town's staircase now faces forward and the guards no longer block it.", "he": "מדרגות עיר הבית פונות עכשיו קדימה והשומרים כבר לא חוסמים אותן." }
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "improve",
+      "title": { "en": "Clearer tier-1 assassin daggers", "he": "פגיוני מתנקש בדרגה 1 ברורים יותר" },
+      "desc": { "en": "The assassin's starting daggers were redrawn bigger and easier to read in combat.", "he": "הפגיונות ההתחלתיים של המתנקש צוירו מחדש גדולים וברורים יותר בקרב." }
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "new",
+      "title": { "en": "Painted obstacles and water across all six zones", "he": "מכשולים ומקורות מים מצוירים בכל ששת האזורים" },
+      "desc": { "en": "Every hunting ground — from Greenblade Depths' boulders to the Abyssal Rift's void crystals — now has real painted terrain art instead of placeholders.", "he": "בכל אזור ציד — מהסלעים ב-Greenblade Depths ועד גבישי הריק ב-Abyssal Rift — יש עכשיו גרפיקת שטח מצוירת אמיתית במקום placeholder." }
+    }
+  ]
+}

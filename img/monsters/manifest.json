@@ -1,0 +1,182 @@
+{
+  "mon_goblin_raider": {
+    "file": "monsters/mon_goblin_raider.webp",
+    "source": "sprite-frame",
+    "isBoss": false
+  },
+  "mon_goblin_spearman": {
+    "file": "monsters/mon_goblin_spearman.webp",
+    "source": "sprite-frame",
+    "isBoss": false
+  },
+  "mon_goblin_archer": {
+    "file": "monsters/mon_goblin_archer.webp",
+    "source": "sprite-frame",
+    "isBoss": false
+  },
+  "mon_goblin_shaman": {
+    "file": "monsters/mon_goblin_shaman.webp",
+    "source": "sprite-frame",
+    "isBoss": false
+  },
+  "mon_vampire_bat": {
+    "file": "monsters/mon_vampire_bat.webp",
+    "source": "sprite-frame",
+    "isBoss": false
+  },
+  "mon_black_bear": {
+    "file": "monsters/mon_black_bear.webp",
+    "source": "sprite-frame",
+    "isBoss": false
+  },
+  "mon_ironjaw_wolf": {
+    "file": "monsters/mon_ironjaw_wolf.webp",
+    "source": "sprite-frame",
+    "isBoss": false
+  },
+  "mon_chaos_bear": {
+    "file": "monsters/mon_chaos_bear.webp",
+    "source": "sprite-frame",
+    "isBoss": true
+  },
+  "mon_fungal_brute": {
+    "file": "monsters/mon_fungal_brute.webp",
+    "source": "sprite-frame",
+    "isBoss": false
+  },
+  "mon_dire_wolf": {
+    "file": "monsters/mon_dire_wolf.webp",
+    "source": "sprite-frame",
+    "isBoss": false
+  },
+  "mon_thorn_archer": {
+    "file": "monsters/mon_thorn_archer.webp",
+    "source": "sprite-frame",
+    "isBoss": false
+  },
+  "mon_mosshide_bear": {
+    "file": "monsters/mon_mosshide_bear.webp",
+    "source": "sprite-frame",
+    "isBoss": false
+  },
+  "mon_elder_treant": {
+    "file": "monsters/mon_elder_treant.webp",
+    "source": "sprite-frame",
+    "isBoss": true
+  },
+  "mon_drowned_knight": {
+    "file": "monsters/mon_drowned_knight.webp",
+    "source": "sprite-frame",
+    "isBoss": false
+  },
+  "mon_crypt_stalker": {
+    "file": "monsters/mon_crypt_stalker.webp",
+    "source": "sprite-frame",
+    "isBoss": false
+  },
+  "mon_bone_mage": {
+    "file": "monsters/mon_bone_mage.webp",
+    "source": "sprite-frame",
+    "isBoss": false
+  },
+  "mon_grave_bat": {
+    "file": "monsters/mon_grave_bat.webp",
+    "source": "sprite-frame",
+    "isBoss": false
+  },
+  "mon_sunken_lich": {
+    "file": "monsters/mon_sunken_lich.webp",
+    "source": "sprite-frame",
+    "isBoss": true
+  },
+  "mon_lava_golem": {
+    "file": "monsters/mon_lava_golem.webp",
+    "source": "portrait",
+    "isBoss": false
+  },
+  "mon_red_orc_swordsman": {
+    "file": "monsters/mon_red_orc_swordsman.webp",
+    "source": "portrait",
+    "isBoss": false
+  },
+  "mon_red_orc_archer": {
+    "file": "monsters/mon_red_orc_archer.webp",
+    "source": "portrait",
+    "isBoss": false
+  },
+  "mon_red_orc_shaman": {
+    "file": "monsters/mon_red_orc_shaman.webp",
+    "source": "portrait",
+    "isBoss": false
+  },
+  "mon_red_orc_axeman": {
+    "file": "monsters/mon_red_orc_axeman.webp",
+    "source": "portrait",
+    "isBoss": false
+  },
+  "mon_fire_salamander": {
+    "file": "monsters/mon_fire_salamander.webp",
+    "source": "portrait",
+    "isBoss": false
+  },
+  "mon_fire_giant": {
+    "file": "monsters/mon_fire_giant.webp",
+    "source": "portrait",
+    "isBoss": false
+  },
+  "mon_phoenix": {
+    "file": "monsters/mon_phoenix.webp",
+    "source": "portrait",
+    "isBoss": true
+  },
+  "mon_fallen_paladin": {
+    "file": "monsters/mon_fallen_paladin.webp",
+    "source": "sprite-frame",
+    "isBoss": false
+  },
+  "mon_oathbreaker_knight": {
+    "file": "monsters/mon_oathbreaker_knight.webp",
+    "source": "sprite-frame",
+    "isBoss": false
+  },
+  "mon_gargoyle": {
+    "file": "monsters/mon_gargoyle.webp",
+    "source": "sprite-frame",
+    "isBoss": false
+  },
+  "mon_storm_sentinel": {
+    "file": "monsters/mon_storm_sentinel.webp",
+    "source": "sprite-frame",
+    "isBoss": false
+  },
+  "mon_storm_king": {
+    "file": "monsters/mon_storm_king.webp",
+    "source": "sprite-frame",
+    "isBoss": true
+  },
+  "mon_void_horror": {
+    "file": "monsters/mon_void_horror.webp",
+    "source": "portrait",
+    "isBoss": false
+  },
+  "mon_rift_hound": {
+    "file": "monsters/mon_rift_hound.webp",
+    "source": "portrait",
+    "isBoss": false
+  },
+  "mon_crystal_seer": {
+    "file": "monsters/mon_crystal_seer.webp",
+    "source": "portrait",
+    "isBoss": false
+  },
+  "mon_void_gargoyle": {
+    "file": "monsters/mon_void_gargoyle.webp",
+    "source": "sprite-frame",
+    "isBoss": false
+  },
+  "mon_abyss_lord": {
+    "file": "monsters/mon_abyss_lord.webp",
+    "source": "portrait",
+    "isBoss": true
+  }
+}

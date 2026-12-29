@@ -1,0 +1,82 @@
+{
+  "start": {
+    "goal": {
+      "en": "Bloodmoon Vow is a kill-and-grow action RPG: you fight your way through six hunting grounds, each ending in a zone boss, picking up levels, gold and gear as you go. Every 10 levels past level 100 you can reset back to level 1 for a permanent, stacking bonus and climb again, stronger. There is also a secret, much harder challenge waiting past the last hunting ground — we are not spoiling it here.",
+      "he": "Bloodmoon Vow הוא RPG פעולה של הריגה והתקדמות: נלחמים דרך שישה שטחי ציד, כל אחד מסתיים בבוס אזור, ואוספים רמות, זהב וציוד בדרך. כל 10 רמות מעבר לרמה 100 אפשר לעשות ריסט בחזרה לרמה 1 תמורת בונוס קבוע ומצטבר, ולטפס שוב, חזקים יותר. יש גם אתגר סודי וקשה הרבה יותר שמחכה אחרי שטח הציד האחרון — לא חושפים אותו כאן."
+    },
+    "pickClass": {
+      "en": "Pick one of four classes — Warrior, Mage, Archer or Assassin — each with its own stats, 11 skills, and a different way to fight. You can create more than one character; gold, diamonds, the bank and VIP are shared across all of them. See the Classes section below for a full breakdown of each.",
+      "he": "בוחרים אחת מארבע מחלקות — לוחם, קוסמת, קשתית או מתנקש — לכל אחת סטטים משלה, 11 מיומנויות, ודרך קרב שונה. אפשר ליצור יותר מדמות אחת; זהב, יהלומים, הבנק וה-VIP משותפים לכל הדמויות. פירוט מלא על כל אחת נמצא בחלק הדמויות למטה."
+    },
+    "controls": {
+      "en": "The game plays in landscape. A virtual joystick on the left side moves your hero; the sword button on the right is your basic attack, and the circular buttons around it are your skills. The Char button opens your stats screen (and lets you switch heroes), Map opens the world map, Quests opens your quest log, and the AUTO button toggles auto-hunt on or off.",
+      "he": "המשחק משוחק לרוחב. ג'ויסטיק וירטואלי בצד שמאל מזיז את הגיבור; כפתור החרב בימין הוא ההתקפה הבסיסית, והכפתורים העגולים סביבו הם המיומנויות. כפתור Char פותח את מסך הסטטים (ומאפשר להחליף דמות), Map פותח את מפת העולם, Quests פותח את יומן המשימות, וכפתור AUTO מפעיל או מכבה ציד אוטומטי."
+    },
+    "potions": {
+      "en": "HP and MP potions come in small, medium and large sizes and are sold in every zone's shop. There is a shared 1-second cooldown between potion uses, so you cannot spam them — pick the size that matches how much you actually need to top up.",
+      "he": "שיקויי חיים ומאנה מגיעים בגדלים קטן, בינוני וגדול, ונמכרים בחנות של כל אזור. יש צינון משותף של שנייה אחת בין שימושים בשיקוי, כך שאי אפשר להשתמש בהם ברצף — כדאי לבחור את הגודל שמתאים לכמה שבאמת חסר."
+    },
+    "autoHunt": {
+      "en": "Auto-hunt is free for every player — there is no VIP requirement. Turn it on and your hero will chase and fight monsters inside a hunting radius on its own, firing whichever ready skill the auto-priority order favors (see each class's \"auto-hunt priorities\" below), picking up nearby loot automatically, and using potions when you're hurt. Taking manual control (moving the joystick yourself) pauses auto-hunt briefly so you don't fight it for the stick.",
+      "he": "ציד אוטומטי חינמי לכל שחקן — אין דרישת VIP. מפעילים אותו והגיבור ירדוף ויילחם במפלצות לבד בתוך רדיוס ציד, ישתמש במיומנות המוכנה שהכי מתאימה לפי סדר העדיפויות (ראו \"סדרי עדיפויות לציד אוטומטי\" בכל מחלקה למטה), ילקט שלל קרוב אוטומטית, וישתמש בשיקויים כשנפגע. שליטה ידנית (הזזת הג'ויסטיק בעצמכם) משהה את הציד האוטומטי לרגע כדי שלא תתחרו בו על השליטה."
+    },
+    "firstHour": {
+      "en": ["Pick a class that matches how you like to play (see Classes below) — your first choice isn't permanent, you can make more characters later.", "Clear the starting kill-quests in Greenblade Depths for easy XP, gold and your first gear upgrades.", "Visit the smith and provisions shops in Haven Keep and buy the tier-1 weapon and armor for your class.", "Upgrade your starting weapon to +1–+3 right away — those levels are guaranteed to succeed and the fee is small.", "Turn on auto-hunt once you have a few skills unlocked, and let it farm while you explore the map and quests."],
+      "he": ["בוחרים מחלקה שמתאימה לסגנון המשחק הרצוי (ראו דמויות למטה) — הבחירה הראשונה לא קבועה, אפשר ליצור דמויות נוספות אחר כך.", "משלימים את משימות ההריגה ההתחלתיות ב-Greenblade Depths לקבלת XP, זהב ושדרוגי ציוד ראשונים בקלות.", "מבקרים בחנות הנפח ובחנות הצידה ב-Haven Keep וקונים את הנשק והשריון מדרגה 1 של המחלקה.", "משדרגים את הנשק ההתחלתי ל-+1 עד +3 מיד — הדרגות האלה מצליחות תמיד והעלות קטנה.", "מפעילים ציד אוטומטי ברגע שיש כמה מיומנויות פתוחות, ונותנים לו לחוות בזמן שחוקרים את המפה והמשימות."]
+    }
+  },
+  "classesIntro": {
+    "en": "Every number below comes straight from the game's own class and skill data — including the auto-hunt priority order, which decides what a class casts first when you're not holding the stick yourself.",
+    "he": "כל מספר למטה מגיע ישירות מנתוני המחלקות והמיומנויות של המשחק עצמו — כולל סדר העדיפויות לציד אוטומטי, שקובע מה המחלקה מפעילה קודם כשלא אתם אוחזים בשליטה."
+  },
+  "gearIntro": {
+    "en": "Gear has eight slots (weapon, shield, helm, armor, gloves, pants, boots, ring) across four rarities. A rarity isn't a different item — it's the same base piece rolled at a stat multiplier, with bonus random stats on top for rare and above.",
+    "he": "לציוד יש שמונה משבצות (נשק, מגן, קסדה, שריון, כפפות, מכנסיים, מגפיים, טבעת) בארבע דרגות נדירות. דרגת נדירות היא לא פריט אחר — היא אותו פריט בסיסי עם מכפיל סטטים, ועם סטטים אקראיים נוספים מדרגת rare ומעלה."
+  },
+  "gearRarity": {
+    "en": "The multiplier and bonus-stat count for each rarity, and the random stat pool those bonus rolls are drawn from:",
+    "he": "המכפיל ומספר הסטטים הנוספים לכל דרגת נדירות, ומאגר הסטטים האקראי שמהם נבחרים הסטטים הנוספים:"
+  },
+  "gearTiersNote": {
+    "en": "Gear also comes in four power tiers by the level you can use them at — tier 2 (level 30+) glows azure, tier 3 (level 75+) glows gold, and tier 4 (level 125+) glows void violet.",
+    "he": "לציוד יש גם ארבע דרגות עוצמה לפי הרמה שבה אפשר להשתמש בהן — דרגה 2 (רמה 30+) זוהרת בתכלת, דרגה 3 (רמה 75+) זוהרת בזהב, ודרגה 4 (רמה 125+) זוהרת בסגול-ריק."
+  },
+  "upgradesIntro": {
+    "en": "Every piece of gear can be enchanted from +1 up to +15. Each attempt consumes a jewel (the required tier changes as you climb), a gold fee, and rolls against a success chance. Succeed and the item gains one level and a permanent stat bonus; fail without protection and it drops back exactly one level — it is never destroyed.",
+    "he": "כל פריט ציוד אפשר לשדרג מ-+1 עד +15. כל ניסיון צורך אבן (הדרגה הנדרשת משתנה ככל שמטפסים), עמלת זהב, ומטיל סיכוי הצלחה. הצלחה מעניקה לפריט דרגה אחת ובונוס סטטים קבוע; כישלון בלי הגנה מוריד את הפריט דרגה אחת בדיוק — הוא אף פעם לא נהרס."
+  },
+  "upgradesProtection": {
+    "en": "Charm of Warding is an optional item you can use on any single attempt: it's consumed whether the attempt succeeds or fails, but on a failure the item simply stays at its current level instead of dropping. It's worth saving for the high-value, low-chance attempts from +10 and up.",
+    "he": "Charm of Warding הוא פריט אופציונלי שאפשר להשתמש בו בכל ניסיון בודד: הוא נצרך בין אם הניסיון הצליח ובין אם לא, אבל בכישלון הפריט פשוט נשאר בדרגתו הנוכחית במקום לרדת. כדאי לשמור אותו לניסיונות היקרים ובעלי הסיכוי הנמוך מ-+10 ומעלה."
+  },
+  "resetsIntro": {
+    "en": "A reset sends your character back to level 1 in exchange for a permanent, stacking combat bonus — your fastest way to keep growing once you've hit the level cap for your current reset count.",
+    "he": "ריסט מחזיר את הדמות לרמה 1 תמורת בונוס קרב קבוע ומצטבר — הדרך המהירה ביותר להמשיך להתחזק ברגע שהגעתם לתקרת הרמה של מספר הריסטים הנוכחי שלכם."
+  },
+  "resetsKeep": {
+    "en": [
+      { "k": { "en": "Level", "he": "רמה" }, "v": { "en": "Resets to 1", "he": "מתאפסת ל-1" } },
+      { "k": { "en": "Reset count & its permanent bonus", "he": "מספר הריסטים והבונוס הקבוע שלו" }, "v": { "en": "Kept — it stacks with every future reset", "he": "נשמר — ומצטבר עם כל ריסט עתידי" } },
+      { "k": { "en": "Gear, inventory, bank, gold, diamonds", "he": "ציוד, תיק, בנק, זהב, יהלומים" }, "v": { "en": "Kept in full", "he": "נשמרים במלואם" } },
+      { "k": { "en": "Quest completion & permanent quest-reward stats", "he": "השלמת משימות וסטטים קבועים ממשימות" }, "v": { "en": "Kept", "he": "נשמרים" } },
+      { "k": { "en": "Achievements, pets, Battle Pass, VIP", "he": "הישגים, חיות מחמד, Battle Pass, VIP" }, "v": { "en": "Kept", "he": "נשמרים" } }
+    ]
+  },
+  "resetsExample": {
+    "en": "A character can reset starting at level 100, gains 10 effective levels per reset toward the next reset's requirement, and the level cap after resets is 150. Each reset's permanent bonus (bonusPerReset) adds to every reset you've already banked, and 25% of the XP needed to level up again carries over (repeatableXpPerReset) so the regrind isn't a full repeat of the first climb.",
+    "he": "אפשר לעשות ריסט החל מרמה 100, כל ריסט מוסיף 10 רמות אפקטיביות לדרישה של הריסט הבא, ותקרת הרמה אחרי ריסטים היא 150. הבונוס הקבוע של כל ריסט (bonusPerReset) מצטרף לכל הריסטים שכבר נצברו, ו-25% מה-XP הדרוש לעלות רמה שוב נשמר (repeatableXpPerReset) כך שהטיפוס החוזר הוא לא חזרה מלאה על הטיפוס הראשון."
+  },
+  "systems": {
+    "petsIntro": { "en": "Three tameable pets, each with three evolution forms that raise its stat bonuses and strengthen its passive ability. Evolving a pet costs a stack of a specific material — Shard of Starlight for the first evolution, Core of the Voidbound for the second.", "he": "שלוש חיות מחמד לאילוף, לכל אחת שלוש צורות התפתחות שמעלות את בונוסי הסטטים שלה ומחזקות את היכולת הפסיבית. התפתחות חיית מחמד עולה כמות של חומר מסוים — שברירי כוכב להתפתחות הראשונה, גרעין חסר-תחתית להתפתחות השנייה." },
+    "achievementsIntro": { "en": "103 achievements across six categories — Ascension (levels, resets, quests), Slayer (kill counts, per-zone and per-monster), Bosses, Exploration (zones entered), Forge (upgrades, gold, potions) and Collection (pets, loot by rarity, materials). Most reward gold; the hardest tiers also reward an exclusive cosmetic.", "he": "103 הישגים בשש קטגוריות — עלייה (רמות, ריסטים, משימות), ציד (מספרי הריגות, לפי אזור ולפי מפלצת), בוסים, חקירה (כניסה לאזורים), כור-היתוך (שדרוגים, זהב, שיקויים) ואיסוף (חיות מחמד, שלל לפי נדירות, חומרים). רוב ההישגים מעניקים זהב; הדרגות הקשות ביותר מעניקות גם קוסמטיקה בלעדית." },
+    "vipIntro": { "en": "VIP never sells power. Its three tiers (each a 30-day subscription) grant an XP bonus, extra bank slots, and exclusive cosmetic frames/names/auras — never a stat, a gear item, or a damage bonus. The shop also sells timed XP boosts, cosmetics and diamond packs, plus a Battle Pass with a free track available to every player.", "he": "VIP אף פעם לא מוכר כוח. שלוש הדרגות שלו (כל אחת מנוי ל-30 יום) מעניקות בונוס XP, משבצות בנק נוספות, ומסגרות/שמות/הילות קוסמטיים בלעדיים — לעולם לא סטט, פריט ציוד, או בונוס נזק. החנות מוכרת גם בוסטים זמניים של XP, קוסמטיקה וחבילות יהלומים, ועוד Battle Pass עם מסלול חינמי הזמין לכל שחקן." }
+  },
+  "glossary": [
+    { "term": { "en": "Zone boss", "he": "בוס אזור" }, "def": { "en": "A unique, much stronger monster guarding the exit of each hunting ground.", "he": "מפלצת ייחודית חזקה בהרבה ששומרת על היציאה מכל שטח ציד." } },
+    { "term": { "en": "Auto-priority", "he": "עדיפות אוטומטית" }, "def": { "en": "The order auto-hunt tries a class's skills in when more than one is ready.", "he": "הסדר שבו ציד אוטומטי מנסה את מיומנויות המחלקה כשיותר מאחת מוכנה." } },
+    { "term": { "en": "Gear tier", "he": "דרגת ציוד" }, "def": { "en": "A power bracket for gear, unlocked by character level (tiers 1–4).", "he": "קטגוריית עוצמה לציוד, נפתחת לפי רמת הדמות (דרגות 1–4)." } },
+    { "term": { "en": "Rarity", "he": "נדירות" }, "def": { "en": "Common, rare, epic or legendary — a stat multiplier plus bonus random stats on the same base item.", "he": "רגיל, נדיר, אפי או אגדי — מכפיל סטטים ועוד סטטים אקראיים נוספים על אותו פריט בסיס." } },
+    { "term": { "en": "Reset", "he": "ריסט" }, "def": { "en": "Returning to level 1 for a permanent, stacking combat bonus.", "he": "חזרה לרמה 1 תמורת בונוס קרב קבוע ומצטבר." } },
+    { "term": { "en": "Charm of Warding", "he": "קמע המגן" }, "def": { "en": "An item that prevents an upgrade's level-drop on failure (still consumed either way).", "he": "פריט שמונע את ירידת הדרגה בשדרוג שנכשל (עדיין נצרך בכל מקרה)." } }
+  ]
+}

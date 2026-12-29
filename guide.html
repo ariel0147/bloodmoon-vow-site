@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Game Guide — Bloodmoon Vow</title>
+<meta name="description" content="The full Bloodmoon Vow game guide: zones, monsters, bosses, classes, gear, upgrades, resets and more, with exact numbers from the game's own data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Frank+Ruhl+Libre:wght@600;700&family=Inter:wght@400;500;600;700&family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/guide.css">
+</head>
+<body>
+<div id="site-nav" data-page="guide"></div>
+
+<section class="page-head">
+  <div class="wrap">
+    <h2 class="glow-sub" data-i18n="guide.title"></h2>
+    <p style="color:var(--text-dim)" data-i18n="guide.intro"></p>
+    <input class="guide-search" id="guideSearch" type="search" data-i18n-ph="search.placeholder">
+  </div>
+</section>
+
+<div class="guide-layout wrap">
+  <nav class="guide-toc" id="guideToc" aria-label="Table of contents">
+    <div class="toc-title" data-i18n="toc.title"></div>
+    <a href="#start" data-i18n="guide.start.title"></a>
+    <a href="#zones" data-i18n="guide.zones.title"></a>
+    <a href="#classes" data-i18n="guide.classes.title"></a>
+    <a href="#gear" data-i18n="guide.gear.title"></a>
+    <a href="#upgrades" data-i18n="guide.upgrades.title"></a>
+    <a href="#resets" data-i18n="guide.resets.title"></a>
+    <a href="#systems" data-i18n="guide.systems.title"></a>
+  </nav>
+
+  <div class="guide-content">
+
+    <section id="start" class="guide-section">
+      <h2 data-i18n="guide.start.title"></h2>
+      <h3 data-i18n="guide.start.goal"></h3>
+      <p data-copy="start.goal"></p>
+      <h3 data-i18n="guide.start.pickClass"></h3>
+      <p data-copy="start.pickClass"></p>
+      <h3 data-i18n="guide.start.controls"></h3>
+      <p data-copy="start.controls"></p>
+      <h3 data-i18n="guide.start.potions"></h3>
+      <p data-copy="start.potions"></p>
+      <h3 data-i18n="guide.start.autoHunt"></h3>
+      <p data-copy="start.autoHunt"></p>
+      <h3 data-i18n="guide.start.firstHour"></h3>
+      <ol id="firstHourList" class="checklist"></ol>
+    </section>
+
+    <section id="zones" class="guide-section">
+      <h2 data-i18n="guide.zones.title"></h2>
+      <div id="zonesMount"></div>
+    </section>
+
+    <section id="classes" class="guide-section">
+      <h2 data-i18n="guide.classes.title"></h2>
+      <p data-copy="classesIntro"></p>
+      <div class="class-tabs" id="classTabs"></div>
+      <div id="classesMount"></div>
+    </section>
+
+    <section id="gear" class="guide-section">
+      <h2 data-i18n="guide.gear.title"></h2>
+      <p data-copy="gearIntro"></p>
+      <div id="rarityTableMount"></div>
+      <p data-copy="gearTiersNote"></p>
+      <div class="gear-filters">
+        <label><span data-i18n="guide.gear.filterClass"></span>
+          <select id="gearClassFilter"></select>
+        </label>
+        <label><span data-i18n="guide.gear.filterSlot"></span>
+          <select id="gearSlotFilter"></select>
+        </label>
+      </div>
+      <div class="table-scroll frame" id="gearTableMount"></div>
+    </section>
+
+    <section id="upgrades" class="guide-section">
+      <h2 data-i18n="guide.upgrades.title"></h2>
+      <p data-copy="upgradesIntro"></p>
+      <div class="table-scroll frame" id="upgradeTableMount"></div>
+      <p data-copy="upgradesProtection"></p>
+    </section>
+
+    <section id="resets" class="guide-section">
+      <h2 data-i18n="guide.resets.title"></h2>
+      <p data-copy="resetsIntro"></p>
+      <h3 data-i18n="guide.resets.whatKeeps"></h3>
+      <div class="table-scroll frame" id="resetsKeepMount"></div>
+      <p data-copy="resetsExample"></p>
+    </section>
+
+    <section id="systems" class="guide-section">
+      <h2 data-i18n="guide.systems.title"></h2>
+      <h3 data-i18n="guide.systems.pets"></h3>
+      <p data-copy="systems.petsIntro"></p>
+      <div id="petsMount"></div>
+      <h3 data-i18n="guide.systems.achievements"></h3>
+      <p data-copy="systems.achievementsIntro"></p>
+      <div id="achMount"></div>
+      <h3 data-i18n="guide.systems.store"></h3>
+      <p data-copy="systems.vipIntro"></p>
+      <div id="storeMount"></div>
+      <h3 data-i18n="guide.systems.glossary"></h3>
+      <dl id="glossaryMount" class="glossary"></dl>
+    </section>
+
+  </div>
+</div>
+
+<div id="site-footer"></div>
+
+<script src="js/i18n.js"></script>
+<script src="js/common.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/guide.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+{
+  "levels": [
+    {
+      "level": 1,
+      "jewel": "jewel_azure",
+      "chance": 1,
+      "fee": 40,
+      "statBonusPct": 5
+    },
+    {
+      "level": 2,
+      "jewel": "jewel_azure",
+      "chance": 1,
+      "fee": 160,
+      "statBonusPct": 10
+    },
+    {
+      "level": 3,
+      "jewel": "jewel_azure",
+      "chance": 1,
+      "fee": 360,
+      "statBonusPct": 15
+    },
+    {
+      "level": 4,
+      "jewel": "jewel_azure",
+      "chance": 0.9,
+      "fee": 640,
+      "statBonusPct": 20
+    },
+    {
+      "level": 5,
+      "jewel": "jewel_azure",
+      "chance": 0.8,
+      "fee": 1000,
+      "statBonusPct": 25
+    },
+    {
+      "level": 6,
+      "jewel": "jewel_azure",
+      "chance": 0.7,
+      "fee": 1440,
+      "statBonusPct": 30
+    },
+    {
+      "level": 7,
+      "jewel": "jewel_radiance",
+      "chance": 0.6,
+      "fee": 1960,
+      "statBonusPct": 38
+    },
+    {
+      "level": 8,
+      "jewel": "jewel_radiance",
+      "chance": 0.5,
+      "fee": 2560,
+      "statBonusPct": 46
+    },
+    {
+      "level": 9,
+      "jewel": "jewel_radiance",
+      "chance": 0.45,
+      "fee": 3240,
+      "statBonusPct": 54
+    },
+    {
+      "level": 10,
+      "jewel": "jewel_legend",
+      "chance": 0.4,
+      "fee": 4000,
+      "statBonusPct": 66
+    },
+    {
+      "level": 11,
+      "jewel": "jewel_legend",
+      "chance": 0.35,
+      "fee": 4840,
+      "statBonusPct": 78
+    },
+    {
+      "level": 12,
+      "jewel": "jewel_legend",
+      "chance": 0.3,
+      "fee": 5760,
+      "statBonusPct": 90
+    },
+    {
+      "level": 13,
+      "jewel": "jewel_legend",
+      "chance": 0.25,
+      "fee": 6760,
+      "statBonusPct": 105
+    },
+    {
+      "level": 14,
+      "jewel": "jewel_legend",
+      "chance": 0.2,
+      "fee": 7840,
+      "statBonusPct": 120
+    },
+    {
+      "level": 15,
+      "jewel": "jewel_legend",
+      "chance": 0.15,
+      "fee": 9000,
+      "statBonusPct": 135
+    }
+  ],
+  "failDrop": 1,
+  "protectionItem": "charm_warding"
+}

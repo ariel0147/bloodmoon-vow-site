@@ -1,0 +1,1148 @@
+{
+  "skills": [
+    {
+      "id": "warrior_cleave",
+      "classId": "warrior",
+      "name": {
+        "en": "Cleave",
+        "he": "בקיעה"
+      },
+      "unlockLevel": 1,
+      "shape": "cone",
+      "at": "self",
+      "hits": 1,
+      "damageMult": 1.6,
+      "damageText": {
+        "en": "160% weapon damage",
+        "he": "160% מנזק הנשק"
+      },
+      "scalesWith": "STR",
+      "mpCost": 8,
+      "cooldownMs": 3000,
+      "effect": null,
+      "effectMs": 0,
+      "effectPower": 0,
+      "autoPriority": 9,
+      "range": 2,
+      "splashRadius": 0
+    },
+    {
+      "id": "warrior_berserk",
+      "classId": "warrior",
+      "name": {
+        "en": "Berserk",
+        "he": "זעם קרב"
+      },
+      "unlockLevel": 5,
+      "shape": "self",
+      "at": "self",
+      "hits": 1,
+      "damageMult": 0,
+      "damageText": {
+        "en": "a self-buff that raises damage",
+        "he": "באף עצמי שמעלה נזק"
+      },
+      "scalesWith": "STR",
+      "mpCost": 14,
+      "cooldownMs": 18000,
+      "effect": "berserk",
+      "effectMs": 8000,
+      "effectPower": 0.4,
+      "autoPriority": 10,
+      "range": 0,
+      "splashRadius": 0
+    },
+    {
+      "id": "warrior_shield_bash",
+      "classId": "warrior",
+      "name": {
+        "en": "Shield Bash",
+        "he": "מכת מגן"
+      },
+      "unlockLevel": 10,
+      "shape": "single",
+      "at": "target",
+      "hits": 1,
+      "damageMult": 1.2,
+      "damageText": {
+        "en": "120% weapon damage",
+        "he": "120% מנזק הנשק"
+      },
+      "scalesWith": "STR",
+      "mpCost": 10,
+      "cooldownMs": 8000,
+      "effect": "stun",
+      "effectMs": 1500,
+      "effectPower": 0,
+      "autoPriority": 11,
+      "range": 1.5,
+      "splashRadius": 0
+    },
+    {
+      "id": "warrior_war_cry",
+      "classId": "warrior",
+      "name": {
+        "en": "War Cry",
+        "he": "צעקת מלחמה"
+      },
+      "unlockLevel": 20,
+      "shape": "self",
+      "at": "self",
+      "hits": 1,
+      "damageMult": 0,
+      "damageText": {
+        "en": "a self-buff that raises defense",
+        "he": "באף עצמי שמעלה הגנה"
+      },
+      "scalesWith": "STR",
+      "mpCost": 20,
+      "cooldownMs": 20000,
+      "effect": "buff_def",
+      "effectMs": 8000,
+      "effectPower": 0.5,
+      "autoPriority": 1,
+      "range": 0,
+      "splashRadius": 0
+    },
+    {
+      "id": "warrior_charge",
+      "classId": "warrior",
+      "name": {
+        "en": "Charge",
+        "he": "הסתערות"
+      },
+      "unlockLevel": 35,
+      "shape": "dash",
+      "at": "self",
+      "hits": 1,
+      "damageMult": 2,
+      "damageText": {
+        "en": "200% weapon damage",
+        "he": "200% מנזק הנשק"
+      },
+      "scalesWith": "STR",
+      "mpCost": 18,
+      "cooldownMs": 10000,
+      "effect": "stun",
+      "effectMs": 1000,
+      "effectPower": 0,
+      "autoPriority": 8,
+      "range": 5,
+      "splashRadius": 0
+    },
+    {
+      "id": "warrior_earthsplitter",
+      "classId": "warrior",
+      "name": {
+        "en": "Earthsplitter",
+        "he": "בוקע אדמה"
+      },
+      "unlockLevel": 50,
+      "shape": "line",
+      "at": "self",
+      "hits": 1,
+      "damageMult": 3.2,
+      "damageText": {
+        "en": "320% weapon damage",
+        "he": "320% מנזק הנשק"
+      },
+      "scalesWith": "STR",
+      "mpCost": 30,
+      "cooldownMs": 12000,
+      "effect": null,
+      "effectMs": 0,
+      "effectPower": 0,
+      "autoPriority": 4,
+      "range": 7,
+      "splashRadius": 0
+    },
+    {
+      "id": "mage_frost_nova",
+      "classId": "mage",
+      "name": {
+        "en": "Frost Nova",
+        "he": "נובת קרח"
+      },
+      "unlockLevel": 1,
+      "shape": "circle",
+      "at": "self",
+      "hits": 1,
+      "damageMult": 1,
+      "damageText": {
+        "en": "100% weapon damage",
+        "he": "100% מנזק הנשק"
+      },
+      "scalesWith": "INT",
+      "mpCost": 18,
+      "cooldownMs": 9000,
+      "effect": "freeze",
+      "effectMs": 2000,
+      "effectPower": 0,
+      "autoPriority": 10,
+      "range": 0,
+      "splashRadius": 0
+    },
+    {
+      "id": "mage_fireball",
+      "classId": "mage",
+      "name": {
+        "en": "Fireball",
+        "he": "כדור אש"
+      },
+      "unlockLevel": 20,
+      "shape": "single",
+      "at": "target",
+      "hits": 1,
+      "damageMult": 2.2,
+      "damageText": {
+        "en": "220% weapon damage",
+        "he": "220% מנזק הנשק"
+      },
+      "scalesWith": "INT",
+      "mpCost": 12,
+      "cooldownMs": 2500,
+      "effect": null,
+      "effectMs": 0,
+      "effectPower": 0,
+      "autoPriority": 8,
+      "range": 7,
+      "splashRadius": 1.5
+    },
+    {
+      "id": "mage_arcane_storm",
+      "classId": "mage",
+      "name": {
+        "en": "Arcane Storm",
+        "he": "סערת קסם"
+      },
+      "unlockLevel": 10,
+      "shape": "circle",
+      "at": "target",
+      "hits": 1,
+      "damageMult": 1.8,
+      "damageText": {
+        "en": "180% weapon damage",
+        "he": "180% מנזק הנשק"
+      },
+      "scalesWith": "INT",
+      "mpCost": 26,
+      "cooldownMs": 10000,
+      "effect": null,
+      "effectMs": 0,
+      "effectPower": 0,
+      "autoPriority": 9,
+      "range": 7,
+      "splashRadius": 0
+    },
+    {
+      "id": "mage_chain_lightning",
+      "classId": "mage",
+      "name": {
+        "en": "Chain Lightning",
+        "he": "שרשרת ברקים"
+      },
+      "unlockLevel": 5,
+      "shape": "single",
+      "at": "target",
+      "hits": 1,
+      "damageMult": 1.6,
+      "damageText": {
+        "en": "160% weapon damage",
+        "he": "160% מנזק הנשק"
+      },
+      "scalesWith": "INT",
+      "mpCost": 20,
+      "cooldownMs": 5000,
+      "effect": null,
+      "effectMs": 0,
+      "effectPower": 0,
+      "autoPriority": 5,
+      "range": 7,
+      "splashRadius": 0
+    },
+    {
+      "id": "mage_blink",
+      "classId": "mage",
+      "name": {
+        "en": "Blink",
+        "he": "ניצנוץ"
+      },
+      "unlockLevel": 35,
+      "shape": "dash",
+      "at": "self",
+      "hits": 1,
+      "damageMult": 0,
+      "damageText": {
+        "en": "0% weapon damage",
+        "he": "0% מנזק הנשק"
+      },
+      "scalesWith": "INT",
+      "mpCost": 15,
+      "cooldownMs": 8000,
+      "effect": null,
+      "effectMs": 0,
+      "effectPower": 0,
+      "autoPriority": 11,
+      "range": 5,
+      "splashRadius": 0
+    },
+    {
+      "id": "mage_meteor",
+      "classId": "mage",
+      "name": {
+        "en": "Meteor",
+        "he": "מטאור"
+      },
+      "unlockLevel": 50,
+      "shape": "circle",
+      "at": "target",
+      "hits": 1,
+      "damageMult": 4,
+      "damageText": {
+        "en": "400% weapon damage",
+        "he": "400% מנזק הנשק"
+      },
+      "scalesWith": "INT",
+      "mpCost": 45,
+      "cooldownMs": 15000,
+      "effect": null,
+      "effectMs": 0,
+      "effectPower": 0,
+      "autoPriority": 2,
+      "range": 8,
+      "splashRadius": 0
+    },
+    {
+      "id": "archer_power_shot",
+      "classId": "archer",
+      "name": {
+        "en": "Power Shot",
+        "he": "יריית כוח"
+      },
+      "unlockLevel": 1,
+      "shape": "line",
+      "at": "self",
+      "hits": 1,
+      "damageMult": 2,
+      "damageText": {
+        "en": "200% weapon damage",
+        "he": "200% מנזק הנשק"
+      },
+      "scalesWith": "AGI",
+      "mpCost": 10,
+      "cooldownMs": 4000,
+      "effect": null,
+      "effectMs": 0,
+      "effectPower": 0,
+      "autoPriority": 8,
+      "range": 8,
+      "splashRadius": 0
+    },
+    {
+      "id": "archer_earth_spikes",
+      "classId": "archer",
+      "name": {
+        "en": "Earth Spikes",
+        "he": "שיפודי אדמה"
+      },
+      "unlockLevel": 5,
+      "shape": "circle",
+      "at": "target",
+      "hits": 1,
+      "damageMult": 1.2,
+      "damageText": {
+        "en": "120% weapon damage",
+        "he": "120% מנזק הנשק"
+      },
+      "scalesWith": "AGI",
+      "mpCost": 14,
+      "cooldownMs": 7000,
+      "effect": "slow",
+      "effectMs": 3000,
+      "effectPower": 0.4,
+      "autoPriority": 9,
+      "range": 6,
+      "splashRadius": 0
+    },
+    {
+      "id": "archer_trap",
+      "classId": "archer",
+      "name": {
+        "en": "Trap",
+        "he": "מלכודת"
+      },
+      "unlockLevel": 10,
+      "shape": "circle",
+      "at": "target",
+      "hits": 1,
+      "damageMult": 0.8,
+      "damageText": {
+        "en": "80% weapon damage",
+        "he": "80% מנזק הנשק"
+      },
+      "scalesWith": "AGI",
+      "mpCost": 10,
+      "cooldownMs": 9000,
+      "effect": "stun",
+      "effectMs": 1500,
+      "effectPower": 0,
+      "autoPriority": 10,
+      "range": 6,
+      "splashRadius": 0
+    },
+    {
+      "id": "archer_rain_of_arrows",
+      "classId": "archer",
+      "name": {
+        "en": "Rain of Arrows",
+        "he": "גשם חצים"
+      },
+      "unlockLevel": 20,
+      "shape": "circle",
+      "at": "target",
+      "hits": 3,
+      "damageMult": 0.9,
+      "damageText": {
+        "en": "90% weapon damage",
+        "he": "90% מנזק הנשק"
+      },
+      "scalesWith": "AGI",
+      "mpCost": 24,
+      "cooldownMs": 10000,
+      "effect": null,
+      "effectMs": 0,
+      "effectPower": 0,
+      "autoPriority": 4,
+      "range": 7,
+      "splashRadius": 0
+    },
+    {
+      "id": "archer_roll",
+      "classId": "archer",
+      "name": {
+        "en": "Roll",
+        "he": "גלגול"
+      },
+      "unlockLevel": 35,
+      "shape": "dash",
+      "at": "self",
+      "hits": 1,
+      "damageMult": 0,
+      "damageText": {
+        "en": "0% weapon damage",
+        "he": "0% מנזק הנשק"
+      },
+      "scalesWith": "AGI",
+      "mpCost": 8,
+      "cooldownMs": 6000,
+      "effect": null,
+      "effectMs": 0,
+      "effectPower": 0,
+      "autoPriority": 11,
+      "range": 4,
+      "splashRadius": 0
+    },
+    {
+      "id": "archer_eagle_eye",
+      "classId": "archer",
+      "name": {
+        "en": "Eagle Eye",
+        "he": "עין הנשר"
+      },
+      "unlockLevel": 50,
+      "shape": "self",
+      "at": "self",
+      "hits": 1,
+      "damageMult": 0,
+      "damageText": {
+        "en": "a self-buff that raises movement speed",
+        "he": "באף עצמי שמעלה מהירות תנועה"
+      },
+      "scalesWith": "AGI",
+      "mpCost": 25,
+      "cooldownMs": 25000,
+      "effect": "buff_speed",
+      "effectMs": 10000,
+      "effectPower": 0.4,
+      "autoPriority": 1,
+      "range": 0,
+      "splashRadius": 0
+    },
+    {
+      "id": "assassin_shadow_dash",
+      "classId": "assassin",
+      "name": {
+        "en": "Shadow Dash",
+        "he": "זינוק צל"
+      },
+      "unlockLevel": 1,
+      "shape": "dash",
+      "at": "self",
+      "hits": 1,
+      "damageMult": 1.8,
+      "damageText": {
+        "en": "180% weapon damage",
+        "he": "180% מנזק הנשק"
+      },
+      "scalesWith": "STR",
+      "mpCost": 10,
+      "cooldownMs": 5000,
+      "effect": null,
+      "effectMs": 0,
+      "effectPower": 0,
+      "autoPriority": 10,
+      "range": 4,
+      "splashRadius": 0
+    },
+    {
+      "id": "assassin_blade_flurry",
+      "classId": "assassin",
+      "name": {
+        "en": "Blade Flurry",
+        "he": "סערת להבים"
+      },
+      "unlockLevel": 20,
+      "shape": "single",
+      "at": "target",
+      "hits": 3,
+      "damageMult": 0.8,
+      "damageText": {
+        "en": "80% weapon damage",
+        "he": "80% מנזק הנשק"
+      },
+      "scalesWith": "STR",
+      "mpCost": 12,
+      "cooldownMs": 4000,
+      "effect": null,
+      "effectMs": 0,
+      "effectPower": 0,
+      "autoPriority": 9,
+      "range": 1.3,
+      "splashRadius": 0
+    },
+    {
+      "id": "assassin_poison_fan",
+      "classId": "assassin",
+      "name": {
+        "en": "Poison Fan",
+        "he": "מאוורר רעל"
+      },
+      "unlockLevel": 10,
+      "shape": "cone",
+      "at": "self",
+      "hits": 1,
+      "damageMult": 0.7,
+      "damageText": {
+        "en": "70% weapon damage",
+        "he": "70% מנזק הנשק"
+      },
+      "scalesWith": "STR",
+      "mpCost": 14,
+      "cooldownMs": 7000,
+      "effect": "bleed",
+      "effectMs": 3000,
+      "effectPower": 0.3,
+      "autoPriority": 11,
+      "range": 3,
+      "splashRadius": 0
+    },
+    {
+      "id": "assassin_vanish",
+      "classId": "assassin",
+      "name": {
+        "en": "Vanish",
+        "he": "היעלמות"
+      },
+      "unlockLevel": 5,
+      "shape": "self",
+      "at": "self",
+      "hits": 1,
+      "damageMult": 0,
+      "damageText": {
+        "en": "a self-buff that turns the hero invisible",
+        "he": "באף עצמי שהופך את הגיבור לבלתי-נראה"
+      },
+      "scalesWith": "STR",
+      "mpCost": 15,
+      "cooldownMs": 14000,
+      "effect": "stealth",
+      "effectMs": 4000,
+      "effectPower": 0,
+      "autoPriority": 1,
+      "range": 0,
+      "splashRadius": 0
+    },
+    {
+      "id": "assassin_death_mark",
+      "classId": "assassin",
+      "name": {
+        "en": "Death Mark",
+        "he": "תו מות"
+      },
+      "unlockLevel": 35,
+      "shape": "single",
+      "at": "target",
+      "hits": 1,
+      "damageMult": 5,
+      "damageText": {
+        "en": "500% weapon damage",
+        "he": "500% מנזק הנשק"
+      },
+      "scalesWith": "STR",
+      "mpCost": 30,
+      "cooldownMs": 12000,
+      "effect": null,
+      "effectMs": 0,
+      "effectPower": 0,
+      "autoPriority": 3,
+      "range": 1.5,
+      "splashRadius": 0
+    },
+    {
+      "id": "assassin_shadow_clones",
+      "classId": "assassin",
+      "name": {
+        "en": "Shadow Clones",
+        "he": "שיכפולי צל"
+      },
+      "unlockLevel": 50,
+      "shape": "circle",
+      "at": "self",
+      "hits": 4,
+      "damageMult": 0.7,
+      "damageText": {
+        "en": "70% weapon damage",
+        "he": "70% מנזק הנשק"
+      },
+      "scalesWith": "STR",
+      "mpCost": 28,
+      "cooldownMs": 11000,
+      "effect": null,
+      "effectMs": 0,
+      "effectPower": 0,
+      "autoPriority": 6,
+      "range": 0,
+      "splashRadius": 0
+    },
+    {
+      "id": "warrior_azure_chains",
+      "classId": "warrior",
+      "name": {
+        "en": "Azure Chains",
+        "he": "שלשלאות תכלת"
+      },
+      "unlockLevel": 65,
+      "shape": "circle",
+      "at": "self",
+      "hits": 1,
+      "damageMult": 1.4,
+      "damageText": {
+        "en": "140% weapon damage",
+        "he": "140% מנזק הנשק"
+      },
+      "scalesWith": "STR",
+      "mpCost": 30,
+      "cooldownMs": 12000,
+      "effect": "pull",
+      "effectMs": 0,
+      "effectPower": 3,
+      "autoPriority": 6,
+      "range": 0,
+      "splashRadius": 0
+    },
+    {
+      "id": "warrior_whirlwind",
+      "classId": "warrior",
+      "name": {
+        "en": "Whirlwind",
+        "he": "סופת רוחות"
+      },
+      "unlockLevel": 80,
+      "shape": "circle",
+      "at": "self",
+      "hits": 3,
+      "damageMult": 0.95,
+      "damageText": {
+        "en": "95% weapon damage",
+        "he": "95% מנזק הנשק"
+      },
+      "scalesWith": "STR",
+      "mpCost": 28,
+      "cooldownMs": 9000,
+      "effect": null,
+      "effectMs": 0,
+      "effectPower": 0,
+      "autoPriority": 7,
+      "range": 0,
+      "splashRadius": 0
+    },
+    {
+      "id": "warrior_unbroken_oath",
+      "classId": "warrior",
+      "name": {
+        "en": "Unbroken Oath",
+        "he": "שבועה ללא הפרה"
+      },
+      "unlockLevel": 100,
+      "shape": "self",
+      "at": "self",
+      "hits": 1,
+      "damageMult": 0,
+      "damageText": {
+        "en": "a self-heal",
+        "he": "ריפוי עצמי"
+      },
+      "scalesWith": "STR",
+      "mpCost": 40,
+      "cooldownMs": 30000,
+      "effect": "heal",
+      "effectMs": 0,
+      "effectPower": 0.3,
+      "autoPriority": 2,
+      "range": 0,
+      "splashRadius": 0
+    },
+    {
+      "id": "warrior_titans_hammer",
+      "classId": "warrior",
+      "name": {
+        "en": "Titan’s Hammer",
+        "he": "פטיש האיתן"
+      },
+      "unlockLevel": 125,
+      "shape": "circle",
+      "at": "target",
+      "hits": 1,
+      "damageMult": 3.4,
+      "damageText": {
+        "en": "340% weapon damage",
+        "he": "340% מנזק הנשק"
+      },
+      "scalesWith": "STR",
+      "mpCost": 45,
+      "cooldownMs": 14000,
+      "effect": "stun",
+      "effectMs": 1500,
+      "effectPower": 0,
+      "autoPriority": 5,
+      "range": 4,
+      "splashRadius": 0
+    },
+    {
+      "id": "warrior_worldbreaker",
+      "classId": "warrior",
+      "name": {
+        "en": "Worldbreaker",
+        "he": "מפרת עולמות"
+      },
+      "unlockLevel": 150,
+      "shape": "circle",
+      "at": "self",
+      "hits": 1,
+      "damageMult": 5.5,
+      "damageText": {
+        "en": "550% weapon damage",
+        "he": "550% מנזק הנשק"
+      },
+      "scalesWith": "STR",
+      "mpCost": 70,
+      "cooldownMs": 24000,
+      "effect": "stun",
+      "effectMs": 2000,
+      "effectPower": 0,
+      "autoPriority": 3,
+      "range": 0,
+      "splashRadius": 0
+    },
+    {
+      "id": "mage_frostlance",
+      "classId": "mage",
+      "name": {
+        "en": "Frostlance",
+        "he": "רומח קרח"
+      },
+      "unlockLevel": 65,
+      "shape": "line",
+      "at": "self",
+      "hits": 1,
+      "damageMult": 2.4,
+      "damageText": {
+        "en": "240% weapon damage",
+        "he": "240% מנזק הנשק"
+      },
+      "scalesWith": "INT",
+      "mpCost": 30,
+      "cooldownMs": 7000,
+      "effect": "slow",
+      "effectMs": 3000,
+      "effectPower": 0.5,
+      "autoPriority": 7,
+      "range": 8,
+      "splashRadius": 0
+    },
+    {
+      "id": "mage_pillar_of_flame",
+      "classId": "mage",
+      "name": {
+        "en": "Pillar of Flame",
+        "he": "עמוד להבה"
+      },
+      "unlockLevel": 80,
+      "shape": "circle",
+      "at": "target",
+      "hits": 1,
+      "damageMult": 2.6,
+      "damageText": {
+        "en": "260% weapon damage",
+        "he": "260% מנזק הנשק"
+      },
+      "scalesWith": "INT",
+      "mpCost": 38,
+      "cooldownMs": 10000,
+      "effect": "bleed",
+      "effectMs": 4000,
+      "effectPower": 0.3,
+      "autoPriority": 6,
+      "range": 7,
+      "splashRadius": 0
+    },
+    {
+      "id": "mage_winters_tomb",
+      "classId": "mage",
+      "name": {
+        "en": "Winter’s Tomb",
+        "he": "קבר החורף"
+      },
+      "unlockLevel": 100,
+      "shape": "circle",
+      "at": "target",
+      "hits": 1,
+      "damageMult": 1.5,
+      "damageText": {
+        "en": "150% weapon damage",
+        "he": "150% מנזק הנשק"
+      },
+      "scalesWith": "INT",
+      "mpCost": 50,
+      "cooldownMs": 18000,
+      "effect": "freeze",
+      "effectMs": 3000,
+      "effectPower": 0,
+      "autoPriority": 3,
+      "range": 7,
+      "splashRadius": 0
+    },
+    {
+      "id": "mage_stormcaller",
+      "classId": "mage",
+      "name": {
+        "en": "Stormcaller",
+        "he": "קוראת הסערה"
+      },
+      "unlockLevel": 125,
+      "shape": "single",
+      "at": "target",
+      "hits": 1,
+      "damageMult": 2.6,
+      "damageText": {
+        "en": "260% weapon damage",
+        "he": "260% מנזק הנשק"
+      },
+      "scalesWith": "INT",
+      "mpCost": 55,
+      "cooldownMs": 9000,
+      "effect": "stun",
+      "effectMs": 800,
+      "effectPower": 0,
+      "autoPriority": 4,
+      "range": 8,
+      "splashRadius": 0
+    },
+    {
+      "id": "mage_starfall",
+      "classId": "mage",
+      "name": {
+        "en": "Starfall",
+        "he": "נפילת כוכבים"
+      },
+      "unlockLevel": 150,
+      "shape": "circle",
+      "at": "target",
+      "hits": 3,
+      "damageMult": 2,
+      "damageText": {
+        "en": "200% weapon damage",
+        "he": "200% מנזק הנשק"
+      },
+      "scalesWith": "INT",
+      "mpCost": 90,
+      "cooldownMs": 24000,
+      "effect": null,
+      "effectMs": 0,
+      "effectPower": 0,
+      "autoPriority": 1,
+      "range": 9,
+      "splashRadius": 0
+    },
+    {
+      "id": "archer_multi_shot",
+      "classId": "archer",
+      "name": {
+        "en": "Multi Shot",
+        "he": "ירייה מרובה"
+      },
+      "unlockLevel": 65,
+      "shape": "cone",
+      "at": "self",
+      "hits": 1,
+      "damageMult": 1.7,
+      "damageText": {
+        "en": "170% weapon damage",
+        "he": "170% מנזק הנשק"
+      },
+      "scalesWith": "AGI",
+      "mpCost": 22,
+      "cooldownMs": 6000,
+      "effect": null,
+      "effectMs": 0,
+      "effectPower": 0,
+      "autoPriority": 7,
+      "range": 7,
+      "splashRadius": 0
+    },
+    {
+      "id": "archer_blazing_arrow",
+      "classId": "archer",
+      "name": {
+        "en": "Blazing Arrow",
+        "he": "חץ בוער"
+      },
+      "unlockLevel": 80,
+      "shape": "single",
+      "at": "target",
+      "hits": 1,
+      "damageMult": 2.6,
+      "damageText": {
+        "en": "260% weapon damage",
+        "he": "260% מנזק הנשק"
+      },
+      "scalesWith": "AGI",
+      "mpCost": 26,
+      "cooldownMs": 7000,
+      "effect": null,
+      "effectMs": 0,
+      "effectPower": 0,
+      "autoPriority": 6,
+      "range": 8,
+      "splashRadius": 2
+    },
+    {
+      "id": "archer_heartseeker",
+      "classId": "archer",
+      "name": {
+        "en": "Heartseeker",
+        "he": "מחפש הלב"
+      },
+      "unlockLevel": 100,
+      "shape": "single",
+      "at": "target",
+      "hits": 1,
+      "damageMult": 5.5,
+      "damageText": {
+        "en": "550% weapon damage",
+        "he": "550% מנזק הנשק"
+      },
+      "scalesWith": "AGI",
+      "mpCost": 40,
+      "cooldownMs": 14000,
+      "effect": null,
+      "effectMs": 0,
+      "effectPower": 0,
+      "autoPriority": 3,
+      "range": 10,
+      "splashRadius": 0
+    },
+    {
+      "id": "archer_grasp_of_thorns",
+      "classId": "archer",
+      "name": {
+        "en": "Grasp of Thorns",
+        "he": "אחיזת הקוצים"
+      },
+      "unlockLevel": 125,
+      "shape": "circle",
+      "at": "target",
+      "hits": 2,
+      "damageMult": 1.2,
+      "damageText": {
+        "en": "120% weapon damage",
+        "he": "120% מנזק הנשק"
+      },
+      "scalesWith": "AGI",
+      "mpCost": 40,
+      "cooldownMs": 15000,
+      "effect": "stun",
+      "effectMs": 2000,
+      "effectPower": 0,
+      "autoPriority": 5,
+      "range": 7,
+      "splashRadius": 0
+    },
+    {
+      "id": "archer_thousand_arrows",
+      "classId": "archer",
+      "name": {
+        "en": "Thousand Arrows",
+        "he": "אלף חצים"
+      },
+      "unlockLevel": 150,
+      "shape": "circle",
+      "at": "target",
+      "hits": 6,
+      "damageMult": 0.95,
+      "damageText": {
+        "en": "95% weapon damage",
+        "he": "95% מנזק הנשק"
+      },
+      "scalesWith": "AGI",
+      "mpCost": 70,
+      "cooldownMs": 24000,
+      "effect": null,
+      "effectMs": 0,
+      "effectPower": 0,
+      "autoPriority": 2,
+      "range": 9,
+      "splashRadius": 0
+    },
+    {
+      "id": "assassin_vipers_kiss",
+      "classId": "assassin",
+      "name": {
+        "en": "Viper’s Kiss",
+        "he": "נשיקת הצפע"
+      },
+      "unlockLevel": 65,
+      "shape": "single",
+      "at": "target",
+      "hits": 1,
+      "damageMult": 2.2,
+      "damageText": {
+        "en": "220% weapon damage",
+        "he": "220% מנזק הנשק"
+      },
+      "scalesWith": "STR",
+      "mpCost": 22,
+      "cooldownMs": 7000,
+      "effect": "bleed",
+      "effectMs": 5000,
+      "effectPower": 0.5,
+      "autoPriority": 7,
+      "range": 1.5,
+      "splashRadius": 0
+    },
+    {
+      "id": "assassin_smoke_veil",
+      "classId": "assassin",
+      "name": {
+        "en": "Smoke Veil",
+        "he": "מסך עשן"
+      },
+      "unlockLevel": 80,
+      "shape": "circle",
+      "at": "self",
+      "hits": 1,
+      "damageMult": 0.8,
+      "damageText": {
+        "en": "80% weapon damage",
+        "he": "80% מנזק הנשק"
+      },
+      "scalesWith": "STR",
+      "mpCost": 24,
+      "cooldownMs": 14000,
+      "effect": "stun",
+      "effectMs": 2000,
+      "effectPower": 0,
+      "autoPriority": 8,
+      "range": 0,
+      "splashRadius": 0
+    },
+    {
+      "id": "assassin_reapers_toll",
+      "classId": "assassin",
+      "name": {
+        "en": "Reaper’s Toll",
+        "he": "מכס הקוצר"
+      },
+      "unlockLevel": 100,
+      "shape": "single",
+      "at": "target",
+      "hits": 1,
+      "damageMult": 6.5,
+      "damageText": {
+        "en": "650% weapon damage",
+        "he": "650% מנזק הנשק"
+      },
+      "scalesWith": "STR",
+      "mpCost": 45,
+      "cooldownMs": 16000,
+      "effect": null,
+      "effectMs": 0,
+      "effectPower": 0,
+      "autoPriority": 2,
+      "range": 1.5,
+      "splashRadius": 0
+    },
+    {
+      "id": "assassin_blade_tempest",
+      "classId": "assassin",
+      "name": {
+        "en": "Blade Tempest",
+        "he": "סערת להבים גדולה"
+      },
+      "unlockLevel": 125,
+      "shape": "circle",
+      "at": "self",
+      "hits": 6,
+      "damageMult": 0.65,
+      "damageText": {
+        "en": "65% weapon damage",
+        "he": "65% מנזק הנשק"
+      },
+      "scalesWith": "STR",
+      "mpCost": 40,
+      "cooldownMs": 12000,
+      "effect": null,
+      "effectMs": 0,
+      "effectPower": 0,
+      "autoPriority": 5,
+      "range": 0,
+      "splashRadius": 0
+    },
+    {
+      "id": "assassin_requiem",
+      "classId": "assassin",
+      "name": {
+        "en": "Requiem",
+        "he": "רקוויים"
+      },
+      "unlockLevel": 150,
+      "shape": "dash",
+      "at": "self",
+      "hits": 5,
+      "damageMult": 1.1,
+      "damageText": {
+        "en": "110% weapon damage",
+        "he": "110% מנזק הנשק"
+      },
+      "scalesWith": "STR",
+      "mpCost": 65,
+      "cooldownMs": 22000,
+      "effect": "bleed",
+      "effectMs": 4000,
+      "effectPower": 0.4,
+      "autoPriority": 4,
+      "range": 6,
+      "splashRadius": 0
+    }
+  ]
+}

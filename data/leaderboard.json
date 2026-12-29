@@ -1,0 +1,6 @@
+{
+  "enabled": false,
+  "note": "Bloodmoon Vow currently saves only to the player's own device (no account, no server). A real leaderboard needs the game to report character data to a backend first — see the site README for what that requires.",
+  "overall": [],
+  "byClass": { "warrior": [], "mage": [], "archer": [], "assassin": [] }
+}

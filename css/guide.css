@@ -39,8 +39,8 @@ html[lang="he"] .guide-toc .toc-title { font-family: var(--font-head-he); letter
 .secret-note { padding: 16px 18px; color: var(--text-dim); font-style: italic; }
 
 .mon-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 16px; margin-bottom: 18px; }
-.mon-card { padding: 12px; text-align: center; transition: transform .15s ease, box-shadow .15s ease; }
-.mon-card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0,0,0,0.35); }
+.mon-card { padding: 12px; text-align: center; transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease; }
+.mon-card:hover { transform: translateY(-3px); border-color: rgba(201,162,74,0.7); box-shadow: 0 14px 28px rgba(0,0,0,0.4), 0 0 16px rgba(41,174,250,0.15); }
 .mon-card h4 { margin: 10px 0 2px; font-size: 0.92rem; }
 .mon-card .mon-level { color: var(--gold); font-size: 0.72rem; }
 .mon-card .mon-stats { display: flex; justify-content: center; gap: 8px; font-size: 0.72rem; color: var(--text-dim); margin: 4px 0; }

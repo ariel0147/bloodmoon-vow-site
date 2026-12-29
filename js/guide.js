@@ -4,13 +4,13 @@
   const STAT_KEYS = ['STR', 'DEF', 'AGI', 'INT'];
 
   async function loadAll() {
-    const [zones, monsters, classes, skills, items, upgrades, resets, pets, quests, achievements, store, copy, monsterManifest, iconManifest, weaponManifest] =
+    const [zones, monsters, classes, skills, items, upgrades, resets, pets, quests, achievements, store, copy, monsterManifest, iconManifest] =
       await Promise.all([
         'data/zones.json', 'data/monsters.json', 'data/classes.json', 'data/skills.json', 'data/items.json',
         'data/upgrades.json', 'data/resets.json', 'data/pets.json', 'data/quests.json', 'data/achievements.json',
-        'data/store.json', 'data/guide-copy.json', 'img/monsters/manifest.json', 'img/icons/manifest.json', 'img/weapons/manifest.json',
+        'data/store.json', 'data/guide-copy.json', 'img/monsters/manifest.json', 'img/icons/manifest.json',
       ].map((p) => BVCommon.fetchJSON(p).catch(() => null)));
-    return { zones, monsters, classes, skills, items, upgrades, resets, pets, quests, achievements, store, copy, monsterManifest, iconManifest, weaponManifest };
+    return { zones, monsters, classes, skills, items, upgrades, resets, pets, quests, achievements, store, copy, monsterManifest, iconManifest };
   }
 
   function pick(v, lang) { return BVCommon.pick(v, lang); }
@@ -21,14 +21,10 @@
     return entry ? 'img/' + entry.file : 'img/monsters/_placeholder.svg';
   }
 
-  /** Real weapon/shield sprite art when one exists for this item; otherwise the matching slot's
-   * SVG icon (armor-slot items have no unique per-item art in the game — only a tint/glow on
-   * the base model — so the icon is the most accurate picture available for those). */
-  function itemImg(item, data) {
-    const w = item.weaponImageKey && data.weaponManifest && data.weaponManifest[item.weaponImageKey];
-    if (w) return 'img/' + w;
-    const icon = data.iconManifest && data.iconManifest.itemSlots[`${item.slot}_common`];
-    return icon ? 'img/' + icon : 'img/icons/items/icon_generic.svg';
+  // Every live gear item has a real painted icon exported straight from the game's own
+  // assets/art/icons (tools/gen-item-icons.mjs), named by item id — no fallback needed.
+  function itemImg(item) {
+    return `img/items/${item.id}.webp`;
   }
 
   /** A framed image box (ornate gold corners over a glowing backdrop), matching the site's
@@ -312,7 +308,7 @@
         return c ? pick(c.name, lang) : id;
       }).join(', ');
       tbody.appendChild(el('tr', { 'data-search-name': iName.toLowerCase() }, [
-        el('td', { class: 'gear-icon-cell' }, el('img', { src: itemImg(i, data), alt: '', width: '32', height: '32' })),
+        el('td', { class: 'gear-icon-cell' }, el('img', { src: itemImg(i), alt: '', width: '32', height: '32', loading: 'lazy' })),
         el('td', {}, iName), el('td', {}, pick(data.items.slotNames[i.slot], lang) || i.slot), el('td', {}, classNames),
         el('td', {}, String(i.levelReq)), el('td', {}, statsText), el('td', {}, i.buyPrice.toLocaleString()),
       ]));

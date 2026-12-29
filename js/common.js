@@ -38,5 +38,17 @@ window.BVCommon = (function () {
       </footer>`;
   }
 
-  return { fetchJSON, pick, el, mountFooter };
+  /** A floating "back to top" button, shown once the page has scrolled a bit. Shared across every
+   * page since the guide can get long, but harmless (and unobtrusive) anywhere else too. */
+  function mountBackToTop() {
+    if (document.getElementById('backToTop')) return;
+    const btn = el('button', { id: 'backToTop', 'aria-label': 'Back to top', type: 'button' }, '↑');
+    btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    document.body.appendChild(btn);
+    const onScroll = () => btn.classList.toggle('visible', window.scrollY > 600);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+
+  return { fetchJSON, pick, el, mountFooter, mountBackToTop };
 })();

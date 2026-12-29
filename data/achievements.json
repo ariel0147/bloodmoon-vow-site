@@ -40,6 +40,28 @@
     "azure",
     "legend"
   ],
+  "tierNames": {
+    "bronze": {
+      "en": "Bronze",
+      "he": "ברונזה"
+    },
+    "silver": {
+      "en": "Silver",
+      "he": "כסף"
+    },
+    "gold": {
+      "en": "Gold",
+      "he": "זהב"
+    },
+    "azure": {
+      "en": "Azure",
+      "he": "תכלת"
+    },
+    "legend": {
+      "en": "Legend",
+      "he": "אגדה"
+    }
+  },
   "total": 103,
   "byCategory": {
     "ascension": 18,

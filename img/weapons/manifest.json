@@ -1,0 +1,22 @@
+{
+  "sword": "weapons/sword.webp",
+  "sword_t2": "weapons/sword_t2.webp",
+  "sword_t3": "weapons/sword_t3.webp",
+  "sword_t4": "weapons/sword_t4.webp",
+  "shield": "weapons/shield.webp",
+  "shield_t2": "weapons/shield_t2.webp",
+  "shield_t3": "weapons/shield_t3.webp",
+  "shield_t4": "weapons/shield_t4.webp",
+  "staff": "weapons/staff.webp",
+  "staff_t2": "weapons/staff_t2.webp",
+  "staff_t3": "weapons/staff_t3.webp",
+  "staff_t4": "weapons/staff_t4.webp",
+  "bow": "weapons/bow.webp",
+  "bow_t2": "weapons/bow_t2.webp",
+  "bow_t3": "weapons/bow_t3.webp",
+  "bow_t4": "weapons/bow_t4.webp",
+  "daggers": "weapons/daggers.webp",
+  "daggers_t2": "weapons/daggers_t2.webp",
+  "daggers_t3": "weapons/daggers_t3.webp",
+  "daggers_t4": "weapons/daggers_t4.webp"
+}

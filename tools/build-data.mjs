@@ -43,6 +43,10 @@ const questsSrc = readJson('quests.json').quests;
 const achievementsSrc = readJson('achievements.json');
 const storeSrc = readJson('store.json');
 const shopsSrc = readJson('shops.json').shops;
+const dropsSrc = readJson('drops.json').tables;
+
+const RARITY_NAMES = Object.fromEntries(['common', 'rare', 'epic', 'legendary'].map((r) => [r, gameName('rarity', r, r)]));
+const SLOT_NAMES = Object.fromEntries(['weapon', 'shield', 'helm', 'armor', 'gloves', 'pants', 'boots', 'ring'].map((s) => [s, gameName('slot', s, s)]));
 
 // ---------- Zones ----------
 const ZONE_COPY = {
@@ -133,6 +137,34 @@ function behaviorTip(m) {
   return { en: tips.en.join(' '), he: tips.he.join(' ') };
 }
 
+const RARITY_ORDER = ['common', 'rare', 'epic', 'legendary'];
+/** A short real summary of what a monster's loot table actually rolls, in both languages.
+ * "key" rolls are skipped outright (the only one in the game is the secret zone's key). */
+function dropsSummary(dropTableId) {
+  const table = dropsSrc.find((t) => t.id === dropTableId);
+  if (!table) return null;
+  const en = [];
+  const he = [];
+  for (const roll of table.rolls) {
+    if (roll.type === 'key') continue;
+    if (roll.type === 'potion' || roll.type === 'jewel') {
+      const name = gameName('item', roll.itemId, roll.itemId);
+      en.push(`${name.en} (${Math.round(roll.chance * 100)}%)`);
+      he.push(`${name.he} (${Math.round(roll.chance * 100)}%)`);
+    } else if (roll.type === 'pet') {
+      const name = gameName('pet', roll.petId, roll.petId);
+      en.push(`${name.en} pet (${Math.round(roll.chance * 100)}%, boss only)`);
+      he.push(`חיית מחמד ${name.he} (${Math.round(roll.chance * 100)}%, מבוסים בלבד)`);
+    } else if (roll.type === 'gear') {
+      const topRarity = RARITY_ORDER.filter((r) => (roll.rarityWeights?.[r] ?? 0) > 0).pop();
+      const rarityName = RARITY_NAMES[topRarity] ?? { en: topRarity, he: topRarity };
+      en.push(`gear up to ${rarityName.en.toLowerCase()} (level ${roll.levelRange[0]}-${roll.levelRange[1]})`);
+      he.push(`ציוד עד דרגת ${rarityName.he} (רמה ${roll.levelRange[0]}-${roll.levelRange[1]})`);
+    }
+  }
+  return { en: en.join(', '), he: he.join(', ') };
+}
+
 const BOSS_COPY = {
   mon_chaos_bear: {
     title: { en: 'Ursus, Stormheart', he: 'אורסוס, לב-הסערה' },
@@ -190,6 +222,7 @@ const monstersOut = monsters
       attacks: boss?.attacks ?? null,
       tip: boss?.tip ?? behaviorTip(m),
       titleLocalized: boss?.title ?? null,
+      drops: dropsSummary(m.dropTable),
     };
   });
 writeJson('data/monsters.json', { monsters: monstersOut });
@@ -274,6 +307,7 @@ const skillsOut = skillsSrc.map((s) => ({
   hits: s.hits,
   damageMult: s.damageMult,
   damageText: skillShapeText(s),
+  desc: gameName('skill.desc', s.id, ''),
   scalesWith: s.scalesWith,
   mpCost: s.mpCost,
   cooldownMs: s.cooldownMs,
@@ -287,6 +321,19 @@ const skillsOut = skillsSrc.map((s) => ({
 writeJson('data/skills.json', { skills: skillsOut });
 
 // ---------- Items / gear ----------
+// Base weapon-sprite type per class, for weapon/shield items with no explicit `weaponSprite`
+// field (tier-1 items use the base file; the mage's shield-slot "orb" has no sprite art at all —
+// armor-slot items (helm/armor/gloves/pants/boots) have no per-item art either, only a tint/glow
+// on the base model, per the project's own art-style-ui rule).
+const BASE_WEAPON_TYPE = {
+  'weapon|warrior': 'sword', 'weapon|mage': 'staff', 'weapon|archer': 'bow', 'weapon|assassin': 'daggers',
+  'shield|warrior': 'shield',
+};
+function weaponImageKey(i) {
+  if (i.weaponSprite) return i.weaponSprite;
+  if (i.slot !== 'weapon' && i.slot !== 'shield') return null;
+  return BASE_WEAPON_TYPE[`${i.slot}|${i.classIds[0]}`] ?? null;
+}
 const liveItems = itemsSrc.items.filter((i) => !i.retired && i.kind === 'gear');
 const gearTiers = itemsSrc.gearTiers;
 const rarities = itemsSrc.rarities;
@@ -294,9 +341,12 @@ const optionPool = itemsSrc.optionPool;
 writeJson('data/items.json', {
   items: liveItems.map((i) => ({
     id: i.id, name: gameName('item', i.id, i.name), slot: i.slot, classIds: i.classIds, levelReq: i.levelReq, baseStats: i.baseStats, buyPrice: i.buyPrice,
+    weaponImageKey: weaponImageKey(i),
   })),
   gearTiers,
   rarities,
+  rarityNames: RARITY_NAMES,
+  slotNames: SLOT_NAMES,
   optionPool,
 });
 
@@ -324,6 +374,8 @@ writeJson('data/pets.json', {
   pets: petsSrc.map((p) => ({
     id: p.id,
     name: gameName('pet', p.id, p.id),
+    title: gameName('pet.title', p.id, ''),
+    hint: gameName('pet.hint', p.id, ''),
     lean: PET_LEAN[p.lean] ?? { en: p.lean, he: p.lean },
     tier: p.tier,
     forms: p.forms.map((f) => ({ form: f.form, stats: f.stats, ability: f.ability, evolveCost: f.evolveCost })),
@@ -350,6 +402,7 @@ writeJson('data/achievements.json', {
   categories: achievementsSrc.categories,
   categoryNames: Object.fromEntries(achievementsSrc.categories.map((c) => [c, gameName('ach.cat', c, c)])),
   tiers: achievementsSrc.tiers,
+  tierNames: Object.fromEntries(achievementsSrc.tiers.map((t) => [t, gameName('ach.tier', t, t)])),
   total: achievementsSrc.achievements.length,
   byCategory: Object.fromEntries(achievementsSrc.categories.map((c) => [c, achievementsSrc.achievements.filter((a) => a.category === c).length])),
 });

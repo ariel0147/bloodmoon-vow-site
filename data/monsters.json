@@ -24,7 +24,11 @@
         "en": "A straightforward melee fight — no special mechanic to dodge.",
         "he": "קרב מגע פשוט — אין מכניקה מיוחדת להתחמק ממנה."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Small Healing Potion (10%), Small Mana Potion (6%), Jewel of Azure (3%), gear up to epic (level 1-10)",
+        "he": "שיקוי ריפוי קטן (10%), שיקוי מאנה קטן (6%), אבן התכלת (3%), ציוד עד דרגת אפי (רמה 1-10)"
+      }
     },
     {
       "id": "mon_goblin_spearman",
@@ -50,7 +54,11 @@
         "en": "A straightforward melee fight — no special mechanic to dodge.",
         "he": "קרב מגע פשוט — אין מכניקה מיוחדת להתחמק ממנה."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Small Healing Potion (10%), Small Mana Potion (6%), Jewel of Azure (3%), gear up to epic (level 1-10)",
+        "he": "שיקוי ריפוי קטן (10%), שיקוי מאנה קטן (6%), אבן התכלת (3%), ציוד עד דרגת אפי (רמה 1-10)"
+      }
     },
     {
       "id": "mon_goblin_archer",
@@ -76,7 +84,11 @@
         "en": "Fires from range and backs away if you close the distance — rush it down or burst it before it kites. Keeps its distance and backs off if you get close — gap-closers or ranged damage work best.",
         "he": "יורה מרחוק ונסוג אם מתקרבים אליו — כדאי לרוץ עליו או לחסל אותו מהר לפני שהוא בורח. שומר מרחק ונסוג אם מתקרבים — כדאי יכולות שסוגרות מרחק או נזק מרחוק."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Small Healing Potion (10%), Small Mana Potion (6%), Jewel of Azure (3%), gear up to epic (level 1-10)",
+        "he": "שיקוי ריפוי קטן (10%), שיקוי מאנה קטן (6%), אבן התכלת (3%), ציוד עד דרגת אפי (רמה 1-10)"
+      }
     },
     {
       "id": "mon_goblin_shaman",
@@ -102,7 +114,11 @@
         "en": "Fires from range and backs away if you close the distance — rush it down or burst it before it kites. Buffs nearby allies’ damage — kill it first in a mixed group. Keeps its distance and backs off if you get close — gap-closers or ranged damage work best.",
         "he": "יורה מרחוק ונסוג אם מתקרבים אליו — כדאי לרוץ עליו או לחסל אותו מהר לפני שהוא בורח. מחזק את בני הקבוצה לידו בנזק — כדאי לחסל אותו ראשון בקבוצה מעורבת. שומר מרחק ונסוג אם מתקרבים — כדאי יכולות שסוגרות מרחק או נזק מרחוק."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Small Healing Potion (10%), Small Mana Potion (6%), Jewel of Azure (3%), gear up to epic (level 1-10)",
+        "he": "שיקוי ריפוי קטן (10%), שיקוי מאנה קטן (6%), אבן התכלת (3%), ציוד עד דרגת אפי (רמה 1-10)"
+      }
     },
     {
       "id": "mon_vampire_bat",
@@ -128,7 +144,11 @@
         "en": "Hunts in a pack that flanks from the sides — pull it to a corner so only one side can reach you. Its hit poisons for 3/s over 4s — a cleanse or healing skill keeps the tick from stacking up.",
         "he": "צד בלהקה שמתפצלת מהצדדים — כדאי למשוך אותו לפינה כך שרק צד אחד יגיע אליכם. הפגיעה שלו מרעילה (3 לשנייה למשך 4 שניות) — ריפוי שומר על החיים."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Small Healing Potion (10%), Small Mana Potion (6%), Jewel of Azure (3%), gear up to epic (level 1-10)",
+        "he": "שיקוי ריפוי קטן (10%), שיקוי מאנה קטן (6%), אבן התכלת (3%), ציוד עד דרגת אפי (רמה 1-10)"
+      }
     },
     {
       "id": "mon_black_bear",
@@ -154,7 +174,11 @@
         "en": "Winds up then charges a long rush for 1x-ish impact — step sideways, not back, to dodge it.",
         "he": "נטען ואז משגר ריצה ארוכה — כדאי לזוז הצידה, לא אחורה, כדי להתחמק."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Small Healing Potion (10%), Small Mana Potion (6%), Jewel of Azure (3%), gear up to epic (level 1-10)",
+        "he": "שיקוי ריפוי קטן (10%), שיקוי מאנה קטן (6%), אבן התכלת (3%), ציוד עד דרגת אפי (רמה 1-10)"
+      }
     },
     {
       "id": "mon_ironjaw_wolf",
@@ -180,7 +204,11 @@
         "en": "Hunts in a pack that flanks from the sides — pull it to a corner so only one side can reach you.",
         "he": "צד בלהקה שמתפצלת מהצדדים — כדאי למשוך אותו לפינה כך שרק צד אחד יגיע אליכם."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Small Healing Potion (10%), Small Mana Potion (6%), Jewel of Azure (3%), gear up to epic (level 1-10)",
+        "he": "שיקוי ריפוי קטן (10%), שיקוי מאנה קטן (6%), אבן התכלת (3%), ציוד עד דרגת אפי (רמה 1-10)"
+      }
     },
     {
       "id": "mon_chaos_bear",
@@ -214,6 +242,10 @@
       "titleLocalized": {
         "en": "Ursus, Stormheart",
         "he": "אורסוס, לב-הסערה"
+      },
+      "drops": {
+        "en": "gear up to legendary (level 1-10), Charm of Warding (5%), Jewel of Azure (30%)",
+        "he": "ציוד עד דרגת אגדי (רמה 1-10), קמע השמירה (5%), אבן התכלת (30%)"
       }
     },
     {
@@ -240,7 +272,11 @@
         "en": "Winds up then charges a long rush for 1x-ish impact — step sideways, not back, to dodge it.",
         "he": "נטען ואז משגר ריצה ארוכה — כדאי לזוז הצידה, לא אחורה, כדי להתחמק."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Healing Potion (10%), Mana Potion (6%), Jewel of Azure (3%), gear up to epic (level 10-25)",
+        "he": "שיקוי ריפוי (10%), שיקוי מאנה (6%), אבן התכלת (3%), ציוד עד דרגת אפי (רמה 10-25)"
+      }
     },
     {
       "id": "mon_dire_wolf",
@@ -266,7 +302,11 @@
         "en": "Hunts in a pack that flanks from the sides — pull it to a corner so only one side can reach you.",
         "he": "צד בלהקה שמתפצלת מהצדדים — כדאי למשוך אותו לפינה כך שרק צד אחד יגיע אליכם."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Healing Potion (10%), Mana Potion (6%), Jewel of Azure (3%), gear up to epic (level 10-25)",
+        "he": "שיקוי ריפוי (10%), שיקוי מאנה (6%), אבן התכלת (3%), ציוד עד דרגת אפי (רמה 10-25)"
+      }
     },
     {
       "id": "mon_thorn_archer",
@@ -292,7 +332,11 @@
         "en": "Fires from range and backs away if you close the distance — rush it down or burst it before it kites. Keeps its distance and backs off if you get close — gap-closers or ranged damage work best.",
         "he": "יורה מרחוק ונסוג אם מתקרבים אליו — כדאי לרוץ עליו או לחסל אותו מהר לפני שהוא בורח. שומר מרחק ונסוג אם מתקרבים — כדאי יכולות שסוגרות מרחק או נזק מרחוק."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Healing Potion (10%), Mana Potion (6%), Jewel of Azure (3%), gear up to epic (level 10-25)",
+        "he": "שיקוי ריפוי (10%), שיקוי מאנה (6%), אבן התכלת (3%), ציוד עד דרגת אפי (רמה 10-25)"
+      }
     },
     {
       "id": "mon_mosshide_bear",
@@ -318,7 +362,11 @@
         "en": "Winds up then charges a long rush for 1x-ish impact — step sideways, not back, to dodge it.",
         "he": "נטען ואז משגר ריצה ארוכה — כדאי לזוז הצידה, לא אחורה, כדי להתחמק."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Healing Potion (10%), Mana Potion (6%), Jewel of Azure (3%), gear up to epic (level 10-25)",
+        "he": "שיקוי ריפוי (10%), שיקוי מאנה (6%), אבן התכלת (3%), ציוד עד דרגת אפי (רמה 10-25)"
+      }
     },
     {
       "id": "mon_elder_treant",
@@ -352,6 +400,10 @@
       "titleLocalized": {
         "en": "Elder Treant",
         "he": "עץ-הקדמונים"
+      },
+      "drops": {
+        "en": "gear up to legendary (level 5-25), Charm of Warding (5%), Jewel of Azure (30%)",
+        "he": "ציוד עד דרגת אגדי (רמה 5-25), קמע השמירה (5%), אבן התכלת (30%)"
       }
     },
     {
@@ -378,7 +430,11 @@
         "en": "Winds up then charges a long rush for 1x-ish impact — step sideways, not back, to dodge it.",
         "he": "נטען ואז משגר ריצה ארוכה — כדאי לזוז הצידה, לא אחורה, כדי להתחמק."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Healing Potion (10%), Mana Potion (6%), Jewel of Azure (3%), Jewel of Radiance (2%), gear up to epic (level 25-45), Drowned Seal (2%)",
+        "he": "שיקוי ריפוי (10%), שיקוי מאנה (6%), אבן התכלת (3%), אבן הזוהר (2%), ציוד עד דרגת אפי (רמה 25-45), חותם טבוע (2%)"
+      }
     },
     {
       "id": "mon_crypt_stalker",
@@ -404,7 +460,11 @@
         "en": "Hunts in a pack that flanks from the sides — pull it to a corner so only one side can reach you.",
         "he": "צד בלהקה שמתפצלת מהצדדים — כדאי למשוך אותו לפינה כך שרק צד אחד יגיע אליכם."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Healing Potion (10%), Mana Potion (6%), Jewel of Azure (3%), Jewel of Radiance (2%), gear up to epic (level 25-45), Drowned Seal (2%)",
+        "he": "שיקוי ריפוי (10%), שיקוי מאנה (6%), אבן התכלת (3%), אבן הזוהר (2%), ציוד עד דרגת אפי (רמה 25-45), חותם טבוע (2%)"
+      }
     },
     {
       "id": "mon_bone_mage",
@@ -430,7 +490,11 @@
         "en": "Fires from range and backs away if you close the distance — rush it down or burst it before it kites. Keeps its distance and backs off if you get close — gap-closers or ranged damage work best.",
         "he": "יורה מרחוק ונסוג אם מתקרבים אליו — כדאי לרוץ עליו או לחסל אותו מהר לפני שהוא בורח. שומר מרחק ונסוג אם מתקרבים — כדאי יכולות שסוגרות מרחק או נזק מרחוק."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Healing Potion (10%), Mana Potion (6%), Jewel of Azure (3%), Jewel of Radiance (2%), gear up to epic (level 25-45), Drowned Seal (2%)",
+        "he": "שיקוי ריפוי (10%), שיקוי מאנה (6%), אבן התכלת (3%), אבן הזוהר (2%), ציוד עד דרגת אפי (רמה 25-45), חותם טבוע (2%)"
+      }
     },
     {
       "id": "mon_grave_bat",
@@ -456,7 +520,11 @@
         "en": "Hunts in a pack that flanks from the sides — pull it to a corner so only one side can reach you. Its hit poisons for 6/s over 4s — a cleanse or healing skill keeps the tick from stacking up.",
         "he": "צד בלהקה שמתפצלת מהצדדים — כדאי למשוך אותו לפינה כך שרק צד אחד יגיע אליכם. הפגיעה שלו מרעילה (6 לשנייה למשך 4 שניות) — ריפוי שומר על החיים."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Healing Potion (10%), Mana Potion (6%), Jewel of Azure (3%), Jewel of Radiance (2%), gear up to epic (level 25-45), Drowned Seal (2%)",
+        "he": "שיקוי ריפוי (10%), שיקוי מאנה (6%), אבן התכלת (3%), אבן הזוהר (2%), ציוד עד דרגת אפי (רמה 25-45), חותם טבוע (2%)"
+      }
     },
     {
       "id": "mon_sunken_lich",
@@ -490,6 +558,10 @@
       "titleLocalized": {
         "en": "Sunken Lich",
         "he": "הליץ’ הטבוע"
+      },
+      "drops": {
+        "en": "gear up to legendary (level 20-45), Charm of Warding (5%), Jewel of Azure (30%), Jewel of Radiance (15%), Ashwing pet (5%, boss only)",
+        "he": "ציוד עד דרגת אגדי (רמה 20-45), קמע השמירה (5%), אבן התכלת (30%), אבן הזוהר (15%), חיית מחמד כנף-האפר (5%, מבוסים בלבד)"
       }
     },
     {
@@ -516,7 +588,11 @@
         "en": "Winds up then charges a long rush for 1x-ish impact — step sideways, not back, to dodge it.",
         "he": "נטען ואז משגר ריצה ארוכה — כדאי לזוז הצידה, לא אחורה, כדי להתחמק."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Large Healing Potion (10%), Large Mana Potion (6%), Jewel of Azure (3%), Jewel of Radiance (2%), Jewel of Legend (1%), gear up to legendary (level 45-70), Starlit Shard (1%), Unburnt Ember (1%)",
+        "he": "שיקוי ריפוי גדול (10%), שיקוי מאנה גדול (6%), אבן התכלת (3%), אבן הזוהר (2%), אבן האגדה (1%), ציוד עד דרגת אגדי (רמה 45-70), רסיס אור-כוכבים (1%), גחלת שלא כלתה (1%)"
+      }
     },
     {
       "id": "mon_red_orc_swordsman",
@@ -542,7 +618,11 @@
         "en": "A straightforward melee fight — no special mechanic to dodge.",
         "he": "קרב מגע פשוט — אין מכניקה מיוחדת להתחמק ממנה."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Large Healing Potion (10%), Large Mana Potion (6%), Jewel of Azure (3%), Jewel of Radiance (2%), Jewel of Legend (1%), gear up to legendary (level 45-70), Starlit Shard (1%), Unburnt Ember (1%)",
+        "he": "שיקוי ריפוי גדול (10%), שיקוי מאנה גדול (6%), אבן התכלת (3%), אבן הזוהר (2%), אבן האגדה (1%), ציוד עד דרגת אגדי (רמה 45-70), רסיס אור-כוכבים (1%), גחלת שלא כלתה (1%)"
+      }
     },
     {
       "id": "mon_red_orc_archer",
@@ -568,7 +648,11 @@
         "en": "Fires from range and backs away if you close the distance — rush it down or burst it before it kites. Keeps its distance and backs off if you get close — gap-closers or ranged damage work best.",
         "he": "יורה מרחוק ונסוג אם מתקרבים אליו — כדאי לרוץ עליו או לחסל אותו מהר לפני שהוא בורח. שומר מרחק ונסוג אם מתקרבים — כדאי יכולות שסוגרות מרחק או נזק מרחוק."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Large Healing Potion (10%), Large Mana Potion (6%), Jewel of Azure (3%), Jewel of Radiance (2%), Jewel of Legend (1%), gear up to legendary (level 45-70), Starlit Shard (1%), Unburnt Ember (1%)",
+        "he": "שיקוי ריפוי גדול (10%), שיקוי מאנה גדול (6%), אבן התכלת (3%), אבן הזוהר (2%), אבן האגדה (1%), ציוד עד דרגת אגדי (רמה 45-70), רסיס אור-כוכבים (1%), גחלת שלא כלתה (1%)"
+      }
     },
     {
       "id": "mon_red_orc_shaman",
@@ -594,7 +678,11 @@
         "en": "Fires from range and backs away if you close the distance — rush it down or burst it before it kites. Buffs nearby allies’ damage — kill it first in a mixed group. Keeps its distance and backs off if you get close — gap-closers or ranged damage work best.",
         "he": "יורה מרחוק ונסוג אם מתקרבים אליו — כדאי לרוץ עליו או לחסל אותו מהר לפני שהוא בורח. מחזק את בני הקבוצה לידו בנזק — כדאי לחסל אותו ראשון בקבוצה מעורבת. שומר מרחק ונסוג אם מתקרבים — כדאי יכולות שסוגרות מרחק או נזק מרחוק."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Large Healing Potion (10%), Large Mana Potion (6%), Jewel of Azure (3%), Jewel of Radiance (2%), Jewel of Legend (1%), gear up to legendary (level 45-70), Starlit Shard (1%), Unburnt Ember (1%)",
+        "he": "שיקוי ריפוי גדול (10%), שיקוי מאנה גדול (6%), אבן התכלת (3%), אבן הזוהר (2%), אבן האגדה (1%), ציוד עד דרגת אגדי (רמה 45-70), רסיס אור-כוכבים (1%), גחלת שלא כלתה (1%)"
+      }
     },
     {
       "id": "mon_red_orc_axeman",
@@ -620,7 +708,11 @@
         "en": "Winds up then charges a long rush for 1x-ish impact — step sideways, not back, to dodge it.",
         "he": "נטען ואז משגר ריצה ארוכה — כדאי לזוז הצידה, לא אחורה, כדי להתחמק."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Large Healing Potion (10%), Large Mana Potion (6%), Jewel of Azure (3%), Jewel of Radiance (2%), Jewel of Legend (1%), gear up to legendary (level 45-70), Starlit Shard (1%), Unburnt Ember (1%)",
+        "he": "שיקוי ריפוי גדול (10%), שיקוי מאנה גדול (6%), אבן התכלת (3%), אבן הזוהר (2%), אבן האגדה (1%), ציוד עד דרגת אגדי (רמה 45-70), רסיס אור-כוכבים (1%), גחלת שלא כלתה (1%)"
+      }
     },
     {
       "id": "mon_fire_salamander",
@@ -646,7 +738,11 @@
         "en": "A straightforward melee fight — no special mechanic to dodge.",
         "he": "קרב מגע פשוט — אין מכניקה מיוחדת להתחמק ממנה."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Large Healing Potion (10%), Large Mana Potion (6%), Jewel of Azure (3%), Jewel of Radiance (2%), Jewel of Legend (1%), gear up to legendary (level 45-70), Starlit Shard (1%), Unburnt Ember (1%)",
+        "he": "שיקוי ריפוי גדול (10%), שיקוי מאנה גדול (6%), אבן התכלת (3%), אבן הזוהר (2%), אבן האגדה (1%), ציוד עד דרגת אגדי (רמה 45-70), רסיס אור-כוכבים (1%), גחלת שלא כלתה (1%)"
+      }
     },
     {
       "id": "mon_fire_giant",
@@ -672,7 +768,11 @@
         "en": "Winds up then charges a long rush for 1x-ish impact — step sideways, not back, to dodge it.",
         "he": "נטען ואז משגר ריצה ארוכה — כדאי לזוז הצידה, לא אחורה, כדי להתחמק."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Large Healing Potion (10%), Large Mana Potion (6%), Jewel of Azure (3%), Jewel of Radiance (2%), Jewel of Legend (1%), gear up to legendary (level 45-70), Starlit Shard (1%), Unburnt Ember (1%)",
+        "he": "שיקוי ריפוי גדול (10%), שיקוי מאנה גדול (6%), אבן התכלת (3%), אבן הזוהר (2%), אבן האגדה (1%), ציוד עד דרגת אגדי (רמה 45-70), רסיס אור-כוכבים (1%), גחלת שלא כלתה (1%)"
+      }
     },
     {
       "id": "mon_phoenix",
@@ -710,6 +810,10 @@
       "titleLocalized": {
         "en": "Phoenix",
         "he": "עוף החול"
+      },
+      "drops": {
+        "en": "gear up to legendary (level 40-70), Charm of Warding (5%), Jewel of Azure (30%), Jewel of Radiance (15%), Jewel of Legend (8%), Starlit Shard (10%), Nyxscale pet (1%, boss only)",
+        "he": "ציוד עד דרגת אגדי (רמה 40-70), קמע השמירה (5%), אבן התכלת (30%), אבן הזוהר (15%), אבן האגדה (8%), רסיס אור-כוכבים (10%), חיית מחמד קשקש-הליל (1%, מבוסים בלבד)"
       }
     },
     {
@@ -736,7 +840,11 @@
         "en": "Winds up then charges a long rush for 1x-ish impact — step sideways, not back, to dodge it.",
         "he": "נטען ואז משגר ריצה ארוכה — כדאי לזוז הצידה, לא אחורה, כדי להתחמק."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Large Healing Potion (10%), Large Mana Potion (6%), Jewel of Azure (3%), Jewel of Radiance (2%), Jewel of Legend (1%), gear up to legendary (level 70-100), Starlit Shard (1%), Voidbound Core (0%), Stormglass Shard (1%)",
+        "he": "שיקוי ריפוי גדול (10%), שיקוי מאנה גדול (6%), אבן התכלת (3%), אבן הזוהר (2%), אבן האגדה (1%), ציוד עד דרגת אגדי (רמה 70-100), רסיס אור-כוכבים (1%), ליבה כבולת-ריק (0%), רסיס זכוכית-סערה (1%)"
+      }
     },
     {
       "id": "mon_oathbreaker_knight",
@@ -762,7 +870,11 @@
         "en": "Winds up then charges a long rush for 1x-ish impact — step sideways, not back, to dodge it.",
         "he": "נטען ואז משגר ריצה ארוכה — כדאי לזוז הצידה, לא אחורה, כדי להתחמק."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Large Healing Potion (10%), Large Mana Potion (6%), Jewel of Azure (3%), Jewel of Radiance (2%), Jewel of Legend (1%), gear up to legendary (level 70-100), Starlit Shard (1%), Voidbound Core (0%), Stormglass Shard (1%)",
+        "he": "שיקוי ריפוי גדול (10%), שיקוי מאנה גדול (6%), אבן התכלת (3%), אבן הזוהר (2%), אבן האגדה (1%), ציוד עד דרגת אגדי (רמה 70-100), רסיס אור-כוכבים (1%), ליבה כבולת-ריק (0%), רסיס זכוכית-סערה (1%)"
+      }
     },
     {
       "id": "mon_gargoyle",
@@ -788,7 +900,11 @@
         "en": "Hunts in a pack that flanks from the sides — pull it to a corner so only one side can reach you.",
         "he": "צד בלהקה שמתפצלת מהצדדים — כדאי למשוך אותו לפינה כך שרק צד אחד יגיע אליכם."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Large Healing Potion (10%), Large Mana Potion (6%), Jewel of Azure (3%), Jewel of Radiance (2%), Jewel of Legend (1%), gear up to legendary (level 70-100), Starlit Shard (1%), Voidbound Core (0%), Stormglass Shard (1%)",
+        "he": "שיקוי ריפוי גדול (10%), שיקוי מאנה גדול (6%), אבן התכלת (3%), אבן הזוהר (2%), אבן האגדה (1%), ציוד עד דרגת אגדי (רמה 70-100), רסיס אור-כוכבים (1%), ליבה כבולת-ריק (0%), רסיס זכוכית-סערה (1%)"
+      }
     },
     {
       "id": "mon_storm_sentinel",
@@ -814,7 +930,11 @@
         "en": "Fires from range and backs away if you close the distance — rush it down or burst it before it kites. Keeps its distance and backs off if you get close — gap-closers or ranged damage work best.",
         "he": "יורה מרחוק ונסוג אם מתקרבים אליו — כדאי לרוץ עליו או לחסל אותו מהר לפני שהוא בורח. שומר מרחק ונסוג אם מתקרבים — כדאי יכולות שסוגרות מרחק או נזק מרחוק."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Large Healing Potion (10%), Large Mana Potion (6%), Jewel of Azure (3%), Jewel of Radiance (2%), Jewel of Legend (1%), gear up to legendary (level 70-100), Starlit Shard (1%), Voidbound Core (0%), Stormglass Shard (1%)",
+        "he": "שיקוי ריפוי גדול (10%), שיקוי מאנה גדול (6%), אבן התכלת (3%), אבן הזוהר (2%), אבן האגדה (1%), ציוד עד דרגת אגדי (רמה 70-100), רסיס אור-כוכבים (1%), ליבה כבולת-ריק (0%), רסיס זכוכית-סערה (1%)"
+      }
     },
     {
       "id": "mon_storm_king",
@@ -848,6 +968,10 @@
       "titleLocalized": {
         "en": "Storm King",
         "he": "מלך הסערה"
+      },
+      "drops": {
+        "en": "gear up to legendary (level 65-100), Charm of Warding (5%), Jewel of Azure (30%), Jewel of Radiance (15%), Jewel of Legend (8%), Starlit Shard (10%), Voidbound Core (4%), Nyxscale pet (2%, boss only)",
+        "he": "ציוד עד דרגת אגדי (רמה 65-100), קמע השמירה (5%), אבן התכלת (30%), אבן הזוהר (15%), אבן האגדה (8%), רסיס אור-כוכבים (10%), ליבה כבולת-ריק (4%), חיית מחמד קשקש-הליל (2%, מבוסים בלבד)"
       }
     },
     {
@@ -874,7 +998,11 @@
         "en": "Winds up then charges a long rush for 1x-ish impact — step sideways, not back, to dodge it.",
         "he": "נטען ואז משגר ריצה ארוכה — כדאי לזוז הצידה, לא אחורה, כדי להתחמק."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Greater Healing Potion (10%), Greater Mana Potion (6%), Jewel of Azure (3%), Jewel of Radiance (2%), Jewel of Legend (1%), gear up to legendary (level 100-150), Starlit Shard (1%), Voidbound Core (0%), Voidtouched Husk (1%)",
+        "he": "שיקוי ריפוי עליון (10%), שיקוי מאנה עליון (6%), אבן התכלת (3%), אבן הזוהר (2%), אבן האגדה (1%), ציוד עד דרגת אגדי (רמה 100-150), רסיס אור-כוכבים (1%), ליבה כבולת-ריק (0%), קליפה נגועת-ריק (1%)"
+      }
     },
     {
       "id": "mon_rift_hound",
@@ -900,7 +1028,11 @@
         "en": "Hunts in a pack that flanks from the sides — pull it to a corner so only one side can reach you.",
         "he": "צד בלהקה שמתפצלת מהצדדים — כדאי למשוך אותו לפינה כך שרק צד אחד יגיע אליכם."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Greater Healing Potion (10%), Greater Mana Potion (6%), Jewel of Azure (3%), Jewel of Radiance (2%), Jewel of Legend (1%), gear up to legendary (level 100-150), Starlit Shard (1%), Voidbound Core (0%), Voidtouched Husk (1%)",
+        "he": "שיקוי ריפוי עליון (10%), שיקוי מאנה עליון (6%), אבן התכלת (3%), אבן הזוהר (2%), אבן האגדה (1%), ציוד עד דרגת אגדי (רמה 100-150), רסיס אור-כוכבים (1%), ליבה כבולת-ריק (0%), קליפה נגועת-ריק (1%)"
+      }
     },
     {
       "id": "mon_crystal_seer",
@@ -926,7 +1058,11 @@
         "en": "Fires from range and backs away if you close the distance — rush it down or burst it before it kites. Keeps its distance and backs off if you get close — gap-closers or ranged damage work best.",
         "he": "יורה מרחוק ונסוג אם מתקרבים אליו — כדאי לרוץ עליו או לחסל אותו מהר לפני שהוא בורח. שומר מרחק ונסוג אם מתקרבים — כדאי יכולות שסוגרות מרחק או נזק מרחוק."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Greater Healing Potion (10%), Greater Mana Potion (6%), Jewel of Azure (3%), Jewel of Radiance (2%), Jewel of Legend (1%), gear up to legendary (level 100-150), Starlit Shard (1%), Voidbound Core (0%), Voidtouched Husk (1%)",
+        "he": "שיקוי ריפוי עליון (10%), שיקוי מאנה עליון (6%), אבן התכלת (3%), אבן הזוהר (2%), אבן האגדה (1%), ציוד עד דרגת אגדי (רמה 100-150), רסיס אור-כוכבים (1%), ליבה כבולת-ריק (0%), קליפה נגועת-ריק (1%)"
+      }
     },
     {
       "id": "mon_void_gargoyle",
@@ -952,7 +1088,11 @@
         "en": "Hunts in a pack that flanks from the sides — pull it to a corner so only one side can reach you.",
         "he": "צד בלהקה שמתפצלת מהצדדים — כדאי למשוך אותו לפינה כך שרק צד אחד יגיע אליכם."
       },
-      "titleLocalized": null
+      "titleLocalized": null,
+      "drops": {
+        "en": "Greater Healing Potion (10%), Greater Mana Potion (6%), Jewel of Azure (3%), Jewel of Radiance (2%), Jewel of Legend (1%), gear up to legendary (level 100-150), Starlit Shard (1%), Voidbound Core (0%), Voidtouched Husk (1%)",
+        "he": "שיקוי ריפוי עליון (10%), שיקוי מאנה עליון (6%), אבן התכלת (3%), אבן הזוהר (2%), אבן האגדה (1%), ציוד עד דרגת אגדי (רמה 100-150), רסיס אור-כוכבים (1%), ליבה כבולת-ריק (0%), קליפה נגועת-ריק (1%)"
+      }
     },
     {
       "id": "mon_abyss_lord",
@@ -986,6 +1126,10 @@
       "titleLocalized": {
         "en": "Abyss Lord",
         "he": "אדון התהום"
+      },
+      "drops": {
+        "en": "gear up to legendary (level 95-150), Charm of Warding (5%), Jewel of Azure (30%), Jewel of Radiance (15%), Jewel of Legend (8%), Starlit Shard (10%), Voidbound Core (4%), Nyxscale pet (4%, boss only)",
+        "he": "ציוד עד דרגת אגדי (רמה 95-150), קמע השמירה (5%), אבן התכלת (30%), אבן הזוהר (15%), אבן האגדה (8%), רסיס אור-כוכבים (10%), ליבה כבולת-ריק (4%), חיית מחמד קשקש-הליל (4%, מבוסים בלבד)"
       }
     }
   ]

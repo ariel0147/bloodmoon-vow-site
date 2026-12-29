@@ -45,6 +45,8 @@ html[lang="he"] .guide-toc .toc-title { font-family: var(--font-head-he); letter
 .mon-card .mon-level { color: var(--gold); font-size: 0.72rem; }
 .mon-card .mon-stats { display: flex; justify-content: center; gap: 8px; font-size: 0.72rem; color: var(--text-dim); margin: 4px 0; }
 .mon-card .mon-tip { font-size: 0.78rem; color: var(--text-dim); text-align: start; margin-top: 6px; }
+.mon-card .mon-drops, .boss-drops { font-size: 0.78rem; color: var(--azure-glow); text-align: start; margin-top: 6px; }
+.pet-hint { color: var(--gold) !important; }
 
 /* Ornate framed image box: a soft azure glow behind the sprite, with the site's gold corner
    brackets sitting right on the image instead of the whole card. */
@@ -110,6 +112,11 @@ html[lang="he"] .class-tab { font-family: var(--font-head-he); letter-spacing: 0
 .stat-bar-track { height: 8px; border-radius: 4px; background: rgba(255,255,255,0.08); overflow: hidden; }
 .stat-bar-fill { height: 100%; background: var(--azure-glow); }
 .skill-table img { width: 28px; height: 28px; vertical-align: middle; }
+.skill-desc { font-size: 0.78rem; color: var(--text-dim); font-weight: 400; margin-top: 2px; }
+.class-path { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 10px 0 20px; }
+.class-path-stage { background: var(--bg-panel-hi); border: 1px solid rgba(201,162,74,0.25); border-radius: 6px; padding: 12px 14px; }
+.class-path-stage h4 { margin: 0 0 6px; color: var(--gold-bright); font-size: 0.85rem; }
+.class-path-stage p { margin: 0; font-size: 0.82rem; color: var(--text-dim); }
 .priority-list { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 20px; padding: 0; list-style: none; }
 .priority-list li { background: var(--bg-panel-hi); border: 1px solid rgba(201,162,74,0.3); border-radius: 999px; padding: 4px 12px; font-size: 0.8rem; display: flex; align-items: center; gap: 6px; }
 .priority-list img { width: 18px; height: 18px; }
@@ -117,7 +124,18 @@ html[lang="he"] .class-tab { font-family: var(--font-head-he); letter-spacing: 0
 /* ---------- Gear ---------- */
 .gear-filters { display: flex; gap: 14px; flex-wrap: wrap; margin: 16px 0; font-size: 0.85rem; color: var(--text-dim); }
 .gear-filters select { background: var(--bg-panel); color: var(--text); border: 1px solid rgba(201,162,74,0.35); border-radius: 4px; padding: 6px 10px; margin-inline-start: 6px; }
-.rarity-table td:first-child, .rarity-table th:first-child { text-transform: capitalize; }
+.gear-table .gear-icon-cell { width: 44px; }
+.gear-table .gear-icon-cell img { width: 32px; height: 32px; display: block; }
+
+/* Real achievement-tier colors, from the game's own theme.ts (theme.achTier). */
+.tier-legend { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 10px; font-size: 0.8rem; color: var(--text-dim); }
+.tier-chip { display: flex; align-items: center; gap: 6px; }
+.tier-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.tier-dot.tier-bronze { background: #d56e46; }
+.tier-dot.tier-silver { background: #c8ccd6; }
+.tier-dot.tier-gold { background: #f0b43c; }
+.tier-dot.tier-azure { background: #29aefa; }
+.tier-dot.tier-legend { background: #9b6bff; }
 
 /* ---------- Glossary ---------- */
 .glossary dt { color: var(--gold-bright); font-weight: 700; margin-top: 12px; }

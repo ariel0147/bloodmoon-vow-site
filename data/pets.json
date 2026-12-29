@@ -6,6 +6,14 @@
         "en": "Moonfang",
         "he": "ניב-הירח"
       },
+      "title": {
+        "en": "the Spectral Hound",
+        "he": "כלב הרפאים"
+      },
+      "hint": {
+        "en": "Defeat the Elder Treant in Whispering Wood",
+        "he": "להביס את העץ הקדמון ביער הלוחש"
+      },
       "lean": {
         "en": "Offense",
         "he": "התקפה"
@@ -102,6 +110,14 @@
         "en": "Ashwing",
         "he": "כנף-האפר"
       },
+      "title": {
+        "en": "the Gravekeeper's Gargoyle",
+        "he": "הגרגויל של שומר הקברים"
+      },
+      "hint": {
+        "en": "Rare drop from the Sunken Lich",
+        "he": "שלל נדיר מהליץ׳ הטבוע"
+      },
       "lean": {
         "en": "Defense",
         "he": "הגנה"
@@ -197,6 +213,14 @@
       "name": {
         "en": "Nyxscale",
         "he": "קשקש-הליל"
+      },
+      "title": {
+        "en": "the Voidling Wyrmling",
+        "he": "דרקונון הריק"
+      },
+      "hint": {
+        "en": "Very rare drop from the Crimson Wyrm, Storm King and Abyss Lord",
+        "he": "שלל נדיר מאוד מדרקון הארגמן, ממלך הסערה ומאדון התהום"
       },
       "lean": {
         "en": "Offense",

@@ -14,7 +14,8 @@
       "baseStats": {
         "atk": 8
       },
-      "buyPrice": 120
+      "buyPrice": 120,
+      "weaponImageKey": "sword"
     },
     {
       "id": "wpn_warrior_2",
@@ -30,7 +31,8 @@
       "baseStats": {
         "atk": 16
       },
-      "buyPrice": 600
+      "buyPrice": 600,
+      "weaponImageKey": "sword"
     },
     {
       "id": "wpn_mage_1",
@@ -46,7 +48,8 @@
       "baseStats": {
         "atk": 8
       },
-      "buyPrice": 120
+      "buyPrice": 120,
+      "weaponImageKey": "staff"
     },
     {
       "id": "wpn_mage_2",
@@ -62,7 +65,8 @@
       "baseStats": {
         "atk": 16
       },
-      "buyPrice": 600
+      "buyPrice": 600,
+      "weaponImageKey": "staff"
     },
     {
       "id": "wpn_archer_1",
@@ -78,7 +82,8 @@
       "baseStats": {
         "atk": 8
       },
-      "buyPrice": 120
+      "buyPrice": 120,
+      "weaponImageKey": "bow"
     },
     {
       "id": "wpn_archer_2",
@@ -94,7 +99,8 @@
       "baseStats": {
         "atk": 16
       },
-      "buyPrice": 600
+      "buyPrice": 600,
+      "weaponImageKey": "bow"
     },
     {
       "id": "wpn_assassin_1",
@@ -110,7 +116,8 @@
       "baseStats": {
         "atk": 8
       },
-      "buyPrice": 120
+      "buyPrice": 120,
+      "weaponImageKey": "daggers"
     },
     {
       "id": "wpn_assassin_2",
@@ -126,7 +133,8 @@
       "baseStats": {
         "atk": 16
       },
-      "buyPrice": 600
+      "buyPrice": 600,
+      "weaponImageKey": "daggers"
     },
     {
       "id": "shield_1",
@@ -142,7 +150,8 @@
       "baseStats": {
         "def": 8
       },
-      "buyPrice": 100
+      "buyPrice": 100,
+      "weaponImageKey": "shield"
     },
     {
       "id": "shield_2",
@@ -158,7 +167,8 @@
       "baseStats": {
         "def": 16
       },
-      "buyPrice": 500
+      "buyPrice": 500,
+      "weaponImageKey": "shield"
     },
     {
       "id": "orb_1",
@@ -175,7 +185,8 @@
         "atk": 4,
         "mp": 30
       },
-      "buyPrice": 100
+      "buyPrice": 100,
+      "weaponImageKey": null
     },
     {
       "id": "orb_2",
@@ -192,7 +203,8 @@
         "atk": 8,
         "mp": 60
       },
-      "buyPrice": 500
+      "buyPrice": 500,
+      "weaponImageKey": null
     },
     {
       "id": "helm_1",
@@ -211,7 +223,8 @@
       "baseStats": {
         "def": 3
       },
-      "buyPrice": 60
+      "buyPrice": 60,
+      "weaponImageKey": null
     },
     {
       "id": "helm_2",
@@ -230,7 +243,8 @@
       "baseStats": {
         "def": 6
       },
-      "buyPrice": 300
+      "buyPrice": 300,
+      "weaponImageKey": null
     },
     {
       "id": "armor_1",
@@ -250,7 +264,8 @@
         "def": 6,
         "hp": 20
       },
-      "buyPrice": 150
+      "buyPrice": 150,
+      "weaponImageKey": null
     },
     {
       "id": "armor_2",
@@ -270,7 +285,8 @@
         "def": 12,
         "hp": 40
       },
-      "buyPrice": 700
+      "buyPrice": 700,
+      "weaponImageKey": null
     },
     {
       "id": "gloves_1",
@@ -289,7 +305,8 @@
       "baseStats": {
         "def": 2
       },
-      "buyPrice": 50
+      "buyPrice": 50,
+      "weaponImageKey": null
     },
     {
       "id": "gloves_2",
@@ -308,7 +325,8 @@
       "baseStats": {
         "def": 4
       },
-      "buyPrice": 250
+      "buyPrice": 250,
+      "weaponImageKey": null
     },
     {
       "id": "pants_1",
@@ -327,7 +345,8 @@
       "baseStats": {
         "def": 4
       },
-      "buyPrice": 80
+      "buyPrice": 80,
+      "weaponImageKey": null
     },
     {
       "id": "pants_2",
@@ -346,7 +365,8 @@
       "baseStats": {
         "def": 8
       },
-      "buyPrice": 400
+      "buyPrice": 400,
+      "weaponImageKey": null
     },
     {
       "id": "boots_1",
@@ -365,7 +385,8 @@
       "baseStats": {
         "def": 2
       },
-      "buyPrice": 50
+      "buyPrice": 50,
+      "weaponImageKey": null
     },
     {
       "id": "helm_warrior_1",
@@ -381,7 +402,8 @@
       "baseStats": {
         "def": 3
       },
-      "buyPrice": 60
+      "buyPrice": 60,
+      "weaponImageKey": null
     },
     {
       "id": "armor_warrior_1",
@@ -398,7 +420,8 @@
         "def": 6,
         "hp": 20
       },
-      "buyPrice": 150
+      "buyPrice": 150,
+      "weaponImageKey": null
     },
     {
       "id": "gloves_warrior_1",
@@ -414,7 +437,8 @@
       "baseStats": {
         "def": 2
       },
-      "buyPrice": 50
+      "buyPrice": 50,
+      "weaponImageKey": null
     },
     {
       "id": "pants_warrior_1",
@@ -430,7 +454,8 @@
       "baseStats": {
         "def": 4
       },
-      "buyPrice": 80
+      "buyPrice": 80,
+      "weaponImageKey": null
     },
     {
       "id": "boots_warrior_1",
@@ -446,7 +471,8 @@
       "baseStats": {
         "def": 2
       },
-      "buyPrice": 50
+      "buyPrice": 50,
+      "weaponImageKey": null
     },
     {
       "id": "helm_mage_1",
@@ -462,7 +488,8 @@
       "baseStats": {
         "def": 3
       },
-      "buyPrice": 60
+      "buyPrice": 60,
+      "weaponImageKey": null
     },
     {
       "id": "armor_mage_1",
@@ -479,7 +506,8 @@
         "def": 6,
         "hp": 20
       },
-      "buyPrice": 150
+      "buyPrice": 150,
+      "weaponImageKey": null
     },
     {
       "id": "gloves_mage_1",
@@ -495,7 +523,8 @@
       "baseStats": {
         "def": 2
       },
-      "buyPrice": 50
+      "buyPrice": 50,
+      "weaponImageKey": null
     },
     {
       "id": "pants_mage_1",
@@ -511,7 +540,8 @@
       "baseStats": {
         "def": 4
       },
-      "buyPrice": 80
+      "buyPrice": 80,
+      "weaponImageKey": null
     },
     {
       "id": "boots_mage_1",
@@ -527,7 +557,8 @@
       "baseStats": {
         "def": 2
       },
-      "buyPrice": 50
+      "buyPrice": 50,
+      "weaponImageKey": null
     },
     {
       "id": "helm_archer_1",
@@ -543,7 +574,8 @@
       "baseStats": {
         "def": 3
       },
-      "buyPrice": 60
+      "buyPrice": 60,
+      "weaponImageKey": null
     },
     {
       "id": "armor_archer_1",
@@ -560,7 +592,8 @@
         "def": 6,
         "hp": 20
       },
-      "buyPrice": 150
+      "buyPrice": 150,
+      "weaponImageKey": null
     },
     {
       "id": "gloves_archer_1",
@@ -576,7 +609,8 @@
       "baseStats": {
         "def": 2
       },
-      "buyPrice": 50
+      "buyPrice": 50,
+      "weaponImageKey": null
     },
     {
       "id": "pants_archer_1",
@@ -592,7 +626,8 @@
       "baseStats": {
         "def": 4
       },
-      "buyPrice": 80
+      "buyPrice": 80,
+      "weaponImageKey": null
     },
     {
       "id": "boots_archer_1",
@@ -608,7 +643,8 @@
       "baseStats": {
         "def": 2
       },
-      "buyPrice": 50
+      "buyPrice": 50,
+      "weaponImageKey": null
     },
     {
       "id": "helm_assassin_1",
@@ -624,7 +660,8 @@
       "baseStats": {
         "def": 3
       },
-      "buyPrice": 60
+      "buyPrice": 60,
+      "weaponImageKey": null
     },
     {
       "id": "armor_assassin_1",
@@ -641,7 +678,8 @@
         "def": 6,
         "hp": 20
       },
-      "buyPrice": 150
+      "buyPrice": 150,
+      "weaponImageKey": null
     },
     {
       "id": "gloves_assassin_1",
@@ -657,7 +695,8 @@
       "baseStats": {
         "def": 2
       },
-      "buyPrice": 50
+      "buyPrice": 50,
+      "weaponImageKey": null
     },
     {
       "id": "pants_assassin_1",
@@ -673,7 +712,8 @@
       "baseStats": {
         "def": 4
       },
-      "buyPrice": 80
+      "buyPrice": 80,
+      "weaponImageKey": null
     },
     {
       "id": "boots_assassin_1",
@@ -689,7 +729,8 @@
       "baseStats": {
         "def": 2
       },
-      "buyPrice": 50
+      "buyPrice": 50,
+      "weaponImageKey": null
     },
     {
       "id": "boots_2",
@@ -708,7 +749,8 @@
       "baseStats": {
         "def": 4
       },
-      "buyPrice": 250
+      "buyPrice": 250,
+      "weaponImageKey": null
     },
     {
       "id": "ring_1",
@@ -727,7 +769,8 @@
       "baseStats": {
         "hp": 30
       },
-      "buyPrice": 400
+      "buyPrice": 400,
+      "weaponImageKey": null
     },
     {
       "id": "wpn_warrior_3",
@@ -743,7 +786,8 @@
       "baseStats": {
         "atk": 30
       },
-      "buyPrice": 1800
+      "buyPrice": 1800,
+      "weaponImageKey": "sword"
     },
     {
       "id": "wpn_mage_3",
@@ -759,7 +803,8 @@
       "baseStats": {
         "atk": 30
       },
-      "buyPrice": 1800
+      "buyPrice": 1800,
+      "weaponImageKey": "staff"
     },
     {
       "id": "wpn_archer_3",
@@ -775,7 +820,8 @@
       "baseStats": {
         "atk": 30
       },
-      "buyPrice": 1800
+      "buyPrice": 1800,
+      "weaponImageKey": "bow"
     },
     {
       "id": "wpn_assassin_3",
@@ -791,7 +837,8 @@
       "baseStats": {
         "atk": 30
       },
-      "buyPrice": 1800
+      "buyPrice": 1800,
+      "weaponImageKey": "daggers"
     },
     {
       "id": "shield_3",
@@ -807,7 +854,8 @@
       "baseStats": {
         "def": 30
       },
-      "buyPrice": 1500
+      "buyPrice": 1500,
+      "weaponImageKey": "shield"
     },
     {
       "id": "orb_3",
@@ -824,7 +872,8 @@
         "atk": 15,
         "mp": 114
       },
-      "buyPrice": 1500
+      "buyPrice": 1500,
+      "weaponImageKey": null
     },
     {
       "id": "helm_3",
@@ -843,7 +892,8 @@
       "baseStats": {
         "def": 11
       },
-      "buyPrice": 900
+      "buyPrice": 900,
+      "weaponImageKey": null
     },
     {
       "id": "armor_3",
@@ -863,7 +913,8 @@
         "def": 23,
         "hp": 76
       },
-      "buyPrice": 2100
+      "buyPrice": 2100,
+      "weaponImageKey": null
     },
     {
       "id": "gloves_3",
@@ -882,7 +933,8 @@
       "baseStats": {
         "def": 8
       },
-      "buyPrice": 750
+      "buyPrice": 750,
+      "weaponImageKey": null
     },
     {
       "id": "pants_3",
@@ -901,7 +953,8 @@
       "baseStats": {
         "def": 15
       },
-      "buyPrice": 1200
+      "buyPrice": 1200,
+      "weaponImageKey": null
     },
     {
       "id": "boots_3",
@@ -920,7 +973,8 @@
       "baseStats": {
         "def": 8
       },
-      "buyPrice": 750
+      "buyPrice": 750,
+      "weaponImageKey": null
     },
     {
       "id": "wpn_warrior_4",
@@ -936,7 +990,8 @@
       "baseStats": {
         "atk": 54
       },
-      "buyPrice": 4800
+      "buyPrice": 4800,
+      "weaponImageKey": "sword_t2"
     },
     {
       "id": "wpn_mage_4",
@@ -952,7 +1007,8 @@
       "baseStats": {
         "atk": 54
       },
-      "buyPrice": 4800
+      "buyPrice": 4800,
+      "weaponImageKey": "staff_t2"
     },
     {
       "id": "wpn_archer_4",
@@ -968,7 +1024,8 @@
       "baseStats": {
         "atk": 54
       },
-      "buyPrice": 4800
+      "buyPrice": 4800,
+      "weaponImageKey": "bow_t2"
     },
     {
       "id": "wpn_assassin_4",
@@ -984,7 +1041,8 @@
       "baseStats": {
         "atk": 54
       },
-      "buyPrice": 4800
+      "buyPrice": 4800,
+      "weaponImageKey": "daggers_t2"
     },
     {
       "id": "shield_4",
@@ -1000,7 +1058,8 @@
       "baseStats": {
         "def": 54
       },
-      "buyPrice": 4000
+      "buyPrice": 4000,
+      "weaponImageKey": "shield_t2"
     },
     {
       "id": "orb_4",
@@ -1017,7 +1076,8 @@
         "atk": 27,
         "mp": 204
       },
-      "buyPrice": 4000
+      "buyPrice": 4000,
+      "weaponImageKey": null
     },
     {
       "id": "wpn_warrior_5",
@@ -1033,7 +1093,8 @@
       "baseStats": {
         "atk": 90
       },
-      "buyPrice": 12000
+      "buyPrice": 12000,
+      "weaponImageKey": "sword_t2"
     },
     {
       "id": "wpn_mage_5",
@@ -1049,7 +1110,8 @@
       "baseStats": {
         "atk": 90
       },
-      "buyPrice": 12000
+      "buyPrice": 12000,
+      "weaponImageKey": "staff_t2"
     },
     {
       "id": "wpn_archer_5",
@@ -1065,7 +1127,8 @@
       "baseStats": {
         "atk": 90
       },
-      "buyPrice": 12000
+      "buyPrice": 12000,
+      "weaponImageKey": "bow_t2"
     },
     {
       "id": "wpn_assassin_5",
@@ -1081,7 +1144,8 @@
       "baseStats": {
         "atk": 90
       },
-      "buyPrice": 12000
+      "buyPrice": 12000,
+      "weaponImageKey": "daggers_t2"
     },
     {
       "id": "shield_5",
@@ -1097,7 +1161,8 @@
       "baseStats": {
         "def": 90
       },
-      "buyPrice": 10000
+      "buyPrice": 10000,
+      "weaponImageKey": "shield_t2"
     },
     {
       "id": "orb_5",
@@ -1114,7 +1179,8 @@
         "atk": 45,
         "mp": 336
       },
-      "buyPrice": 10000
+      "buyPrice": 10000,
+      "weaponImageKey": null
     },
     {
       "id": "helm_5",
@@ -1133,7 +1199,8 @@
       "baseStats": {
         "def": 34
       },
-      "buyPrice": 6000
+      "buyPrice": 6000,
+      "weaponImageKey": null
     },
     {
       "id": "armor_5",
@@ -1153,7 +1220,8 @@
         "def": 67,
         "hp": 224
       },
-      "buyPrice": 14000
+      "buyPrice": 14000,
+      "weaponImageKey": null
     },
     {
       "id": "gloves_5",
@@ -1172,7 +1240,8 @@
       "baseStats": {
         "def": 22
       },
-      "buyPrice": 5000
+      "buyPrice": 5000,
+      "weaponImageKey": null
     },
     {
       "id": "pants_5",
@@ -1191,7 +1260,8 @@
       "baseStats": {
         "def": 45
       },
-      "buyPrice": 8000
+      "buyPrice": 8000,
+      "weaponImageKey": null
     },
     {
       "id": "boots_5",
@@ -1210,7 +1280,8 @@
       "baseStats": {
         "def": 22
       },
-      "buyPrice": 5000
+      "buyPrice": 5000,
+      "weaponImageKey": null
     },
     {
       "id": "wpn_warrior_6",
@@ -1226,7 +1297,8 @@
       "baseStats": {
         "atk": 139
       },
-      "buyPrice": 27000
+      "buyPrice": 27000,
+      "weaponImageKey": "sword_t3"
     },
     {
       "id": "wpn_mage_6",
@@ -1242,7 +1314,8 @@
       "baseStats": {
         "atk": 139
       },
-      "buyPrice": 27000
+      "buyPrice": 27000,
+      "weaponImageKey": "staff_t3"
     },
     {
       "id": "wpn_archer_6",
@@ -1258,7 +1331,8 @@
       "baseStats": {
         "atk": 139
       },
-      "buyPrice": 27000
+      "buyPrice": 27000,
+      "weaponImageKey": "bow_t3"
     },
     {
       "id": "wpn_assassin_6",
@@ -1274,7 +1348,8 @@
       "baseStats": {
         "atk": 139
       },
-      "buyPrice": 27000
+      "buyPrice": 27000,
+      "weaponImageKey": "daggers_t3"
     },
     {
       "id": "shield_6",
@@ -1290,7 +1365,8 @@
       "baseStats": {
         "def": 139
       },
-      "buyPrice": 22500
+      "buyPrice": 22500,
+      "weaponImageKey": "shield_t3"
     },
     {
       "id": "orb_6",
@@ -1307,7 +1383,8 @@
         "atk": 70,
         "mp": 522
       },
-      "buyPrice": 22500
+      "buyPrice": 22500,
+      "weaponImageKey": null
     },
     {
       "id": "wpn_warrior_7",
@@ -1323,7 +1400,8 @@
       "baseStats": {
         "atk": 200
       },
-      "buyPrice": 54000
+      "buyPrice": 54000,
+      "weaponImageKey": "sword_t3"
     },
     {
       "id": "wpn_mage_7",
@@ -1339,7 +1417,8 @@
       "baseStats": {
         "atk": 200
       },
-      "buyPrice": 54000
+      "buyPrice": 54000,
+      "weaponImageKey": "staff_t3"
     },
     {
       "id": "wpn_archer_7",
@@ -1355,7 +1434,8 @@
       "baseStats": {
         "atk": 200
       },
-      "buyPrice": 54000
+      "buyPrice": 54000,
+      "weaponImageKey": "bow_t3"
     },
     {
       "id": "wpn_assassin_7",
@@ -1371,7 +1451,8 @@
       "baseStats": {
         "atk": 200
       },
-      "buyPrice": 54000
+      "buyPrice": 54000,
+      "weaponImageKey": "daggers_t3"
     },
     {
       "id": "shield_7",
@@ -1387,7 +1468,8 @@
       "baseStats": {
         "def": 200
       },
-      "buyPrice": 45000
+      "buyPrice": 45000,
+      "weaponImageKey": "shield_t3"
     },
     {
       "id": "orb_7",
@@ -1404,7 +1486,8 @@
         "atk": 100,
         "mp": 750
       },
-      "buyPrice": 45000
+      "buyPrice": 45000,
+      "weaponImageKey": null
     },
     {
       "id": "helm_7",
@@ -1423,7 +1506,8 @@
       "baseStats": {
         "def": 75
       },
-      "buyPrice": 27000
+      "buyPrice": 27000,
+      "weaponImageKey": null
     },
     {
       "id": "armor_7",
@@ -1443,7 +1527,8 @@
         "def": 150,
         "hp": 500
       },
-      "buyPrice": 63000
+      "buyPrice": 63000,
+      "weaponImageKey": null
     },
     {
       "id": "gloves_7",
@@ -1462,7 +1547,8 @@
       "baseStats": {
         "def": 50
       },
-      "buyPrice": 22500
+      "buyPrice": 22500,
+      "weaponImageKey": null
     },
     {
       "id": "pants_7",
@@ -1481,7 +1567,8 @@
       "baseStats": {
         "def": 100
       },
-      "buyPrice": 36000
+      "buyPrice": 36000,
+      "weaponImageKey": null
     },
     {
       "id": "boots_7",
@@ -1500,7 +1587,8 @@
       "baseStats": {
         "def": 50
       },
-      "buyPrice": 22500
+      "buyPrice": 22500,
+      "weaponImageKey": null
     },
     {
       "id": "wpn_warrior_8",
@@ -1516,7 +1604,8 @@
       "baseStats": {
         "atk": 272
       },
-      "buyPrice": 97200
+      "buyPrice": 97200,
+      "weaponImageKey": "sword_t4"
     },
     {
       "id": "wpn_mage_8",
@@ -1532,7 +1621,8 @@
       "baseStats": {
         "atk": 272
       },
-      "buyPrice": 97200
+      "buyPrice": 97200,
+      "weaponImageKey": "staff_t4"
     },
     {
       "id": "wpn_archer_8",
@@ -1548,7 +1638,8 @@
       "baseStats": {
         "atk": 272
       },
-      "buyPrice": 97200
+      "buyPrice": 97200,
+      "weaponImageKey": "bow_t4"
     },
     {
       "id": "wpn_assassin_8",
@@ -1564,7 +1655,8 @@
       "baseStats": {
         "atk": 272
       },
-      "buyPrice": 97200
+      "buyPrice": 97200,
+      "weaponImageKey": "daggers_t4"
     },
     {
       "id": "shield_8",
@@ -1580,7 +1672,8 @@
       "baseStats": {
         "def": 272
       },
-      "buyPrice": 81000
+      "buyPrice": 81000,
+      "weaponImageKey": "shield_t4"
     },
     {
       "id": "orb_8",
@@ -1597,7 +1690,8 @@
         "atk": 136,
         "mp": 1020
       },
-      "buyPrice": 81000
+      "buyPrice": 81000,
+      "weaponImageKey": null
     },
     {
       "id": "helm_warrior_2",
@@ -1613,7 +1707,8 @@
       "baseStats": {
         "def": 20
       },
-      "buyPrice": 2400
+      "buyPrice": 2400,
+      "weaponImageKey": null
     },
     {
       "id": "armor_warrior_2",
@@ -1630,7 +1725,8 @@
         "def": 41,
         "hp": 136
       },
-      "buyPrice": 5600
+      "buyPrice": 5600,
+      "weaponImageKey": null
     },
     {
       "id": "gloves_warrior_2",
@@ -1646,7 +1742,8 @@
       "baseStats": {
         "def": 14
       },
-      "buyPrice": 2000
+      "buyPrice": 2000,
+      "weaponImageKey": null
     },
     {
       "id": "pants_warrior_2",
@@ -1662,7 +1759,8 @@
       "baseStats": {
         "def": 27
       },
-      "buyPrice": 3200
+      "buyPrice": 3200,
+      "weaponImageKey": null
     },
     {
       "id": "boots_warrior_2",
@@ -1678,7 +1776,8 @@
       "baseStats": {
         "def": 14
       },
-      "buyPrice": 2000
+      "buyPrice": 2000,
+      "weaponImageKey": null
     },
     {
       "id": "helm_mage_2",
@@ -1694,7 +1793,8 @@
       "baseStats": {
         "def": 20
       },
-      "buyPrice": 2400
+      "buyPrice": 2400,
+      "weaponImageKey": null
     },
     {
       "id": "armor_mage_2",
@@ -1711,7 +1811,8 @@
         "def": 41,
         "hp": 136
       },
-      "buyPrice": 5600
+      "buyPrice": 5600,
+      "weaponImageKey": null
     },
     {
       "id": "gloves_mage_2",
@@ -1727,7 +1828,8 @@
       "baseStats": {
         "def": 14
       },
-      "buyPrice": 2000
+      "buyPrice": 2000,
+      "weaponImageKey": null
     },
     {
       "id": "pants_mage_2",
@@ -1743,7 +1845,8 @@
       "baseStats": {
         "def": 27
       },
-      "buyPrice": 3200
+      "buyPrice": 3200,
+      "weaponImageKey": null
     },
     {
       "id": "boots_mage_2",
@@ -1759,7 +1862,8 @@
       "baseStats": {
         "def": 14
       },
-      "buyPrice": 2000
+      "buyPrice": 2000,
+      "weaponImageKey": null
     },
     {
       "id": "helm_archer_2",
@@ -1775,7 +1879,8 @@
       "baseStats": {
         "def": 20
       },
-      "buyPrice": 2400
+      "buyPrice": 2400,
+      "weaponImageKey": null
     },
     {
       "id": "armor_archer_2",
@@ -1792,7 +1897,8 @@
         "def": 41,
         "hp": 136
       },
-      "buyPrice": 5600
+      "buyPrice": 5600,
+      "weaponImageKey": null
     },
     {
       "id": "gloves_archer_2",
@@ -1808,7 +1914,8 @@
       "baseStats": {
         "def": 14
       },
-      "buyPrice": 2000
+      "buyPrice": 2000,
+      "weaponImageKey": null
     },
     {
       "id": "pants_archer_2",
@@ -1824,7 +1931,8 @@
       "baseStats": {
         "def": 27
       },
-      "buyPrice": 3200
+      "buyPrice": 3200,
+      "weaponImageKey": null
     },
     {
       "id": "boots_archer_2",
@@ -1840,7 +1948,8 @@
       "baseStats": {
         "def": 14
       },
-      "buyPrice": 2000
+      "buyPrice": 2000,
+      "weaponImageKey": null
     },
     {
       "id": "helm_assassin_2",
@@ -1856,7 +1965,8 @@
       "baseStats": {
         "def": 20
       },
-      "buyPrice": 2400
+      "buyPrice": 2400,
+      "weaponImageKey": null
     },
     {
       "id": "armor_assassin_2",
@@ -1873,7 +1983,8 @@
         "def": 41,
         "hp": 136
       },
-      "buyPrice": 5600
+      "buyPrice": 5600,
+      "weaponImageKey": null
     },
     {
       "id": "gloves_assassin_2",
@@ -1889,7 +2000,8 @@
       "baseStats": {
         "def": 14
       },
-      "buyPrice": 2000
+      "buyPrice": 2000,
+      "weaponImageKey": null
     },
     {
       "id": "pants_assassin_2",
@@ -1905,7 +2017,8 @@
       "baseStats": {
         "def": 27
       },
-      "buyPrice": 3200
+      "buyPrice": 3200,
+      "weaponImageKey": null
     },
     {
       "id": "boots_assassin_2",
@@ -1921,7 +2034,8 @@
       "baseStats": {
         "def": 14
       },
-      "buyPrice": 2000
+      "buyPrice": 2000,
+      "weaponImageKey": null
     },
     {
       "id": "helm_warrior_3",
@@ -1937,7 +2051,8 @@
       "baseStats": {
         "def": 52
       },
-      "buyPrice": 13500
+      "buyPrice": 13500,
+      "weaponImageKey": null
     },
     {
       "id": "armor_warrior_3",
@@ -1954,7 +2069,8 @@
         "def": 104,
         "hp": 348
       },
-      "buyPrice": 31500
+      "buyPrice": 31500,
+      "weaponImageKey": null
     },
     {
       "id": "gloves_warrior_3",
@@ -1970,7 +2086,8 @@
       "baseStats": {
         "def": 35
       },
-      "buyPrice": 11250
+      "buyPrice": 11250,
+      "weaponImageKey": null
     },
     {
       "id": "pants_warrior_3",
@@ -1986,7 +2103,8 @@
       "baseStats": {
         "def": 70
       },
-      "buyPrice": 18000
+      "buyPrice": 18000,
+      "weaponImageKey": null
     },
     {
       "id": "boots_warrior_3",
@@ -2002,7 +2120,8 @@
       "baseStats": {
         "def": 35
       },
-      "buyPrice": 11250
+      "buyPrice": 11250,
+      "weaponImageKey": null
     },
     {
       "id": "helm_mage_3",
@@ -2018,7 +2137,8 @@
       "baseStats": {
         "def": 52
       },
-      "buyPrice": 13500
+      "buyPrice": 13500,
+      "weaponImageKey": null
     },
     {
       "id": "armor_mage_3",
@@ -2035,7 +2155,8 @@
         "def": 104,
         "hp": 348
       },
-      "buyPrice": 31500
+      "buyPrice": 31500,
+      "weaponImageKey": null
     },
     {
       "id": "gloves_mage_3",
@@ -2051,7 +2172,8 @@
       "baseStats": {
         "def": 35
       },
-      "buyPrice": 11250
+      "buyPrice": 11250,
+      "weaponImageKey": null
     },
     {
       "id": "pants_mage_3",
@@ -2067,7 +2189,8 @@
       "baseStats": {
         "def": 70
       },
-      "buyPrice": 18000
+      "buyPrice": 18000,
+      "weaponImageKey": null
     },
     {
       "id": "boots_mage_3",
@@ -2083,7 +2206,8 @@
       "baseStats": {
         "def": 35
       },
-      "buyPrice": 11250
+      "buyPrice": 11250,
+      "weaponImageKey": null
     },
     {
       "id": "helm_archer_3",
@@ -2099,7 +2223,8 @@
       "baseStats": {
         "def": 52
       },
-      "buyPrice": 13500
+      "buyPrice": 13500,
+      "weaponImageKey": null
     },
     {
       "id": "armor_archer_3",
@@ -2116,7 +2241,8 @@
         "def": 104,
         "hp": 348
       },
-      "buyPrice": 31500
+      "buyPrice": 31500,
+      "weaponImageKey": null
     },
     {
       "id": "gloves_archer_3",
@@ -2132,7 +2258,8 @@
       "baseStats": {
         "def": 35
       },
-      "buyPrice": 11250
+      "buyPrice": 11250,
+      "weaponImageKey": null
     },
     {
       "id": "pants_archer_3",
@@ -2148,7 +2275,8 @@
       "baseStats": {
         "def": 70
       },
-      "buyPrice": 18000
+      "buyPrice": 18000,
+      "weaponImageKey": null
     },
     {
       "id": "boots_archer_3",
@@ -2164,7 +2292,8 @@
       "baseStats": {
         "def": 35
       },
-      "buyPrice": 11250
+      "buyPrice": 11250,
+      "weaponImageKey": null
     },
     {
       "id": "helm_assassin_3",
@@ -2180,7 +2309,8 @@
       "baseStats": {
         "def": 52
       },
-      "buyPrice": 13500
+      "buyPrice": 13500,
+      "weaponImageKey": null
     },
     {
       "id": "armor_assassin_3",
@@ -2197,7 +2327,8 @@
         "def": 104,
         "hp": 348
       },
-      "buyPrice": 31500
+      "buyPrice": 31500,
+      "weaponImageKey": null
     },
     {
       "id": "gloves_assassin_3",
@@ -2213,7 +2344,8 @@
       "baseStats": {
         "def": 35
       },
-      "buyPrice": 11250
+      "buyPrice": 11250,
+      "weaponImageKey": null
     },
     {
       "id": "pants_assassin_3",
@@ -2229,7 +2361,8 @@
       "baseStats": {
         "def": 70
       },
-      "buyPrice": 18000
+      "buyPrice": 18000,
+      "weaponImageKey": null
     },
     {
       "id": "boots_assassin_3",
@@ -2245,7 +2378,8 @@
       "baseStats": {
         "def": 35
       },
-      "buyPrice": 11250
+      "buyPrice": 11250,
+      "weaponImageKey": null
     },
     {
       "id": "helm_warrior_4",
@@ -2261,7 +2395,8 @@
       "baseStats": {
         "def": 102
       },
-      "buyPrice": 48600
+      "buyPrice": 48600,
+      "weaponImageKey": null
     },
     {
       "id": "armor_warrior_4",
@@ -2278,7 +2413,8 @@
         "def": 204,
         "hp": 680
       },
-      "buyPrice": 113400
+      "buyPrice": 113400,
+      "weaponImageKey": null
     },
     {
       "id": "gloves_warrior_4",
@@ -2294,7 +2430,8 @@
       "baseStats": {
         "def": 68
       },
-      "buyPrice": 40500
+      "buyPrice": 40500,
+      "weaponImageKey": null
     },
     {
       "id": "pants_warrior_4",
@@ -2310,7 +2447,8 @@
       "baseStats": {
         "def": 136
       },
-      "buyPrice": 64800
+      "buyPrice": 64800,
+      "weaponImageKey": null
     },
     {
       "id": "boots_warrior_4",
@@ -2326,7 +2464,8 @@
       "baseStats": {
         "def": 68
       },
-      "buyPrice": 40500
+      "buyPrice": 40500,
+      "weaponImageKey": null
     },
     {
       "id": "helm_mage_4",
@@ -2342,7 +2481,8 @@
       "baseStats": {
         "def": 102
       },
-      "buyPrice": 48600
+      "buyPrice": 48600,
+      "weaponImageKey": null
     },
     {
       "id": "armor_mage_4",
@@ -2359,7 +2499,8 @@
         "def": 204,
         "hp": 680
       },
-      "buyPrice": 113400
+      "buyPrice": 113400,
+      "weaponImageKey": null
     },
     {
       "id": "gloves_mage_4",
@@ -2375,7 +2516,8 @@
       "baseStats": {
         "def": 68
       },
-      "buyPrice": 40500
+      "buyPrice": 40500,
+      "weaponImageKey": null
     },
     {
       "id": "pants_mage_4",
@@ -2391,7 +2533,8 @@
       "baseStats": {
         "def": 136
       },
-      "buyPrice": 64800
+      "buyPrice": 64800,
+      "weaponImageKey": null
     },
     {
       "id": "boots_mage_4",
@@ -2407,7 +2550,8 @@
       "baseStats": {
         "def": 68
       },
-      "buyPrice": 40500
+      "buyPrice": 40500,
+      "weaponImageKey": null
     },
     {
       "id": "helm_archer_4",
@@ -2423,7 +2567,8 @@
       "baseStats": {
         "def": 102
       },
-      "buyPrice": 48600
+      "buyPrice": 48600,
+      "weaponImageKey": null
     },
     {
       "id": "armor_archer_4",
@@ -2440,7 +2585,8 @@
         "def": 204,
         "hp": 680
       },
-      "buyPrice": 113400
+      "buyPrice": 113400,
+      "weaponImageKey": null
     },
     {
       "id": "gloves_archer_4",
@@ -2456,7 +2602,8 @@
       "baseStats": {
         "def": 68
       },
-      "buyPrice": 40500
+      "buyPrice": 40500,
+      "weaponImageKey": null
     },
     {
       "id": "pants_archer_4",
@@ -2472,7 +2619,8 @@
       "baseStats": {
         "def": 136
       },
-      "buyPrice": 64800
+      "buyPrice": 64800,
+      "weaponImageKey": null
     },
     {
       "id": "boots_archer_4",
@@ -2488,7 +2636,8 @@
       "baseStats": {
         "def": 68
       },
-      "buyPrice": 40500
+      "buyPrice": 40500,
+      "weaponImageKey": null
     },
     {
       "id": "helm_assassin_4",
@@ -2504,7 +2653,8 @@
       "baseStats": {
         "def": 102
       },
-      "buyPrice": 48600
+      "buyPrice": 48600,
+      "weaponImageKey": null
     },
     {
       "id": "armor_assassin_4",
@@ -2521,7 +2671,8 @@
         "def": 204,
         "hp": 680
       },
-      "buyPrice": 113400
+      "buyPrice": 113400,
+      "weaponImageKey": null
     },
     {
       "id": "gloves_assassin_4",
@@ -2537,7 +2688,8 @@
       "baseStats": {
         "def": 68
       },
-      "buyPrice": 40500
+      "buyPrice": 40500,
+      "weaponImageKey": null
     },
     {
       "id": "pants_assassin_4",
@@ -2553,7 +2705,8 @@
       "baseStats": {
         "def": 136
       },
-      "buyPrice": 64800
+      "buyPrice": 64800,
+      "weaponImageKey": null
     },
     {
       "id": "boots_assassin_4",
@@ -2569,7 +2722,8 @@
       "baseStats": {
         "def": 68
       },
-      "buyPrice": 40500
+      "buyPrice": 40500,
+      "weaponImageKey": null
     }
   ],
   "gearTiers": [
@@ -2606,6 +2760,58 @@
     "legendary": {
       "mult": 1.6,
       "options": 3
+    }
+  },
+  "rarityNames": {
+    "common": {
+      "en": "Common",
+      "he": "רגיל"
+    },
+    "rare": {
+      "en": "Rare",
+      "he": "נדיר"
+    },
+    "epic": {
+      "en": "Epic",
+      "he": "אפי"
+    },
+    "legendary": {
+      "en": "Legendary",
+      "he": "אגדי"
+    }
+  },
+  "slotNames": {
+    "weapon": {
+      "en": "Weapon",
+      "he": "נשק"
+    },
+    "shield": {
+      "en": "Shield",
+      "he": "מגן"
+    },
+    "helm": {
+      "en": "Helm",
+      "he": "קסדה"
+    },
+    "armor": {
+      "en": "Armor",
+      "he": "שריון"
+    },
+    "gloves": {
+      "en": "Gloves",
+      "he": "כפפות"
+    },
+    "pants": {
+      "en": "Pants",
+      "he": "מכנסיים"
+    },
+    "boots": {
+      "en": "Boots",
+      "he": "מגפיים"
+    },
+    "ring": {
+      "en": "Ring",
+      "he": "טבעת"
     }
   },
   "optionPool": [

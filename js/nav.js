@@ -64,6 +64,7 @@
     const onScroll = () => topnav.classList.toggle('solid', window.scrollY > 40);
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
+    window.BVCommon.mountBackToTop();
 
     document.addEventListener('bv:langchange', () => {
       window.BVI18n.applyStrings(mount);

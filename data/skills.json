@@ -16,6 +16,10 @@
         "en": "160% weapon damage",
         "he": "160% מנזק הנשק"
       },
+      "desc": {
+        "en": "A wide sword sweep that hits every enemy in front of you.",
+        "he": "תנופת חרב רחבה שפוגעת בכל אויב שלפניך."
+      },
       "scalesWith": "STR",
       "mpCost": 8,
       "cooldownMs": 3000,
@@ -41,6 +45,10 @@
       "damageText": {
         "en": "a self-buff that raises damage",
         "he": "באף עצמי שמעלה נזק"
+      },
+      "desc": {
+        "en": "Red fury: +40% damage for 8 seconds.",
+        "he": "זעם אדום: +40% נזק למשך 8 שניות."
       },
       "scalesWith": "STR",
       "mpCost": 14,
@@ -68,6 +76,10 @@
         "en": "120% weapon damage",
         "he": "120% מנזק הנשק"
       },
+      "desc": {
+        "en": "Slam your shield into one enemy and stun it.",
+        "he": "הטחת המגן באויב יחיד, שמהממת אותו."
+      },
       "scalesWith": "STR",
       "mpCost": 10,
       "cooldownMs": 8000,
@@ -93,6 +105,10 @@
       "damageText": {
         "en": "a self-buff that raises defense",
         "he": "באף עצמי שמעלה הגנה"
+      },
+      "desc": {
+        "en": "A thunderous roar: +50% defense for 8 seconds.",
+        "he": "שאגה רועמת: +50% הגנה למשך 8 שניות."
       },
       "scalesWith": "STR",
       "mpCost": 20,
@@ -120,6 +136,10 @@
         "en": "200% weapon damage",
         "he": "200% מנזק הנשק"
       },
+      "desc": {
+        "en": "Rush forward, hitting and stunning everything in your path.",
+        "he": "הסתערות קדימה שפוגעת ומהממת את כל מי שבדרכך."
+      },
       "scalesWith": "STR",
       "mpCost": 18,
       "cooldownMs": 10000,
@@ -145,6 +165,10 @@
       "damageText": {
         "en": "320% weapon damage",
         "he": "320% מנזק הנשק"
+      },
+      "desc": {
+        "en": "Split the ground in a long line, crushing every enemy on it.",
+        "he": "בקיעת האדמה בקו ארוך, שמרסקת כל אויב לאורכו."
       },
       "scalesWith": "STR",
       "mpCost": 30,
@@ -172,6 +196,10 @@
         "en": "100% weapon damage",
         "he": "100% מנזק הנשק"
       },
+      "desc": {
+        "en": "A burst of ice around you that freezes nearby enemies.",
+        "he": "פרץ קרח סביבך שמקפיא אויבים קרובים."
+      },
       "scalesWith": "INT",
       "mpCost": 18,
       "cooldownMs": 9000,
@@ -197,6 +225,10 @@
       "damageText": {
         "en": "220% weapon damage",
         "he": "220% מנזק הנשק"
+      },
+      "desc": {
+        "en": "Hurl a fireball that explodes on impact.",
+        "he": "כדור אש מושלך שמתפוצץ בפגיעה."
       },
       "scalesWith": "INT",
       "mpCost": 12,
@@ -224,6 +256,10 @@
         "en": "180% weapon damage",
         "he": "180% מנזק הנשק"
       },
+      "desc": {
+        "en": "Call an arcane storm down on a distant group of enemies.",
+        "he": "סערת כישוף שיורדת על קבוצת אויבים רחוקה."
+      },
       "scalesWith": "INT",
       "mpCost": 26,
       "cooldownMs": 10000,
@@ -249,6 +285,10 @@
       "damageText": {
         "en": "160% weapon damage",
         "he": "160% מנזק הנשק"
+      },
+      "desc": {
+        "en": "Lightning strikes a target and jumps to up to 3 more.",
+        "he": "ברק שפוגע במטרה וקופץ לעוד עד 3 מטרות."
       },
       "scalesWith": "INT",
       "mpCost": 20,
@@ -276,6 +316,10 @@
         "en": "0% weapon damage",
         "he": "0% מנזק הנשק"
       },
+      "desc": {
+        "en": "Teleport away from the nearest enemy.",
+        "he": "התעתקות הרחק מהאויב הקרוב ביותר."
+      },
       "scalesWith": "INT",
       "mpCost": 15,
       "cooldownMs": 8000,
@@ -301,6 +345,10 @@
       "damageText": {
         "en": "400% weapon damage",
         "he": "400% מנזק הנשק"
+      },
+      "desc": {
+        "en": "Mark the ground; a meteor crashes down a moment later.",
+        "he": "סימון נקודה על הקרקע; רגע אחר כך מטאור מתרסק עליה."
       },
       "scalesWith": "INT",
       "mpCost": 45,
@@ -328,6 +376,10 @@
         "en": "200% weapon damage",
         "he": "200% מנזק הנשק"
       },
+      "desc": {
+        "en": "A piercing arrow that hits every enemy in a line.",
+        "he": "חץ חודר שפוגע בכל אויב לאורך קו."
+      },
       "scalesWith": "AGI",
       "mpCost": 10,
       "cooldownMs": 4000,
@@ -353,6 +405,10 @@
       "damageText": {
         "en": "120% weapon damage",
         "he": "120% מנזק הנשק"
+      },
+      "desc": {
+        "en": "Call stone spikes from the ground: damage and slow everything in the area.",
+        "he": "דוקרני אבן מתפרצים מהאדמה: נזק והאטה לכל מי שבאזור."
       },
       "scalesWith": "AGI",
       "mpCost": 14,
@@ -380,6 +436,10 @@
         "en": "80% weapon damage",
         "he": "80% מנזק הנשק"
       },
+      "desc": {
+        "en": "Throw a snare that pins enemies in an area in place.",
+        "he": "השלכת מלכודת שמרתקת למקומם את האויבים באזור."
+      },
       "scalesWith": "AGI",
       "mpCost": 10,
       "cooldownMs": 9000,
@@ -405,6 +465,10 @@
       "damageText": {
         "en": "90% weapon damage",
         "he": "90% מנזק הנשק"
+      },
+      "desc": {
+        "en": "Arrows rain down three times on a distant area.",
+        "he": "חצים ניתכים שלוש פעמים על אזור רחוק."
       },
       "scalesWith": "AGI",
       "mpCost": 24,
@@ -432,6 +496,10 @@
         "en": "0% weapon damage",
         "he": "0% מנזק הנשק"
       },
+      "desc": {
+        "en": "Roll away from the nearest enemy.",
+        "he": "גלגול הרחק מהאויב הקרוב ביותר."
+      },
       "scalesWith": "AGI",
       "mpCost": 8,
       "cooldownMs": 6000,
@@ -457,6 +525,10 @@
       "damageText": {
         "en": "a self-buff that raises movement speed",
         "he": "באף עצמי שמעלה מהירות תנועה"
+      },
+      "desc": {
+        "en": "Focus: attack and move 40% faster with +20% crit for 10 seconds.",
+        "he": "ריכוז: התקפה ותנועה מהירות ב-40% ועוד 20% סיכוי לפגיעה קריטית, למשך 10 שניות."
       },
       "scalesWith": "AGI",
       "mpCost": 25,
@@ -484,6 +556,10 @@
         "en": "180% weapon damage",
         "he": "180% מנזק הנשק"
       },
+      "desc": {
+        "en": "Dash through your target, cutting everything in the way.",
+        "he": "זינוק דרך המטרה, שחותך כל מה שבדרך."
+      },
       "scalesWith": "STR",
       "mpCost": 10,
       "cooldownMs": 5000,
@@ -509,6 +585,10 @@
       "damageText": {
         "en": "80% weapon damage",
         "he": "80% מנזק הנשק"
+      },
+      "desc": {
+        "en": "A rapid flurry of three strikes on one enemy.",
+        "he": "רצף מהיר של שלוש דקירות באויב יחיד."
       },
       "scalesWith": "STR",
       "mpCost": 12,
@@ -536,6 +616,10 @@
         "en": "70% weapon damage",
         "he": "70% מנזק הנשק"
       },
+      "desc": {
+        "en": "Throw poisoned blades that make enemies bleed.",
+        "he": "השלכת להבים מורעלים שגורמים לאויבים לדמם."
+      },
       "scalesWith": "STR",
       "mpCost": 14,
       "cooldownMs": 7000,
@@ -561,6 +645,10 @@
       "damageText": {
         "en": "a self-buff that turns the hero invisible",
         "he": "באף עצמי שהופך את הגיבור לבלתי-נראה"
+      },
+      "desc": {
+        "en": "Disappear for 4 seconds; enemies lose you and your next hit crits.",
+        "he": "היעלמות למשך 4 שניות; האויבים מאבדים את עקבותיך, והמכה הבאה שלך קריטית."
       },
       "scalesWith": "STR",
       "mpCost": 15,
@@ -588,6 +676,10 @@
         "en": "500% weapon damage",
         "he": "500% מנזק הנשק"
       },
+      "desc": {
+        "en": "A single devastating strike on one enemy.",
+        "he": "מכה הרסנית אחת באויב יחיד."
+      },
       "scalesWith": "STR",
       "mpCost": 30,
       "cooldownMs": 12000,
@@ -613,6 +705,10 @@
       "damageText": {
         "en": "70% weapon damage",
         "he": "70% מנזק הנשק"
+      },
+      "desc": {
+        "en": "Shadow clones strike all enemies around you four times.",
+        "he": "בבואות צל מכות ארבע פעמים בכל האויבים סביבך."
       },
       "scalesWith": "STR",
       "mpCost": 28,
@@ -640,6 +736,10 @@
         "en": "140% weapon damage",
         "he": "140% מנזק הנשק"
       },
+      "desc": {
+        "en": "Spectral chains lash out and drag every enemy around you to your blade.",
+        "he": "שלשלאות רפאים מצליפות וגוררות כל אויב סביבך אל הלהב שלך."
+      },
       "scalesWith": "STR",
       "mpCost": 30,
       "cooldownMs": 12000,
@@ -665,6 +765,10 @@
       "damageText": {
         "en": "95% weapon damage",
         "he": "95% מנזק הנשק"
+      },
+      "desc": {
+        "en": "Spin with your sword raised, striking every enemy around you three times.",
+        "he": "סחרור עם חרב מונפת, שפוגע שלוש פעמים בכל אויב סביבך."
       },
       "scalesWith": "STR",
       "mpCost": 28,
@@ -692,6 +796,10 @@
         "en": "a self-heal",
         "he": "ריפוי עצמי"
       },
+      "desc": {
+        "en": "Swear on the Azure crown: instantly restore 30% of your max HP.",
+        "he": "שבועה בכתר התכלת: שיקום מיידי של 30% מהחיים המרביים שלך."
+      },
       "scalesWith": "STR",
       "mpCost": 40,
       "cooldownMs": 30000,
@@ -717,6 +825,10 @@
       "damageText": {
         "en": "340% weapon damage",
         "he": "340% מנזק הנשק"
+      },
+      "desc": {
+        "en": "Bring a spectral hammer down on a nearby group, crushing and stunning them.",
+        "he": "פטיש רפאים ניחת על קבוצה קרובה, מרסק ומהמם אותה."
       },
       "scalesWith": "STR",
       "mpCost": 45,
@@ -744,6 +856,10 @@
         "en": "550% weapon damage",
         "he": "550% מנזק הנשק"
       },
+      "desc": {
+        "en": "Shatter the ground around you, crushing and stunning everything in a wide ring.",
+        "he": "ניפוץ האדמה סביבך, שמרסק ומהמם כל דבר בטבעת רחבה."
+      },
       "scalesWith": "STR",
       "mpCost": 70,
       "cooldownMs": 24000,
@@ -769,6 +885,10 @@
       "damageText": {
         "en": "240% weapon damage",
         "he": "240% מנזק הנשק"
+      },
+      "desc": {
+        "en": "A lance of ice pierces every enemy in a line and slows them.",
+        "he": "רומח קרח שחודר כל אויב לאורך קו ומאט אותו."
       },
       "scalesWith": "INT",
       "mpCost": 30,
@@ -796,6 +916,10 @@
         "en": "260% weapon damage",
         "he": "260% מנזק הנשק"
       },
+      "desc": {
+        "en": "Call a column of fire on a distant group; the flames keep burning.",
+        "he": "עמוד אש שיורד על קבוצה רחוקה; הלהבות ממשיכות לבעור."
+      },
       "scalesWith": "INT",
       "mpCost": 38,
       "cooldownMs": 10000,
@@ -821,6 +945,10 @@
       "damageText": {
         "en": "150% weapon damage",
         "he": "150% מנזק הנשק"
+      },
+      "desc": {
+        "en": "Entomb a distant group in ice, freezing them for 3 seconds.",
+        "he": "קבורת קבוצה רחוקה בקרח, שמקפיאה אותה ל-3 שניות."
       },
       "scalesWith": "INT",
       "mpCost": 50,
@@ -848,6 +976,10 @@
         "en": "260% weapon damage",
         "he": "260% מנזק הנשק"
       },
+      "desc": {
+        "en": "Lightning strikes a target and leaps to up to 6 more, stunning each one.",
+        "he": "ברק שפוגע במטרה וקופץ לעוד עד 6 מטרות, ומהמם כל אחת מהן."
+      },
       "scalesWith": "INT",
       "mpCost": 55,
       "cooldownMs": 9000,
@@ -873,6 +1005,10 @@
       "damageText": {
         "en": "200% weapon damage",
         "he": "200% מנזק הנשק"
+      },
+      "desc": {
+        "en": "Tear open the sky; a storm of stars crashes down on a wide area a moment later.",
+        "he": "קריעת השמיים; רגע אחר כך סערת כוכבים מתרסקת על אזור רחב."
       },
       "scalesWith": "INT",
       "mpCost": 90,
@@ -900,6 +1036,10 @@
         "en": "170% weapon damage",
         "he": "170% מנזק הנשק"
       },
+      "desc": {
+        "en": "Loose a fan of arrows at every enemy in front of you.",
+        "he": "מניפת חצים לעבר כל אויב שלפניך."
+      },
       "scalesWith": "AGI",
       "mpCost": 22,
       "cooldownMs": 6000,
@@ -925,6 +1065,10 @@
       "damageText": {
         "en": "260% weapon damage",
         "he": "260% מנזק הנשק"
+      },
+      "desc": {
+        "en": "A fire-tipped arrow that explodes on impact.",
+        "he": "חץ שראשו בוער, ומתפוצץ בפגיעה."
       },
       "scalesWith": "AGI",
       "mpCost": 26,
@@ -952,6 +1096,10 @@
         "en": "550% weapon damage",
         "he": "550% מנזק הנשק"
       },
+      "desc": {
+        "en": "One perfect shot from long range for massive damage.",
+        "he": "ירייה מושלמת אחת מטווח רחוק, לנזק עצום."
+      },
       "scalesWith": "AGI",
       "mpCost": 40,
       "cooldownMs": 14000,
@@ -977,6 +1125,10 @@
       "damageText": {
         "en": "120% weapon damage",
         "he": "120% מנזק הנשק"
+      },
+      "desc": {
+        "en": "Thorned roots burst from the ground, striking twice and holding enemies in place.",
+        "he": "שורשים קוצניים פורצים מהאדמה, מכים פעמיים ומרתקים אויבים למקומם."
       },
       "scalesWith": "AGI",
       "mpCost": 40,
@@ -1004,6 +1156,10 @@
         "en": "95% weapon damage",
         "he": "95% מנזק הנשק"
       },
+      "desc": {
+        "en": "Darken the sky: six volleys of arrows rain on a wide area.",
+        "he": "השמיים מחשיכים: שישה מטחי חצים ניתכים על אזור רחב."
+      },
       "scalesWith": "AGI",
       "mpCost": 70,
       "cooldownMs": 24000,
@@ -1029,6 +1185,10 @@
       "damageText": {
         "en": "220% weapon damage",
         "he": "220% מנזק הנשק"
+      },
+      "desc": {
+        "en": "A venomed stab that keeps the target bleeding for 5 seconds.",
+        "he": "דקירה ארסית שמשאירה את המטרה מדממת למשך 5 שניות."
       },
       "scalesWith": "STR",
       "mpCost": 22,
@@ -1056,6 +1216,10 @@
         "en": "80% weapon damage",
         "he": "80% מנזק הנשק"
       },
+      "desc": {
+        "en": "Burst into choking smoke, cutting and stunning every enemy around you.",
+        "he": "פרץ עשן מחניק שחותך ומהמם כל אויב סביבך."
+      },
       "scalesWith": "STR",
       "mpCost": 24,
       "cooldownMs": 14000,
@@ -1081,6 +1245,10 @@
       "damageText": {
         "en": "650% weapon damage",
         "he": "650% מנזק הנשק"
+      },
+      "desc": {
+        "en": "The killing blow: your deadliest strike on a single enemy.",
+        "he": "מכת החסד: המכה הקטלנית ביותר שלך, באויב יחיד."
       },
       "scalesWith": "STR",
       "mpCost": 45,
@@ -1108,6 +1276,10 @@
         "en": "65% weapon damage",
         "he": "65% מנזק הנשק"
       },
+      "desc": {
+        "en": "A whirl of daggers strikes every enemy around you six times.",
+        "he": "מערבולת פגיונות שמכה שש פעמים בכל אויב סביבך."
+      },
       "scalesWith": "STR",
       "mpCost": 40,
       "cooldownMs": 12000,
@@ -1133,6 +1305,10 @@
       "damageText": {
         "en": "110% weapon damage",
         "he": "110% מנזק הנשק"
+      },
+      "desc": {
+        "en": "Become a streak of shadow, cutting five times through everything in your path and leaving it bleeding.",
+        "he": "הפיכה לשובל של צל, שחותך חמש פעמים דרך כל מה שבדרכך ומשאיר אותו מדמם."
       },
       "scalesWith": "STR",
       "mpCost": 65,

@@ -4,13 +4,13 @@
   const STAT_KEYS = ['STR', 'DEF', 'AGI', 'INT'];
 
   async function loadAll() {
-    const [zones, monsters, classes, skills, items, upgrades, resets, pets, quests, achievements, store, copy, monsterManifest, iconManifest] =
+    const [zones, monsters, classes, skills, items, upgrades, resets, pets, quests, achievements, store, copy, monsterManifest, iconManifest, weaponManifest] =
       await Promise.all([
         'data/zones.json', 'data/monsters.json', 'data/classes.json', 'data/skills.json', 'data/items.json',
         'data/upgrades.json', 'data/resets.json', 'data/pets.json', 'data/quests.json', 'data/achievements.json',
-        'data/store.json', 'data/guide-copy.json', 'img/monsters/manifest.json', 'img/icons/manifest.json',
+        'data/store.json', 'data/guide-copy.json', 'img/monsters/manifest.json', 'img/icons/manifest.json', 'img/weapons/manifest.json',
       ].map((p) => BVCommon.fetchJSON(p).catch(() => null)));
-    return { zones, monsters, classes, skills, items, upgrades, resets, pets, quests, achievements, store, copy, monsterManifest, iconManifest };
+    return { zones, monsters, classes, skills, items, upgrades, resets, pets, quests, achievements, store, copy, monsterManifest, iconManifest, weaponManifest };
   }
 
   function pick(v, lang) { return BVCommon.pick(v, lang); }
@@ -19,6 +19,16 @@
   function monsterImg(id, manifest) {
     const entry = manifest && manifest[id];
     return entry ? 'img/' + entry.file : 'img/monsters/_placeholder.svg';
+  }
+
+  /** Real weapon/shield sprite art when one exists for this item; otherwise the matching slot's
+   * SVG icon (armor-slot items have no unique per-item art in the game — only a tint/glow on
+   * the base model — so the icon is the most accurate picture available for those). */
+  function itemImg(item, data) {
+    const w = item.weaponImageKey && data.weaponManifest && data.weaponManifest[item.weaponImageKey];
+    if (w) return 'img/' + w;
+    const icon = data.iconManifest && data.iconManifest.itemSlots[`${item.slot}_common`];
+    return icon ? 'img/' + icon : 'img/icons/items/icon_generic.svg';
   }
 
   /** A framed image box (ornate gold corners over a glowing backdrop), matching the site's
@@ -79,6 +89,9 @@
           el('span', {}, `DEF ${m.defense}`),
         ]));
         card.appendChild(el('p', { class: 'mon-tip' }, pick(m.tip, lang)));
+        if (m.drops && pick(m.drops, lang)) {
+          card.appendChild(el('p', { class: 'mon-drops' }, `${lang === 'he' ? 'שלל' : 'Drops'}: ${pick(m.drops, lang)}`));
+        }
         grid.appendChild(card);
       });
       block.appendChild(grid);
@@ -101,6 +114,9 @@
         (boss.attacks || []).forEach((a) => atkList.appendChild(el('li', {}, pick(a, lang))));
         body.appendChild(atkList);
         body.appendChild(el('p', { class: 'boss-tip' }, pick(boss.tip, lang)));
+        if (boss.drops && pick(boss.drops, lang)) {
+          body.appendChild(el('p', { class: 'boss-drops' }, `${lang === 'he' ? 'שלל' : 'Drops'}: ${pick(boss.drops, lang)}`));
+        }
         bc.appendChild(body);
         block.appendChild(bc);
       }
@@ -189,9 +205,12 @@
     const tbody = el('tbody');
     skillsForClass.slice().sort((a, b) => a.unlockLevel - b.unlockLevel).forEach((s) => {
       const iconPath = data.iconManifest && data.iconManifest.skills[s.id];
+      const nameCell = el('td', {}, [el('div', {}, pick(s.name, lang))]);
+      const descText = pick(s.desc, lang);
+      if (descText) nameCell.appendChild(el('div', { class: 'skill-desc' }, descText));
       tbody.appendChild(el('tr', {}, [
         el('td', {}, iconPath ? el('img', { src: 'img/' + iconPath, alt: '' }) : ''),
-        el('td', {}, pick(s.name, lang)),
+        nameCell,
         el('td', {}, String(s.unlockLevel)),
         el('td', {}, pick(s.damageText, lang)),
         el('td', {}, String(s.mpCost)),
@@ -213,6 +232,26 @@
     panel.appendChild(el('p', { style: 'color:var(--text-dim)' },
       (lang === 'he' ? 'נשק: ' : 'Weapon: ') + c.weapons.join(', ')));
 
+    const path = data.copy.classPath && data.copy.classPath[active];
+    if (path) {
+      panel.appendChild(el('h3', {}, lang === 'he' ? 'מסלול מומלץ' : 'Recommended Path'));
+      const stages = [
+        ['early', lang === 'he' ? 'תחילת המשחק' : 'Early game'],
+        ['mid', lang === 'he' ? 'אמצע המשחק' : 'Mid game'],
+        ['late', lang === 'he' ? 'סוף המשחק' : 'Late game'],
+        ['postReset', lang === 'he' ? 'אחרי ריסט' : 'After a reset'],
+      ];
+      const pathList = el('div', { class: 'class-path' });
+      stages.forEach(([key, label]) => {
+        if (!path[key]) return;
+        pathList.appendChild(el('div', { class: 'class-path-stage' }, [
+          el('h4', {}, label),
+          el('p', {}, pick(path[key], lang)),
+        ]));
+      });
+      panel.appendChild(pathList);
+    }
+
     mount.appendChild(panel);
   }
 
@@ -227,7 +266,7 @@
     const tbody = el('tbody');
     Object.entries(data.items.rarities).forEach(([name, r]) => {
       tbody.appendChild(el('tr', {}, [
-        el('td', { class: 'rarity-' + name }, name),
+        el('td', { class: 'rarity-' + name }, pick(data.items.rarityNames[name], lang) || name),
         el('td', {}, `×${r.mult}`),
         el('td', {}, String(r.options)),
       ]));
@@ -242,11 +281,14 @@
     const allLabel = lang === 'he' ? 'הכול' : 'All';
     classSel.innerHTML = '';
     classSel.appendChild(el('option', { value: '' }, allLabel));
-    CLASS_ORDER.forEach((id) => classSel.appendChild(el('option', { value: id }, id)));
+    CLASS_ORDER.forEach((id) => {
+      const c = data.classes.classes.find((x) => x.id === id);
+      classSel.appendChild(el('option', { value: id }, c ? pick(c.name, lang) : id));
+    });
     const slots = [...new Set(data.items.items.map((i) => i.slot))];
     slotSel.innerHTML = '';
     slotSel.appendChild(el('option', { value: '' }, allLabel));
-    slots.forEach((s) => slotSel.appendChild(el('option', { value: s }, s)));
+    slots.forEach((s) => slotSel.appendChild(el('option', { value: s }, pick(data.items.slotNames[s], lang) || s)));
   }
 
   function renderGearTable(data, lang) {
@@ -255,9 +297,9 @@
     const slotFilter = document.getElementById('gearSlotFilter').value;
     const rows = data.items.items.filter((i) =>
       (!classFilter || i.classIds.includes(classFilter)) && (!slotFilter || i.slot === slotFilter));
-    const table = el('table');
+    const table = el('table', { class: 'gear-table' });
     table.appendChild(el('thead', {}, el('tr', {}, [
-      el('th', {}, lang === 'he' ? 'שם' : 'Name'), el('th', {}, lang === 'he' ? 'משבצת' : 'Slot'),
+      el('th', {}, ''), el('th', {}, lang === 'he' ? 'שם' : 'Name'), el('th', {}, lang === 'he' ? 'משבצת' : 'Slot'),
       el('th', {}, lang === 'he' ? 'מחלקות' : 'Classes'), el('th', {}, lang === 'he' ? 'רמה נדרשת' : 'Level req'),
       el('th', {}, lang === 'he' ? 'סטטים' : 'Stats'), el('th', {}, lang === 'he' ? 'מחיר קנייה' : 'Buy price'),
     ])));
@@ -265,8 +307,13 @@
     rows.forEach((i) => {
       const statsText = Object.entries(i.baseStats || {}).map(([k, v]) => `${k} ${v}`).join(', ');
       const iName = pick(i.name, lang);
+      const classNames = i.classIds.map((id) => {
+        const c = data.classes.classes.find((x) => x.id === id);
+        return c ? pick(c.name, lang) : id;
+      }).join(', ');
       tbody.appendChild(el('tr', { 'data-search-name': iName.toLowerCase() }, [
-        el('td', {}, iName), el('td', {}, i.slot), el('td', {}, i.classIds.join(', ')),
+        el('td', { class: 'gear-icon-cell' }, el('img', { src: itemImg(i, data), alt: '', width: '32', height: '32' })),
+        el('td', {}, iName), el('td', {}, pick(data.items.slotNames[i.slot], lang) || i.slot), el('td', {}, classNames),
         el('td', {}, String(i.levelReq)), el('td', {}, statsText), el('td', {}, i.buyPrice.toLocaleString()),
       ]));
     });
@@ -322,9 +369,13 @@
       const card = el('div', { class: 'frame mon-card' });
       card.appendChild(imgFrame(`img/pets/${p.id.replace('pet_', '')}_large.webp`, pick(p.name, lang), 220));
       card.appendChild(el('h4', {}, pick(p.name, lang)));
+      const petTitle = pick(p.title, lang);
+      if (petTitle) card.appendChild(el('div', { style: 'color:var(--gold);font-size:0.78rem' }, petTitle));
       card.appendChild(el('div', { class: 'mon-level' }, pick(p.lean, lang)));
       card.appendChild(el('p', { class: 'mon-tip' },
         (lang === 'he' ? 'דרגה 3: ' : 'Form 3: ') + Object.entries(last.stats).filter(([, v]) => v).map(([k, v]) => `${k} +${v}%`).join(', ')));
+      const petHint = pick(p.hint, lang);
+      if (petHint) card.appendChild(el('p', { class: 'mon-tip pet-hint' }, `${lang === 'he' ? 'איך משיגים אותה' : 'How to get it'}: ${petHint}`));
       grid.appendChild(card);
     });
     mount.appendChild(grid);
@@ -342,6 +393,14 @@
     });
     table.appendChild(tbody);
     mount.appendChild(el('div', { class: 'table-scroll frame' }, table));
+
+    const legend = el('div', { class: 'tier-legend' });
+    (data.achievements.tiers || []).forEach((t) => {
+      legend.appendChild(el('span', { class: 'tier-chip' }, [
+        el('span', { class: 'tier-dot tier-' + t }), pick(data.achievements.tierNames?.[t], lang) || t,
+      ]));
+    });
+    mount.appendChild(legend);
   }
 
   function renderStore(data, lang) {

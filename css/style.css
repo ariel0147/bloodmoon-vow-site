@@ -193,3 +193,14 @@ th, td { padding: 8px 10px; text-align: start; border-bottom: 1px solid rgba(255
 th { color: var(--gold-bright); font-family: var(--font-head-en); font-weight: 600; font-size: 0.78rem; letter-spacing: 0.05em; text-transform: uppercase; }
 html[lang="he"] th { font-family: var(--font-head-he); letter-spacing: 0; text-transform: none; font-size: 0.85rem; }
 .table-scroll { overflow-x: auto; }
+
+/* ---------- Back to top ---------- */
+#backToTop {
+  position: fixed; bottom: 22px; inset-inline-end: 22px; z-index: 90;
+  width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--gold);
+  background: rgba(11,21,48,0.9); color: var(--gold-bright); font-size: 1.2rem; cursor: pointer;
+  opacity: 0; pointer-events: none; transform: translateY(10px);
+  transition: opacity .2s ease, transform .2s ease;
+}
+#backToTop.visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
+#backToTop:hover { background: var(--gold); color: #1a1406; }

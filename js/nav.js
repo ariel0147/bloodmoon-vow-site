@@ -10,7 +10,7 @@
     mount.innerHTML = `
       <nav class="topnav" id="topnav">
         <a class="nav-brand" href="index.html" aria-label="Bloodmoon Vow home">
-          <span class="crest" aria-hidden="true"></span>
+          <img class="crest" src="img/icon.png" alt="" width="36" height="36" loading="eager">
           <span class="nav-title">Bloodmoon Vow</span>
         </a>
         <button class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false">&#9776;</button>

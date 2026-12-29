@@ -114,7 +114,11 @@ html[dir="rtl"] .frame-corner.bl, html[dir="rtl"] .frame-corner.br { /* corners 
   border-bottom-color: rgba(201,162,74,0.3);
 }
 .topnav .nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; flex: 0 0 auto; }
-.topnav .nav-brand .crest { width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--gold); background: radial-gradient(circle at 35% 30%, var(--blood-bright), var(--blood-deep) 70%); flex: none; }
+.topnav .nav-brand .crest {
+  width: 36px; height: 36px; border-radius: 50%; object-fit: cover; flex: none;
+  border: 1px solid var(--gold);
+  box-shadow: 0 0 0 1px rgba(1,7,21,0.6), 0 0 10px rgba(224,42,58,0.45);
+}
 .topnav .nav-title { font-size: 1.05rem; white-space: nowrap; }
 .nav-links { display: flex; align-items: center; gap: 4px; list-style: none; margin: 0; padding: 0; }
 .nav-links > li { position: relative; }

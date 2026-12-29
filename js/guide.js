@@ -21,6 +21,17 @@
     return entry ? 'img/' + entry.file : 'img/monsters/_placeholder.svg';
   }
 
+  /** A framed image box (ornate gold corners over a glowing backdrop), matching the site's
+   * window style. `size` is the reserved width/height in px for layout before the image loads. */
+  function imgFrame(src, alt, size, extraClass) {
+    const box = el('div', { class: 'img-frame' + (extraClass ? ' ' + extraClass : '') }, [
+      el('div', { class: 'frame-corner tl' }), el('div', { class: 'frame-corner tr' }),
+      el('div', { class: 'frame-corner bl' }), el('div', { class: 'frame-corner br' }),
+      el('img', { src, alt, loading: 'lazy', width: String(size), height: String(size) }),
+    ]);
+    return box;
+  }
+
   // ---------- Static copy (data-copy paragraphs) ----------
   function applyCopy(copy, lang) {
     document.querySelectorAll('[data-copy]').forEach((node) => {
@@ -58,7 +69,7 @@
       const grid = el('div', { class: 'mon-grid' });
       (monstersByZone[z.id] || []).filter((m) => !m.isBoss).forEach((m) => {
         const card = el('div', { class: 'frame mon-card', 'data-search-name': m.name.toLowerCase() });
-        card.appendChild(el('img', { src: monsterImg(m.id, data.monsterManifest), alt: m.name, loading: 'lazy', width: '160', height: '160' }));
+        card.appendChild(imgFrame(monsterImg(m.id, data.monsterManifest), m.name, 220));
         card.appendChild(el('h4', {}, m.name));
         card.appendChild(el('div', { class: 'mon-level' }, `Lv. ${m.level}`));
         card.appendChild(el('div', { class: 'mon-stats' }, [
@@ -75,8 +86,8 @@
       if (boss) {
         const title = pick(boss.titleLocalized, lang) || boss.name;
         const bc = el('div', { class: 'frame boss-card', 'data-search-name': boss.name.toLowerCase() });
-        bc.appendChild(el('img', { src: monsterImg(boss.id, data.monsterManifest), alt: boss.name, loading: 'lazy', width: '320', height: '320' }));
-        const body = el('div', {});
+        bc.appendChild(imgFrame(monsterImg(boss.id, data.monsterManifest), boss.name, 420, 'boss-img'));
+        const body = el('div', { class: 'boss-body' });
         body.appendChild(el('h4', {}, title));
         body.appendChild(el('div', { class: 'boss-stats' }, [
           el('span', {}, `Lv. ${boss.level}`),
@@ -307,7 +318,7 @@
     data.pets.pets.forEach((p) => {
       const last = p.forms[p.forms.length - 1];
       const card = el('div', { class: 'frame mon-card' });
-      card.appendChild(el('img', { src: `img/pets/${p.id.replace('pet_', '')}_large.webp`, alt: pick(p.name, lang), loading: 'lazy', width: '160', height: '160' }));
+      card.appendChild(imgFrame(`img/pets/${p.id.replace('pet_', '')}_large.webp`, pick(p.name, lang), 220));
       card.appendChild(el('h4', {}, pick(p.name, lang)));
       card.appendChild(el('div', { class: 'mon-level' }, pick(p.lean, lang)));
       card.appendChild(el('p', { class: 'mon-tip' },

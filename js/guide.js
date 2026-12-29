@@ -68,9 +68,10 @@
 
       const grid = el('div', { class: 'mon-grid' });
       (monstersByZone[z.id] || []).filter((m) => !m.isBoss).forEach((m) => {
-        const card = el('div', { class: 'frame mon-card', 'data-search-name': m.name.toLowerCase() });
-        card.appendChild(imgFrame(monsterImg(m.id, data.monsterManifest), m.name, 220));
-        card.appendChild(el('h4', {}, m.name));
+        const mName = pick(m.name, lang);
+        const card = el('div', { class: 'frame mon-card', 'data-search-name': mName.toLowerCase() });
+        card.appendChild(imgFrame(monsterImg(m.id, data.monsterManifest), mName, 220));
+        card.appendChild(el('h4', {}, mName));
         card.appendChild(el('div', { class: 'mon-level' }, `Lv. ${m.level}`));
         card.appendChild(el('div', { class: 'mon-stats' }, [
           el('span', {}, `HP ${m.hp.toLocaleString()}`),
@@ -84,9 +85,9 @@
 
       const boss = (monstersByZone[z.id] || []).find((m) => m.isBoss);
       if (boss) {
-        const title = pick(boss.titleLocalized, lang) || boss.name;
-        const bc = el('div', { class: 'frame boss-card', 'data-search-name': boss.name.toLowerCase() });
-        bc.appendChild(imgFrame(monsterImg(boss.id, data.monsterManifest), boss.name, 420, 'boss-img'));
+        const title = pick(boss.titleLocalized, lang) || pick(boss.name, lang);
+        const bc = el('div', { class: 'frame boss-card', 'data-search-name': title.toLowerCase() });
+        bc.appendChild(imgFrame(monsterImg(boss.id, data.monsterManifest), title, 420, 'boss-img'));
         const body = el('div', { class: 'boss-body' });
         body.appendChild(el('h4', {}, title));
         body.appendChild(el('div', { class: 'boss-stats' }, [
@@ -263,8 +264,9 @@
     const tbody = el('tbody');
     rows.forEach((i) => {
       const statsText = Object.entries(i.baseStats || {}).map(([k, v]) => `${k} ${v}`).join(', ');
-      tbody.appendChild(el('tr', { 'data-search-name': i.name.toLowerCase() }, [
-        el('td', {}, i.name), el('td', {}, i.slot), el('td', {}, i.classIds.join(', ')),
+      const iName = pick(i.name, lang);
+      tbody.appendChild(el('tr', { 'data-search-name': iName.toLowerCase() }, [
+        el('td', {}, iName), el('td', {}, i.slot), el('td', {}, i.classIds.join(', ')),
         el('td', {}, String(i.levelReq)), el('td', {}, statsText), el('td', {}, i.buyPrice.toLocaleString()),
       ]));
     });
@@ -335,7 +337,8 @@
     table.appendChild(el('thead', {}, el('tr', {}, [el('th', {}, lang === 'he' ? 'קטגוריה' : 'Category'), el('th', {}, lang === 'he' ? 'מספר הישגים' : 'Count')])));
     const tbody = el('tbody');
     Object.entries(data.achievements.byCategory).forEach(([cat, count]) => {
-      tbody.appendChild(el('tr', {}, [el('td', {}, cat), el('td', {}, String(count))]));
+      const catName = pick(data.achievements.categoryNames?.[cat], lang) || cat;
+      tbody.appendChild(el('tr', {}, [el('td', {}, catName), el('td', {}, String(count))]));
     });
     table.appendChild(tbody);
     mount.appendChild(el('div', { class: 'table-scroll frame' }, table));

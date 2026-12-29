@@ -4,7 +4,7 @@
       "id": "pet_moonfang",
       "name": {
         "en": "Moonfang",
-        "he": "ניב-ירח"
+        "he": "ניב-הירח"
       },
       "lean": {
         "en": "Offense",
@@ -100,7 +100,7 @@
       "id": "pet_ashwing",
       "name": {
         "en": "Ashwing",
-        "he": "כנף-אפר"
+        "he": "כנף-האפר"
       },
       "lean": {
         "en": "Defense",
@@ -196,7 +196,7 @@
       "id": "pet_nyxscale",
       "name": {
         "en": "Nyxscale",
-        "he": "קשקשת-ליל"
+        "he": "קשקש-הליל"
       },
       "lean": {
         "en": "Offense",

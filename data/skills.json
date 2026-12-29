@@ -5,7 +5,7 @@
       "classId": "warrior",
       "name": {
         "en": "Cleave",
-        "he": "בקיעה"
+        "he": "ביקוע"
       },
       "unlockLevel": 1,
       "shape": "cone",
@@ -31,7 +31,7 @@
       "classId": "warrior",
       "name": {
         "en": "Berserk",
-        "he": "זעם קרב"
+        "he": "זעם הקרב"
       },
       "unlockLevel": 5,
       "shape": "self",
@@ -57,7 +57,7 @@
       "classId": "warrior",
       "name": {
         "en": "Shield Bash",
-        "he": "מכת מגן"
+        "he": "הלמות מגן"
       },
       "unlockLevel": 10,
       "shape": "single",
@@ -83,7 +83,7 @@
       "classId": "warrior",
       "name": {
         "en": "War Cry",
-        "he": "צעקת מלחמה"
+        "he": "קריאת קרב"
       },
       "unlockLevel": 20,
       "shape": "self",
@@ -135,7 +135,7 @@
       "classId": "warrior",
       "name": {
         "en": "Earthsplitter",
-        "he": "בוקע אדמה"
+        "he": "בוקע האדמה"
       },
       "unlockLevel": 50,
       "shape": "line",
@@ -161,7 +161,7 @@
       "classId": "mage",
       "name": {
         "en": "Frost Nova",
-        "he": "נובת קרח"
+        "he": "פרץ כפור"
       },
       "unlockLevel": 1,
       "shape": "circle",
@@ -213,7 +213,7 @@
       "classId": "mage",
       "name": {
         "en": "Arcane Storm",
-        "he": "סערת קסם"
+        "he": "סערת כישוף"
       },
       "unlockLevel": 10,
       "shape": "circle",
@@ -239,7 +239,7 @@
       "classId": "mage",
       "name": {
         "en": "Chain Lightning",
-        "he": "שרשרת ברקים"
+        "he": "ברק שרשרת"
       },
       "unlockLevel": 5,
       "shape": "single",
@@ -265,7 +265,7 @@
       "classId": "mage",
       "name": {
         "en": "Blink",
-        "he": "ניצנוץ"
+        "he": "הרף עין"
       },
       "unlockLevel": 35,
       "shape": "dash",
@@ -317,7 +317,7 @@
       "classId": "archer",
       "name": {
         "en": "Power Shot",
-        "he": "יריית כוח"
+        "he": "חץ עוצמה"
       },
       "unlockLevel": 1,
       "shape": "line",
@@ -343,7 +343,7 @@
       "classId": "archer",
       "name": {
         "en": "Earth Spikes",
-        "he": "שיפודי אדמה"
+        "he": "דוקרני אדמה"
       },
       "unlockLevel": 5,
       "shape": "circle",
@@ -368,8 +368,8 @@
       "id": "archer_trap",
       "classId": "archer",
       "name": {
-        "en": "Trap",
-        "he": "מלכודת"
+        "en": "Snare Trap",
+        "he": "מלכודת פח"
       },
       "unlockLevel": 10,
       "shape": "circle",
@@ -395,7 +395,7 @@
       "classId": "archer",
       "name": {
         "en": "Rain of Arrows",
-        "he": "גשם חצים"
+        "he": "מטר חצים"
       },
       "unlockLevel": 20,
       "shape": "circle",
@@ -420,8 +420,8 @@
       "id": "archer_roll",
       "classId": "archer",
       "name": {
-        "en": "Roll",
-        "he": "גלגול"
+        "en": "Evasive Roll",
+        "he": "גלגול התחמקות"
       },
       "unlockLevel": 35,
       "shape": "dash",
@@ -499,7 +499,7 @@
       "classId": "assassin",
       "name": {
         "en": "Blade Flurry",
-        "he": "סערת להבים"
+        "he": "רצף להבים"
       },
       "unlockLevel": 20,
       "shape": "single",
@@ -525,7 +525,7 @@
       "classId": "assassin",
       "name": {
         "en": "Poison Fan",
-        "he": "מאוורר רעל"
+        "he": "מניפת רעל"
       },
       "unlockLevel": 10,
       "shape": "cone",
@@ -577,7 +577,7 @@
       "classId": "assassin",
       "name": {
         "en": "Death Mark",
-        "he": "תו מות"
+        "he": "אות המוות"
       },
       "unlockLevel": 35,
       "shape": "single",
@@ -603,7 +603,7 @@
       "classId": "assassin",
       "name": {
         "en": "Shadow Clones",
-        "he": "שיכפולי צל"
+        "he": "בבואות צל"
       },
       "unlockLevel": 50,
       "shape": "circle",
@@ -629,7 +629,7 @@
       "classId": "warrior",
       "name": {
         "en": "Azure Chains",
-        "he": "שלשלאות תכלת"
+        "he": "שלשלאות התכלת"
       },
       "unlockLevel": 65,
       "shape": "circle",
@@ -655,7 +655,7 @@
       "classId": "warrior",
       "name": {
         "en": "Whirlwind",
-        "he": "סופת רוחות"
+        "he": "מערבולת"
       },
       "unlockLevel": 80,
       "shape": "circle",
@@ -681,7 +681,7 @@
       "classId": "warrior",
       "name": {
         "en": "Unbroken Oath",
-        "he": "שבועה ללא הפרה"
+        "he": "השבועה שלא נשברה"
       },
       "unlockLevel": 100,
       "shape": "self",
@@ -706,8 +706,8 @@
       "id": "warrior_titans_hammer",
       "classId": "warrior",
       "name": {
-        "en": "Titan’s Hammer",
-        "he": "פטיש האיתן"
+        "en": "Titan's Hammer",
+        "he": "פטיש הטיטאן"
       },
       "unlockLevel": 125,
       "shape": "circle",
@@ -733,7 +733,7 @@
       "classId": "warrior",
       "name": {
         "en": "Worldbreaker",
-        "he": "מפרת עולמות"
+        "he": "שובר העולמות"
       },
       "unlockLevel": 150,
       "shape": "circle",
@@ -759,7 +759,7 @@
       "classId": "mage",
       "name": {
         "en": "Frostlance",
-        "he": "רומח קרח"
+        "he": "רומח הכפור"
       },
       "unlockLevel": 65,
       "shape": "line",
@@ -785,7 +785,7 @@
       "classId": "mage",
       "name": {
         "en": "Pillar of Flame",
-        "he": "עמוד להבה"
+        "he": "עמוד האש"
       },
       "unlockLevel": 80,
       "shape": "circle",
@@ -810,7 +810,7 @@
       "id": "mage_winters_tomb",
       "classId": "mage",
       "name": {
-        "en": "Winter’s Tomb",
+        "en": "Winter's Tomb",
         "he": "קבר החורף"
       },
       "unlockLevel": 100,
@@ -888,8 +888,8 @@
       "id": "archer_multi_shot",
       "classId": "archer",
       "name": {
-        "en": "Multi Shot",
-        "he": "ירייה מרובה"
+        "en": "Volley",
+        "he": "צרור חצים"
       },
       "unlockLevel": 65,
       "shape": "cone",
@@ -941,7 +941,7 @@
       "classId": "archer",
       "name": {
         "en": "Heartseeker",
-        "he": "מחפש הלב"
+        "he": "חץ אל הלב"
       },
       "unlockLevel": 100,
       "shape": "single",
@@ -1018,7 +1018,7 @@
       "id": "assassin_vipers_kiss",
       "classId": "assassin",
       "name": {
-        "en": "Viper’s Kiss",
+        "en": "Viper's Kiss",
         "he": "נשיקת הצפע"
       },
       "unlockLevel": 65,
@@ -1070,8 +1070,8 @@
       "id": "assassin_reapers_toll",
       "classId": "assassin",
       "name": {
-        "en": "Reaper’s Toll",
-        "he": "מכס הקוצר"
+        "en": "Reaper's Toll",
+        "he": "מחיר הקוצר"
       },
       "unlockLevel": 100,
       "shape": "single",
@@ -1097,7 +1097,7 @@
       "classId": "assassin",
       "name": {
         "en": "Blade Tempest",
-        "he": "סערת להבים גדולה"
+        "he": "סופת להבים"
       },
       "unlockLevel": 125,
       "shape": "circle",
@@ -1123,7 +1123,7 @@
       "classId": "assassin",
       "name": {
         "en": "Requiem",
-        "he": "רקוויים"
+        "he": "קינה"
       },
       "unlockLevel": 150,
       "shape": "dash",

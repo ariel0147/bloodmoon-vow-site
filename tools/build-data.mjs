@@ -8,9 +8,21 @@ import { fileURLToPath } from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const SITE_ROOT = path.resolve(__dirname, '..');
 const GAME_DATA = 'C:/projcet_game/src/data';
+const GAME_I18N = 'C:/projcet_game/src/i18n';
 
 function readJson(name) {
   return JSON.parse(fs.readFileSync(path.join(GAME_DATA, name), 'utf8'));
+}
+
+// The game's own localization tables — the source of truth for every name on this site
+// (zones, monsters, items, skills, gates), per the "names follow the game's translation" rule.
+const EN_STRINGS = JSON.parse(fs.readFileSync(path.join(GAME_I18N, 'strings.en.json'), 'utf8'));
+const HE_STRINGS = JSON.parse(fs.readFileSync(path.join(GAME_I18N, 'strings.he.json'), 'utf8'));
+/** Real bilingual name for a `<prefix>.<id>` key, falling back to `fallbackEn` if ever missing
+ * (new content not yet translated in-game) — mirrors the game's own dataNames.ts fallback rule. */
+function gameName(prefix, id, fallbackEn) {
+  const key = `${prefix}.${id}`;
+  return { en: EN_STRINGS[key] ?? fallbackEn, he: HE_STRINGS[key] ?? fallbackEn };
 }
 function writeJson(relPath, obj) {
   const full = path.join(SITE_ROOT, relPath);
@@ -40,7 +52,7 @@ const ZONE_COPY = {
       en: 'The first hunting ground outside Haven Keep\u2019s walls: goblin camps, wolves and bears in the burnt woodland around the city. Easy footing for a first hero, with one real test waiting at its heart.',
       he: 'שטח הציד הראשון מחוץ לחומות הוון קיפ: מחנות גובלינים, זאבים ודובים ביער החרוך סביב העיר. קרקע קלה לגיבור ראשון, עם מבחן אמיתי אחד שמחכה בלב האזור.',
     },
-    entry: { en: 'Open from level 1 \u2014 walk out of Haven Keep through the Fading Arch.', he: 'פתוח מרמה 1 \u2014 יוצאים מהוון קיפ דרך השער הדועך.' },
+    entry: { en: 'Open from level 1 \u2014 walk out of Haven Keep through the Fading Arch.', he: 'פתוח מרמה 1 \u2014 יוצאים מהוון קיפ דרך קשת האבן הדועכת.' },
   },
   zone_whispering_wood: {
     name: { en: 'Whispering Wood', he: 'יער הלחישות' },
@@ -56,7 +68,7 @@ const ZONE_COPY = {
       en: 'Flooded burial halls below the waterline. Drowned knights, bone mages and packing crypt stalkers guard a lich who never stopped ruling the dead.',
       he: 'אולמות קבורה מוצפים מתחת לקו המים. אבירים טבועים, מכשפי עצמות ומארבי קריפטה שומרים על ליץ' + '\u2019' + ' שלא הפסיק לשלוט במתים.',
     },
-    entry: { en: 'Recommended level 25+. Reached through the Hollow Path.', he: 'מומלץ רמה 25+. מגיעים דרך השביל החלול.' },
+    entry: { en: 'Recommended level 25+. Reached through the Hollow Path.', he: 'מומלץ רמה 25+. מגיעים דרך השביל הנבוב.' },
   },
   zone_crimson_wastes: {
     name: { en: 'Crimson Wastes', he: 'השממות הארגמניות' },
@@ -64,7 +76,7 @@ const ZONE_COPY = {
       en: 'A scorched red desert of orc warbands, fire giants and salamanders, ruled by a Phoenix that heals itself mid-fight. The hardest gear check so far.',
       he: 'מדבר אדום חרוך של כנופיות אורקים, ענקי אש וסלמנדרות, בשליטת עוף חול שמרפא את עצמו באמצע הקרב. מבחן הציוד הקשה ביותר עד כה.',
     },
-    entry: { en: 'Recommended level 45+. Reached through the Drowned Stair.', he: 'מומלץ רמה 45+. מגיעים דרך המדרגה הטבועה.' },
+    entry: { en: 'Recommended level 45+. Reached through the Drowned Stair.', he: 'מומלץ רמה 45+. מגיעים דרך המדרגות הטבועות.' },
   },
   zone_azure_citadel: {
     name: { en: 'Azure Citadel', he: 'המצודה התכולה' },
@@ -72,7 +84,7 @@ const ZONE_COPY = {
       en: 'A fallen sky-fortress circled by an endless storm. Fallen paladins, gargoyles and a storm sentinel defend it for the Storm King, who never stopped answering the thunder.',
       he: 'מצודת-שמיים נפולה מוקפת בסערה אינסופית. פלדינים נופלים, גרגויילים וזקיף-סערה מגנים עליה עבור מלך הסערה, שלא הפסיק לענות לרעם.',
     },
-    entry: { en: 'Recommended level 70+. Reached through the Cinder Breach.', he: 'מומלץ רמה 70+. מגיעים דרך פרצת האפר.' },
+    entry: { en: 'Recommended level 70+. Reached through the Cinder Breach.', he: 'מומלץ רמה 70+. מגיעים דרך פרצת הרמץ.' },
   },
   zone_abyssal_rift: {
     name: { en: 'Abyssal Rift', he: 'הבקע התהומי' },
@@ -80,7 +92,7 @@ const ZONE_COPY = {
       en: 'The last hunting ground: void horrors, rift hounds and a crystal seer around a tear in reality itself. The Abyss Lord rules here \u2014 and leaves behind a key to somewhere worse.',
       he: 'שטח הציד האחרון: אימות תהום, כלבי בקע ורואת-בדולח סביב קרע במציאות עצמה. אדון התהום שולט כאן \u2014 ומשאיר אחריו מפתח למקום גרוע יותר.',
     },
-    entry: { en: 'Recommended level 100+. Reached through the Lightning Stair.', he: 'מומלץ רמה 100+. מגיעים דרך מדרגת הברק.' },
+    entry: { en: 'Recommended level 100+. Reached through the Lightning Stair.', he: 'מומלץ רמה 100+. מגיעים דרך מדרגות הברק.' },
   },
 };
 
@@ -94,10 +106,10 @@ const PUBLIC_ZONE_IDS = [
 const zonesOut = zonesSrc
   .filter((z) => PUBLIC_ZONE_IDS.includes(z.id))
   .map((z) => {
-    const copy = ZONE_COPY[z.id] ?? { name: { en: z.name, he: z.name }, blurb: { en: '', he: '' }, entry: { en: '', he: '' } };
+    const copy = ZONE_COPY[z.id] ?? { blurb: { en: '', he: '' }, entry: { en: '', he: '' } };
     return {
       id: z.id,
-      name: copy.name,
+      name: gameName('zone', z.id, z.name),
       levelRange: z.levelRange,
       blurb: copy.blurb,
       entry: copy.entry,
@@ -164,7 +176,7 @@ const monstersOut = monsters
     const boss = BOSS_COPY[m.id];
     return {
       id: m.id,
-      name: m.name,
+      name: gameName('monster', m.id, m.name),
       zoneId: m.zoneId,
       level: m.level,
       hp: m.hp,
@@ -242,13 +254,6 @@ const classesOut = classesSrc.map((c) => {
 });
 writeJson('data/classes.json', { classes: classesOut });
 
-const SKILL_NAMES = {
-  warrior_cleave: { en: 'Cleave', he: '\u05d1\u05e7\u05d9\u05e2\u05d4' }, warrior_berserk: { en: 'Berserk', he: '\u05d6\u05e2\u05dd \u05e7\u05e8\u05d1' }, warrior_shield_bash: { en: 'Shield Bash', he: '\u05de\u05db\u05ea \u05de\u05d2\u05df' }, warrior_war_cry: { en: 'War Cry', he: '\u05e6\u05e2\u05e7\u05ea \u05de\u05dc\u05d7\u05de\u05d4' }, warrior_charge: { en: 'Charge', he: '\u05d4\u05e1\u05ea\u05e2\u05e8\u05d5\u05ea' }, warrior_earthsplitter: { en: 'Earthsplitter', he: '\u05d1\u05d5\u05e7\u05e2 \u05d0\u05d3\u05de\u05d4' }, warrior_azure_chains: { en: 'Azure Chains', he: '\u05e9\u05dc\u05e9\u05dc\u05d0\u05d5\u05ea \u05ea\u05db\u05dc\u05ea' }, warrior_whirlwind: { en: 'Whirlwind', he: '\u05e1\u05d5\u05e4\u05ea \u05e8\u05d5\u05d7\u05d5\u05ea' }, warrior_unbroken_oath: { en: 'Unbroken Oath', he: '\u05e9\u05d1\u05d5\u05e2\u05d4 \u05dc\u05dc\u05d0 \u05d4\u05e4\u05e8\u05d4' }, warrior_titans_hammer: { en: 'Titan\u2019s Hammer', he: '\u05e4\u05d8\u05d9\u05e9 \u05d4\u05d0\u05d9\u05ea\u05df' }, warrior_worldbreaker: { en: 'Worldbreaker', he: '\u05de\u05e4\u05e8\u05ea \u05e2\u05d5\u05dc\u05de\u05d5\u05ea' },
-  mage_frost_nova: { en: 'Frost Nova', he: '\u05e0\u05d5\u05d1\u05ea \u05e7\u05e8\u05d7' }, mage_chain_lightning: { en: 'Chain Lightning', he: '\u05e9\u05e8\u05e9\u05e8\u05ea \u05d1\u05e8\u05e7\u05d9\u05dd' }, mage_arcane_storm: { en: 'Arcane Storm', he: '\u05e1\u05e2\u05e8\u05ea \u05e7\u05e1\u05dd' }, mage_fireball: { en: 'Fireball', he: '\u05db\u05d3\u05d5\u05e8 \u05d0\u05e9' }, mage_blink: { en: 'Blink', he: '\u05e0\u05d9\u05e6\u05e0\u05d5\u05e5' }, mage_meteor: { en: 'Meteor', he: '\u05de\u05d8\u05d0\u05d5\u05e8' }, mage_frostlance: { en: 'Frostlance', he: '\u05e8\u05d5\u05de\u05d7 \u05e7\u05e8\u05d7' }, mage_pillar_of_flame: { en: 'Pillar of Flame', he: '\u05e2\u05de\u05d5\u05d3 \u05dc\u05d4\u05d1\u05d4' }, mage_winters_tomb: { en: 'Winter\u2019s Tomb', he: '\u05e7\u05d1\u05e8 \u05d4\u05d7\u05d5\u05e8\u05e3' }, mage_stormcaller: { en: 'Stormcaller', he: '\u05e7\u05d5\u05e8\u05d0\u05ea \u05d4\u05e1\u05e2\u05e8\u05d4' }, mage_starfall: { en: 'Starfall', he: '\u05e0\u05e4\u05d9\u05dc\u05ea \u05db\u05d5\u05db\u05d1\u05d9\u05dd' },
-  archer_power_shot: { en: 'Power Shot', he: '\u05d9\u05e8\u05d9\u05d9\u05ea \u05db\u05d5\u05d7' }, archer_earth_spikes: { en: 'Earth Spikes', he: '\u05e9\u05d9\u05e4\u05d5\u05d3\u05d9 \u05d0\u05d3\u05de\u05d4' }, archer_trap: { en: 'Trap', he: '\u05de\u05dc\u05db\u05d5\u05d3\u05ea' }, archer_rain_of_arrows: { en: 'Rain of Arrows', he: '\u05d2\u05e9\u05dd \u05d7\u05e6\u05d9\u05dd' }, archer_roll: { en: 'Roll', he: '\u05d2\u05dc\u05d2\u05d5\u05dc' }, archer_eagle_eye: { en: 'Eagle Eye', he: '\u05e2\u05d9\u05df \u05d4\u05e0\u05e9\u05e8' }, archer_multi_shot: { en: 'Multi Shot', he: '\u05d9\u05e8\u05d9\u05d9\u05d4 \u05de\u05e8\u05d5\u05d1\u05d4' }, archer_blazing_arrow: { en: 'Blazing Arrow', he: '\u05d7\u05e5 \u05d1\u05d5\u05e2\u05e8' }, archer_heartseeker: { en: 'Heartseeker', he: '\u05de\u05d7\u05e4\u05e9 \u05d4\u05dc\u05d1' }, archer_grasp_of_thorns: { en: 'Grasp of Thorns', he: '\u05d0\u05d7\u05d9\u05d6\u05ea \u05d4\u05e7\u05d5\u05e6\u05d9\u05dd' }, archer_thousand_arrows: { en: 'Thousand Arrows', he: '\u05d0\u05dc\u05e3 \u05d7\u05e6\u05d9\u05dd' },
-  assassin_shadow_dash: { en: 'Shadow Dash', he: '\u05d6\u05d9\u05e0\u05d5\u05e7 \u05e6\u05dc' }, assassin_vanish: { en: 'Vanish', he: '\u05d4\u05d9\u05e2\u05dc\u05de\u05d5\u05ea' }, assassin_poison_fan: { en: 'Poison Fan', he: '\u05de\u05d0\u05d5\u05d5\u05e8\u05e8 \u05e8\u05e2\u05dc' }, assassin_blade_flurry: { en: 'Blade Flurry', he: '\u05e1\u05e2\u05e8\u05ea \u05dc\u05d4\u05d1\u05d9\u05dd' }, assassin_death_mark: { en: 'Death Mark', he: '\u05ea\u05d5 \u05de\u05d5\u05ea' }, assassin_shadow_clones: { en: 'Shadow Clones', he: '\u05e9\u05d9\u05db\u05e4\u05d5\u05dc\u05d9 \u05e6\u05dc' }, assassin_vipers_kiss: { en: 'Viper\u2019s Kiss', he: '\u05e0\u05e9\u05d9\u05e7\u05ea \u05d4\u05e6\u05e4\u05e2' }, assassin_smoke_veil: { en: 'Smoke Veil', he: '\u05de\u05e1\u05da \u05e2\u05e9\u05df' }, assassin_reapers_toll: { en: 'Reaper\u2019s Toll', he: '\u05de\u05db\u05e1 \u05d4\u05e7\u05d5\u05e6\u05e8' }, assassin_blade_tempest: { en: 'Blade Tempest', he: '\u05e1\u05e2\u05e8\u05ea \u05dc\u05d4\u05d1\u05d9\u05dd \u05d2\u05d3\u05d5\u05dc\u05d4' }, assassin_requiem: { en: 'Requiem', he: '\u05e8\u05e7\u05d5\u05d5\u05d9\u05d9\u05dd' },
-};
-
 function skillShapeText(s) {
   const mult = Math.round(s.damageMult * 100);
   if (s.shape === 'self' && s.damageMult === 0) {
@@ -262,7 +267,7 @@ function skillShapeText(s) {
 const skillsOut = skillsSrc.map((s) => ({
   id: s.id,
   classId: s.classId,
-  name: SKILL_NAMES[s.id] ?? { en: s.id, he: s.id },
+  name: gameName('skill', s.id, s.id),
   unlockLevel: s.unlockLevel,
   shape: s.shape,
   at: s.at,
@@ -288,7 +293,7 @@ const rarities = itemsSrc.rarities;
 const optionPool = itemsSrc.optionPool;
 writeJson('data/items.json', {
   items: liveItems.map((i) => ({
-    id: i.id, name: i.name, slot: i.slot, classIds: i.classIds, levelReq: i.levelReq, baseStats: i.baseStats, buyPrice: i.buyPrice,
+    id: i.id, name: gameName('item', i.id, i.name), slot: i.slot, classIds: i.classIds, levelReq: i.levelReq, baseStats: i.baseStats, buyPrice: i.buyPrice,
   })),
   gearTiers,
   rarities,
@@ -311,13 +316,18 @@ writeJson('data/resets.json', {
 });
 
 // ---------- Pets ----------
-const PET_COPY = {
-  pet_moonfang: { name: { en: 'Moonfang', he: '\u05e0\u05d9\u05d1-\u05d9\u05e8\u05d7' }, lean: { en: 'Offense', he: '\u05d4\u05ea\u05e7\u05e4\u05d4' } },
-  pet_ashwing: { name: { en: 'Ashwing', he: '\u05db\u05e0\u05e3-\u05d0\u05e4\u05e8' }, lean: { en: 'Defense', he: '\u05d4\u05d2\u05e0\u05d4' } },
-  pet_nyxscale: { name: { en: 'Nyxscale', he: '\u05e7\u05e9\u05e7\u05e9\u05ea-\u05dc\u05d9\u05dc' }, lean: { en: 'Offense', he: '\u05d4\u05ea\u05e7\u05e4\u05d4' } },
+const PET_LEAN = {
+  offense: { en: 'Offense', he: '\u05d4\u05ea\u05e7\u05e4\u05d4' },
+  defense: { en: 'Defense', he: '\u05d4\u05d2\u05e0\u05d4' },
 };
 writeJson('data/pets.json', {
-  pets: petsSrc.map((p) => ({ id: p.id, name: PET_COPY[p.id]?.name, lean: PET_COPY[p.id]?.lean, tier: p.tier, forms: p.forms.map((f) => ({ form: f.form, stats: f.stats, ability: f.ability, evolveCost: f.evolveCost })) })),
+  pets: petsSrc.map((p) => ({
+    id: p.id,
+    name: gameName('pet', p.id, p.id),
+    lean: PET_LEAN[p.lean] ?? { en: p.lean, he: p.lean },
+    tier: p.tier,
+    forms: p.forms.map((f) => ({ form: f.form, stats: f.stats, ability: f.ability, evolveCost: f.evolveCost })),
+  })),
 });
 
 // ---------- Quests (summary per zone) ----------
@@ -338,6 +348,7 @@ writeJson('data/quests.json', {
 // ---------- Achievements ----------
 writeJson('data/achievements.json', {
   categories: achievementsSrc.categories,
+  categoryNames: Object.fromEntries(achievementsSrc.categories.map((c) => [c, gameName('ach.cat', c, c)])),
   tiers: achievementsSrc.tiers,
   total: achievementsSrc.achievements.length,
   byCategory: Object.fromEntries(achievementsSrc.categories.map((c) => [c, achievementsSrc.achievements.filter((a) => a.category === c).length])),

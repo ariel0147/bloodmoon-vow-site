@@ -16,7 +16,7 @@
       },
       "entry": {
         "en": "Open from level 1 — walk out of Haven Keep through the Fading Arch.",
-        "he": "פתוח מרמה 1 — יוצאים מהוון קיפ דרך השער הדועך."
+        "he": "פתוח מרמה 1 — יוצאים מהוון קיפ דרך קשת האבן הדועכת."
       },
       "monsterIds": [
         "mon_goblin_raider",
@@ -33,7 +33,7 @@
       "id": "zone_whispering_wood",
       "name": {
         "en": "Whispering Wood",
-        "he": "יער הלחישות"
+        "he": "היער הלוחש"
       },
       "levelRange": [
         10,
@@ -59,7 +59,7 @@
       "id": "zone_sunken_crypts",
       "name": {
         "en": "Sunken Crypts",
-        "he": "הקריפטות הטבועות"
+        "he": "הקריפטות השקועות"
       },
       "levelRange": [
         25,
@@ -71,7 +71,7 @@
       },
       "entry": {
         "en": "Recommended level 25+. Reached through the Hollow Path.",
-        "he": "מומלץ רמה 25+. מגיעים דרך השביל החלול."
+        "he": "מומלץ רמה 25+. מגיעים דרך השביל הנבוב."
       },
       "monsterIds": [
         "mon_drowned_knight",
@@ -85,7 +85,7 @@
       "id": "zone_crimson_wastes",
       "name": {
         "en": "Crimson Wastes",
-        "he": "השממות הארגמניות"
+        "he": "שממות הארגמן"
       },
       "levelRange": [
         45,
@@ -97,7 +97,7 @@
       },
       "entry": {
         "en": "Recommended level 45+. Reached through the Drowned Stair.",
-        "he": "מומלץ רמה 45+. מגיעים דרך המדרגה הטבועה."
+        "he": "מומלץ רמה 45+. מגיעים דרך המדרגות הטבועות."
       },
       "monsterIds": [
         "mon_lava_golem",
@@ -114,7 +114,7 @@
       "id": "zone_azure_citadel",
       "name": {
         "en": "Azure Citadel",
-        "he": "המצודה התכולה"
+        "he": "מצודת התכלת"
       },
       "levelRange": [
         70,
@@ -126,7 +126,7 @@
       },
       "entry": {
         "en": "Recommended level 70+. Reached through the Cinder Breach.",
-        "he": "מומלץ רמה 70+. מגיעים דרך פרצת האפר."
+        "he": "מומלץ רמה 70+. מגיעים דרך פרצת הרמץ."
       },
       "monsterIds": [
         "mon_fallen_paladin",
@@ -140,7 +140,7 @@
       "id": "zone_abyssal_rift",
       "name": {
         "en": "Abyssal Rift",
-        "he": "הבקע התהומי"
+        "he": "בקע התהום"
       },
       "levelRange": [
         100,
@@ -152,7 +152,7 @@
       },
       "entry": {
         "en": "Recommended level 100+. Reached through the Lightning Stair.",
-        "he": "מומלץ רמה 100+. מגיעים דרך מדרגת הברק."
+        "he": "מומלץ רמה 100+. מגיעים דרך מדרגות הברק."
       },
       "monsterIds": [
         "mon_void_horror",

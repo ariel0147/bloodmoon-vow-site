@@ -7,6 +7,32 @@
     "forge",
     "collection"
   ],
+  "categoryNames": {
+    "ascension": {
+      "en": "Ascension",
+      "he": "התעלות"
+    },
+    "slayer": {
+      "en": "Monster Slayer",
+      "he": "קטלן מפלצות"
+    },
+    "bosses": {
+      "en": "Boss Hunter",
+      "he": "צייד בוסים"
+    },
+    "exploration": {
+      "en": "Exploration",
+      "he": "חקירה"
+    },
+    "forge": {
+      "en": "Forge & Fortune",
+      "he": "כבשן ואוצר"
+    },
+    "collection": {
+      "en": "Collection",
+      "he": "אספנות"
+    }
+  },
   "tiers": [
     "bronze",
     "silver",

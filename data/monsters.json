@@ -2,7 +2,10 @@
   "monsters": [
     {
       "id": "mon_goblin_raider",
-      "name": "Rustblade Goblin",
+      "name": {
+        "en": "Rustblade Goblin",
+        "he": "גובלין להב-חלודה"
+      },
       "zoneId": "zone_ashen_outskirts",
       "level": 3,
       "hp": 120,
@@ -25,7 +28,10 @@
     },
     {
       "id": "mon_goblin_spearman",
-      "name": "Bonespear Scout",
+      "name": {
+        "en": "Bonespear Scout",
+        "he": "גשש רומח-עצם"
+      },
       "zoneId": "zone_ashen_outskirts",
       "level": 2,
       "hp": 70,
@@ -48,7 +54,10 @@
     },
     {
       "id": "mon_goblin_archer",
-      "name": "Thicket Sniper",
+      "name": {
+        "en": "Thicket Sniper",
+        "he": "צלף הסבך"
+      },
       "zoneId": "zone_ashen_outskirts",
       "level": 4,
       "hp": 90,
@@ -71,7 +80,10 @@
     },
     {
       "id": "mon_goblin_shaman",
-      "name": "Fever-Swamp Shaman",
+      "name": {
+        "en": "Fever-Swamp Shaman",
+        "he": "שמאן ביצת-הקדחת"
+      },
       "zoneId": "zone_ashen_outskirts",
       "level": 5,
       "hp": 95,
@@ -94,7 +106,10 @@
     },
     {
       "id": "mon_vampire_bat",
-      "name": "Nightwing Bat",
+      "name": {
+        "en": "Nightwing Bat",
+        "he": "עטלף כנף-הליל"
+      },
       "zoneId": "zone_ashen_outskirts",
       "level": 6,
       "hp": 150,
@@ -117,7 +132,10 @@
     },
     {
       "id": "mon_black_bear",
-      "name": "Shadowclaw Bear",
+      "name": {
+        "en": "Shadowclaw Bear",
+        "he": "דוב טופר-הצל"
+      },
       "zoneId": "zone_ashen_outskirts",
       "level": 7,
       "hp": 380,
@@ -140,7 +158,10 @@
     },
     {
       "id": "mon_ironjaw_wolf",
-      "name": "Ironjaw Wolf",
+      "name": {
+        "en": "Ironjaw Wolf",
+        "he": "זאב לסת-הברזל"
+      },
       "zoneId": "zone_ashen_outskirts",
       "level": 8,
       "hp": 440,
@@ -163,7 +184,10 @@
     },
     {
       "id": "mon_chaos_bear",
-      "name": "Ursus, Stormheart",
+      "name": {
+        "en": "Ursus, Stormheart",
+        "he": "אורסוס, לב-הסערה"
+      },
       "zoneId": "zone_ashen_outskirts",
       "level": 10,
       "hp": 6315,
@@ -194,7 +218,10 @@
     },
     {
       "id": "mon_fungal_brute",
-      "name": "Fungal Brute",
+      "name": {
+        "en": "Fungal Brute",
+        "he": "בהמת פטריות"
+      },
       "zoneId": "zone_whispering_wood",
       "level": 12,
       "hp": 521,
@@ -217,7 +244,10 @@
     },
     {
       "id": "mon_dire_wolf",
-      "name": "Dire Wolf",
+      "name": {
+        "en": "Dire Wolf",
+        "he": "זאב אימה"
+      },
       "zoneId": "zone_whispering_wood",
       "level": 18,
       "hp": 508,
@@ -240,7 +270,10 @@
     },
     {
       "id": "mon_thorn_archer",
-      "name": "Thorn Archer",
+      "name": {
+        "en": "Thorn Archer",
+        "he": "קשת הקוצים"
+      },
       "zoneId": "zone_whispering_wood",
       "level": 23,
       "hp": 854,
@@ -263,7 +296,10 @@
     },
     {
       "id": "mon_mosshide_bear",
-      "name": "Mosshide Bear",
+      "name": {
+        "en": "Mosshide Bear",
+        "he": "דוב עור-טחב"
+      },
       "zoneId": "zone_whispering_wood",
       "level": 14,
       "hp": 650,
@@ -286,7 +322,10 @@
     },
     {
       "id": "mon_elder_treant",
-      "name": "Elder Treant",
+      "name": {
+        "en": "Elder Treant",
+        "he": "העץ הקדמון"
+      },
       "zoneId": "zone_whispering_wood",
       "level": 25,
       "hp": 18900,
@@ -317,7 +356,10 @@
     },
     {
       "id": "mon_drowned_knight",
-      "name": "Drowned Knight",
+      "name": {
+        "en": "Drowned Knight",
+        "he": "אביר טבוע"
+      },
       "zoneId": "zone_sunken_crypts",
       "level": 27,
       "hp": 1384,
@@ -340,7 +382,10 @@
     },
     {
       "id": "mon_crypt_stalker",
-      "name": "Crypt Stalker",
+      "name": {
+        "en": "Crypt Stalker",
+        "he": "אורב הקריפטה"
+      },
       "zoneId": "zone_sunken_crypts",
       "level": 35,
       "hp": 1142,
@@ -363,7 +408,10 @@
     },
     {
       "id": "mon_bone_mage",
-      "name": "Bone Mage",
+      "name": {
+        "en": "Bone Mage",
+        "he": "מכשף עצמות"
+      },
       "zoneId": "zone_sunken_crypts",
       "level": 43,
       "hp": 1839,
@@ -386,7 +434,10 @@
     },
     {
       "id": "mon_grave_bat",
-      "name": "Grave Bat",
+      "name": {
+        "en": "Grave Bat",
+        "he": "עטלף קברים"
+      },
       "zoneId": "zone_sunken_crypts",
       "level": 30,
       "hp": 1250,
@@ -409,7 +460,10 @@
     },
     {
       "id": "mon_sunken_lich",
-      "name": "Sunken Lich",
+      "name": {
+        "en": "Sunken Lich",
+        "he": "הליץ׳ הטבוע"
+      },
       "zoneId": "zone_sunken_crypts",
       "level": 45,
       "hp": 38910,
@@ -440,7 +494,10 @@
     },
     {
       "id": "mon_lava_golem",
-      "name": "Lava Golem",
+      "name": {
+        "en": "Lava Golem",
+        "he": "גולם לבה"
+      },
       "zoneId": "zone_crimson_wastes",
       "level": 47,
       "hp": 2737,
@@ -463,7 +520,10 @@
     },
     {
       "id": "mon_red_orc_swordsman",
-      "name": "Red Orc Swordsman",
+      "name": {
+        "en": "Red Orc Swordsman",
+        "he": "סייף האורקים האדומים"
+      },
       "zoneId": "zone_crimson_wastes",
       "level": 49,
       "hp": 1700,
@@ -486,7 +546,10 @@
     },
     {
       "id": "mon_red_orc_archer",
-      "name": "Red Orc Archer",
+      "name": {
+        "en": "Red Orc Archer",
+        "he": "קשת האורקים האדומים"
+      },
       "zoneId": "zone_crimson_wastes",
       "level": 50,
       "hp": 1500,
@@ -509,7 +572,10 @@
     },
     {
       "id": "mon_red_orc_shaman",
-      "name": "Red Orc Shaman",
+      "name": {
+        "en": "Red Orc Shaman",
+        "he": "שמאן האורקים האדומים"
+      },
       "zoneId": "zone_crimson_wastes",
       "level": 52,
       "hp": 2100,
@@ -532,7 +598,10 @@
     },
     {
       "id": "mon_red_orc_axeman",
-      "name": "Red Orc Axeman",
+      "name": {
+        "en": "Red Orc Axeman",
+        "he": "גרזנאי האורקים האדומים"
+      },
       "zoneId": "zone_crimson_wastes",
       "level": 55,
       "hp": 3500,
@@ -555,7 +624,10 @@
     },
     {
       "id": "mon_fire_salamander",
-      "name": "Fire Salamander",
+      "name": {
+        "en": "Fire Salamander",
+        "he": "סלמנדרת אש"
+      },
       "zoneId": "zone_crimson_wastes",
       "level": 59,
       "hp": 2700,
@@ -578,7 +650,10 @@
     },
     {
       "id": "mon_fire_giant",
-      "name": "Fire Giant",
+      "name": {
+        "en": "Fire Giant",
+        "he": "ענק אש"
+      },
       "zoneId": "zone_crimson_wastes",
       "level": 65,
       "hp": 3400,
@@ -601,7 +676,10 @@
     },
     {
       "id": "mon_phoenix",
-      "name": "Phoenix",
+      "name": {
+        "en": "Phoenix",
+        "he": "עוף החול"
+      },
       "zoneId": "zone_crimson_wastes",
       "level": 70,
       "hp": 64000,
@@ -636,7 +714,10 @@
     },
     {
       "id": "mon_fallen_paladin",
-      "name": "Fallen Paladin",
+      "name": {
+        "en": "Fallen Paladin",
+        "he": "אביר קודש שנפל"
+      },
       "zoneId": "zone_azure_citadel",
       "level": 72,
       "hp": 4644,
@@ -659,7 +740,10 @@
     },
     {
       "id": "mon_oathbreaker_knight",
-      "name": "Oathbreaker Knight",
+      "name": {
+        "en": "Oathbreaker Knight",
+        "he": "אביר מפר-שבועה"
+      },
       "zoneId": "zone_azure_citadel",
       "level": 78,
       "hp": 4900,
@@ -682,7 +766,10 @@
     },
     {
       "id": "mon_gargoyle",
-      "name": "Gargoyle",
+      "name": {
+        "en": "Gargoyle",
+        "he": "גרגויל"
+      },
       "zoneId": "zone_azure_citadel",
       "level": 85,
       "hp": 3425,
@@ -705,7 +792,10 @@
     },
     {
       "id": "mon_storm_sentinel",
-      "name": "Storm Sentinel",
+      "name": {
+        "en": "Storm Sentinel",
+        "he": "זקיף סערה"
+      },
       "zoneId": "zone_azure_citadel",
       "level": 98,
       "hp": 5111,
@@ -728,7 +818,10 @@
     },
     {
       "id": "mon_storm_king",
-      "name": "Storm King",
+      "name": {
+        "en": "Storm King",
+        "he": "מלך הסערה"
+      },
       "zoneId": "zone_azure_citadel",
       "level": 100,
       "hp": 104805,
@@ -759,7 +852,10 @@
     },
     {
       "id": "mon_void_horror",
-      "name": "Void Horror",
+      "name": {
+        "en": "Void Horror",
+        "he": "זוועת הריק"
+      },
       "zoneId": "zone_abyssal_rift",
       "level": 102,
       "hp": 7161,
@@ -782,7 +878,10 @@
     },
     {
       "id": "mon_rift_hound",
-      "name": "Rift Hound",
+      "name": {
+        "en": "Rift Hound",
+        "he": "כלב הבקע"
+      },
       "zoneId": "zone_abyssal_rift",
       "level": 125,
       "hp": 5535,
@@ -805,7 +904,10 @@
     },
     {
       "id": "mon_crystal_seer",
-      "name": "Crystal Seer",
+      "name": {
+        "en": "Crystal Seer",
+        "he": "חוזה הבדולח"
+      },
       "zoneId": "zone_abyssal_rift",
       "level": 148,
       "hp": 8540,
@@ -828,7 +930,10 @@
     },
     {
       "id": "mon_void_gargoyle",
-      "name": "Void Gargoyle",
+      "name": {
+        "en": "Void Gargoyle",
+        "he": "גרגויל הריק"
+      },
       "zoneId": "zone_abyssal_rift",
       "level": 112,
       "hp": 6300,
@@ -851,7 +956,10 @@
     },
     {
       "id": "mon_abyss_lord",
-      "name": "Abyss Lord",
+      "name": {
+        "en": "Abyss Lord",
+        "he": "אדון התהום"
+      },
       "zoneId": "zone_abyssal_rift",
       "level": 150,
       "hp": 173685,

@@ -2,7 +2,10 @@
   "items": [
     {
       "id": "wpn_warrior_1",
-      "name": "Iron Longsword",
+      "name": {
+        "en": "Iron Longsword",
+        "he": "חרב ברזל ארוכה"
+      },
       "slot": "weapon",
       "classIds": [
         "warrior"
@@ -15,7 +18,10 @@
     },
     {
       "id": "wpn_warrior_2",
-      "name": "Knight Blade",
+      "name": {
+        "en": "Knight Blade",
+        "he": "להב האבירים"
+      },
       "slot": "weapon",
       "classIds": [
         "warrior"
@@ -28,7 +34,10 @@
     },
     {
       "id": "wpn_mage_1",
-      "name": "Ashwood Staff",
+      "name": {
+        "en": "Ashwood Staff",
+        "he": "מטה עץ-האפר"
+      },
       "slot": "weapon",
       "classIds": [
         "mage"
@@ -41,7 +50,10 @@
     },
     {
       "id": "wpn_mage_2",
-      "name": "Moonlit Staff",
+      "name": {
+        "en": "Moonlit Staff",
+        "he": "מטה אור-הירח"
+      },
       "slot": "weapon",
       "classIds": [
         "mage"
@@ -54,7 +66,10 @@
     },
     {
       "id": "wpn_archer_1",
-      "name": "Hunter Bow",
+      "name": {
+        "en": "Hunter Bow",
+        "he": "קשת הצייד"
+      },
       "slot": "weapon",
       "classIds": [
         "archer"
@@ -67,7 +82,10 @@
     },
     {
       "id": "wpn_archer_2",
-      "name": "Ranger Longbow",
+      "name": {
+        "en": "Ranger Longbow",
+        "he": "קשת הסייר הארוכה"
+      },
       "slot": "weapon",
       "classIds": [
         "archer"
@@ -80,7 +98,10 @@
     },
     {
       "id": "wpn_assassin_1",
-      "name": "Twin Daggers",
+      "name": {
+        "en": "Twin Daggers",
+        "he": "פגיונות תאומים"
+      },
       "slot": "weapon",
       "classIds": [
         "assassin"
@@ -93,7 +114,10 @@
     },
     {
       "id": "wpn_assassin_2",
-      "name": "Shadow Fangs",
+      "name": {
+        "en": "Shadow Fangs",
+        "he": "ניבי הצל"
+      },
       "slot": "weapon",
       "classIds": [
         "assassin"
@@ -106,7 +130,10 @@
     },
     {
       "id": "shield_1",
-      "name": "Oak Shield",
+      "name": {
+        "en": "Oak Shield",
+        "he": "מגן אלון"
+      },
       "slot": "shield",
       "classIds": [
         "warrior"
@@ -119,7 +146,10 @@
     },
     {
       "id": "shield_2",
-      "name": "Azure Kite Shield",
+      "name": {
+        "en": "Azure Kite Shield",
+        "he": "מגן התכלת"
+      },
       "slot": "shield",
       "classIds": [
         "warrior"
@@ -132,7 +162,10 @@
     },
     {
       "id": "orb_1",
-      "name": "Glass Orb",
+      "name": {
+        "en": "Glass Orb",
+        "he": "כדור זכוכית"
+      },
       "slot": "shield",
       "classIds": [
         "mage"
@@ -146,7 +179,10 @@
     },
     {
       "id": "orb_2",
-      "name": "Star Orb",
+      "name": {
+        "en": "Star Orb",
+        "he": "כדור הכוכבים"
+      },
       "slot": "shield",
       "classIds": [
         "mage"
@@ -160,7 +196,10 @@
     },
     {
       "id": "helm_1",
-      "name": "Leather Helm",
+      "name": {
+        "en": "Leather Helm",
+        "he": "קסדת עור"
+      },
       "slot": "helm",
       "classIds": [
         "warrior",
@@ -176,7 +215,10 @@
     },
     {
       "id": "helm_2",
-      "name": "Azure Helm",
+      "name": {
+        "en": "Azure Helm",
+        "he": "קסדת התכלת"
+      },
       "slot": "helm",
       "classIds": [
         "warrior",
@@ -192,7 +234,10 @@
     },
     {
       "id": "armor_1",
-      "name": "Leather Armor",
+      "name": {
+        "en": "Leather Armor",
+        "he": "שריון עור"
+      },
       "slot": "armor",
       "classIds": [
         "warrior",
@@ -209,7 +254,10 @@
     },
     {
       "id": "armor_2",
-      "name": "Azure Armor",
+      "name": {
+        "en": "Azure Armor",
+        "he": "שריון התכלת"
+      },
       "slot": "armor",
       "classIds": [
         "warrior",
@@ -226,7 +274,10 @@
     },
     {
       "id": "gloves_1",
-      "name": "Leather Gloves",
+      "name": {
+        "en": "Leather Gloves",
+        "he": "כפפות עור"
+      },
       "slot": "gloves",
       "classIds": [
         "warrior",
@@ -242,7 +293,10 @@
     },
     {
       "id": "gloves_2",
-      "name": "Azure Gloves",
+      "name": {
+        "en": "Azure Gloves",
+        "he": "כפפות התכלת"
+      },
       "slot": "gloves",
       "classIds": [
         "warrior",
@@ -258,7 +312,10 @@
     },
     {
       "id": "pants_1",
-      "name": "Leather Greaves",
+      "name": {
+        "en": "Leather Greaves",
+        "he": "מצחות עור"
+      },
       "slot": "pants",
       "classIds": [
         "warrior",
@@ -274,7 +331,10 @@
     },
     {
       "id": "pants_2",
-      "name": "Azure Greaves",
+      "name": {
+        "en": "Azure Greaves",
+        "he": "מצחות התכלת"
+      },
       "slot": "pants",
       "classIds": [
         "warrior",
@@ -290,7 +350,10 @@
     },
     {
       "id": "boots_1",
-      "name": "Leather Boots",
+      "name": {
+        "en": "Leather Boots",
+        "he": "מגפי עור"
+      },
       "slot": "boots",
       "classIds": [
         "warrior",
@@ -306,7 +369,10 @@
     },
     {
       "id": "helm_warrior_1",
-      "name": "Steel Knight Helm",
+      "name": {
+        "en": "Steel Knight Helm",
+        "he": "קסדת אביר הפלדה"
+      },
       "slot": "helm",
       "classIds": [
         "warrior"
@@ -319,7 +385,10 @@
     },
     {
       "id": "armor_warrior_1",
-      "name": "Steel Knight Plate",
+      "name": {
+        "en": "Steel Knight Plate",
+        "he": "שריון אביר הפלדה"
+      },
       "slot": "armor",
       "classIds": [
         "warrior"
@@ -333,7 +402,10 @@
     },
     {
       "id": "gloves_warrior_1",
-      "name": "Steel Knight Gauntlets",
+      "name": {
+        "en": "Steel Knight Gauntlets",
+        "he": "כפפות אביר הפלדה"
+      },
       "slot": "gloves",
       "classIds": [
         "warrior"
@@ -346,7 +418,10 @@
     },
     {
       "id": "pants_warrior_1",
-      "name": "Steel Knight Greaves",
+      "name": {
+        "en": "Steel Knight Greaves",
+        "he": "מצחות אביר הפלדה"
+      },
       "slot": "pants",
       "classIds": [
         "warrior"
@@ -359,7 +434,10 @@
     },
     {
       "id": "boots_warrior_1",
-      "name": "Steel Knight Boots",
+      "name": {
+        "en": "Steel Knight Boots",
+        "he": "מגפי אביר הפלדה"
+      },
       "slot": "boots",
       "classIds": [
         "warrior"
@@ -372,7 +450,10 @@
     },
     {
       "id": "helm_mage_1",
-      "name": "Apprentice Circlet",
+      "name": {
+        "en": "Apprentice Circlet",
+        "he": "נזר השוליה"
+      },
       "slot": "helm",
       "classIds": [
         "mage"
@@ -385,7 +466,10 @@
     },
     {
       "id": "armor_mage_1",
-      "name": "Apprentice Robe",
+      "name": {
+        "en": "Apprentice Robe",
+        "he": "גלימת השוליה"
+      },
       "slot": "armor",
       "classIds": [
         "mage"
@@ -399,7 +483,10 @@
     },
     {
       "id": "gloves_mage_1",
-      "name": "Apprentice Gloves",
+      "name": {
+        "en": "Apprentice Gloves",
+        "he": "כפפות השוליה"
+      },
       "slot": "gloves",
       "classIds": [
         "mage"
@@ -412,7 +499,10 @@
     },
     {
       "id": "pants_mage_1",
-      "name": "Apprentice Leggings",
+      "name": {
+        "en": "Apprentice Leggings",
+        "he": "חותלות השוליה"
+      },
       "slot": "pants",
       "classIds": [
         "mage"
@@ -425,7 +515,10 @@
     },
     {
       "id": "boots_mage_1",
-      "name": "Apprentice Boots",
+      "name": {
+        "en": "Apprentice Boots",
+        "he": "מגפי השוליה"
+      },
       "slot": "boots",
       "classIds": [
         "mage"
@@ -438,7 +531,10 @@
     },
     {
       "id": "helm_archer_1",
-      "name": "Ranger Hood",
+      "name": {
+        "en": "Ranger Hood",
+        "he": "ברדס הסייר"
+      },
       "slot": "helm",
       "classIds": [
         "archer"
@@ -451,7 +547,10 @@
     },
     {
       "id": "armor_archer_1",
-      "name": "Ranger Jerkin",
+      "name": {
+        "en": "Ranger Jerkin",
+        "he": "מקטורן הסייר"
+      },
       "slot": "armor",
       "classIds": [
         "archer"
@@ -465,7 +564,10 @@
     },
     {
       "id": "gloves_archer_1",
-      "name": "Ranger Bracers",
+      "name": {
+        "en": "Ranger Bracers",
+        "he": "מגיני הזרוע של הסייר"
+      },
       "slot": "gloves",
       "classIds": [
         "archer"
@@ -478,7 +580,10 @@
     },
     {
       "id": "pants_archer_1",
-      "name": "Ranger Leggings",
+      "name": {
+        "en": "Ranger Leggings",
+        "he": "חותלות הסייר"
+      },
       "slot": "pants",
       "classIds": [
         "archer"
@@ -491,7 +596,10 @@
     },
     {
       "id": "boots_archer_1",
-      "name": "Ranger Boots",
+      "name": {
+        "en": "Ranger Boots",
+        "he": "מגפי הסייר"
+      },
       "slot": "boots",
       "classIds": [
         "archer"
@@ -504,7 +612,10 @@
     },
     {
       "id": "helm_assassin_1",
-      "name": "Shadow Hood",
+      "name": {
+        "en": "Shadow Hood",
+        "he": "ברדס הצל"
+      },
       "slot": "helm",
       "classIds": [
         "assassin"
@@ -517,7 +628,10 @@
     },
     {
       "id": "armor_assassin_1",
-      "name": "Shadow Vest",
+      "name": {
+        "en": "Shadow Vest",
+        "he": "אפודת הצל"
+      },
       "slot": "armor",
       "classIds": [
         "assassin"
@@ -531,7 +645,10 @@
     },
     {
       "id": "gloves_assassin_1",
-      "name": "Shadow Gloves",
+      "name": {
+        "en": "Shadow Gloves",
+        "he": "כפפות הצל"
+      },
       "slot": "gloves",
       "classIds": [
         "assassin"
@@ -544,7 +661,10 @@
     },
     {
       "id": "pants_assassin_1",
-      "name": "Shadow Pants",
+      "name": {
+        "en": "Shadow Pants",
+        "he": "מכנסי הצל"
+      },
       "slot": "pants",
       "classIds": [
         "assassin"
@@ -557,7 +677,10 @@
     },
     {
       "id": "boots_assassin_1",
-      "name": "Shadow Boots",
+      "name": {
+        "en": "Shadow Boots",
+        "he": "מגפי הצל"
+      },
       "slot": "boots",
       "classIds": [
         "assassin"
@@ -570,7 +693,10 @@
     },
     {
       "id": "boots_2",
-      "name": "Azure Boots",
+      "name": {
+        "en": "Azure Boots",
+        "he": "מגפי התכלת"
+      },
       "slot": "boots",
       "classIds": [
         "warrior",
@@ -586,7 +712,10 @@
     },
     {
       "id": "ring_1",
-      "name": "Ring of Vigor",
+      "name": {
+        "en": "Ring of Vigor",
+        "he": "טבעת החיוניות"
+      },
       "slot": "ring",
       "classIds": [
         "warrior",
@@ -602,7 +731,10 @@
     },
     {
       "id": "wpn_warrior_3",
-      "name": "Knight's Greatsword",
+      "name": {
+        "en": "Knight's Greatsword",
+        "he": "חרב האבירים הכבדה"
+      },
       "slot": "weapon",
       "classIds": [
         "warrior"
@@ -615,7 +747,10 @@
     },
     {
       "id": "wpn_mage_3",
-      "name": "Knight's Staff",
+      "name": {
+        "en": "Knight's Staff",
+        "he": "מטה האבירים"
+      },
       "slot": "weapon",
       "classIds": [
         "mage"
@@ -628,7 +763,10 @@
     },
     {
       "id": "wpn_archer_3",
-      "name": "Knight's Longbow",
+      "name": {
+        "en": "Knight's Longbow",
+        "he": "קשת האבירים הארוכה"
+      },
       "slot": "weapon",
       "classIds": [
         "archer"
@@ -641,7 +779,10 @@
     },
     {
       "id": "wpn_assassin_3",
-      "name": "Knight's Daggers",
+      "name": {
+        "en": "Knight's Daggers",
+        "he": "פגיונות האבירים"
+      },
       "slot": "weapon",
       "classIds": [
         "assassin"
@@ -654,7 +795,10 @@
     },
     {
       "id": "shield_3",
-      "name": "Knight's Kite Shield",
+      "name": {
+        "en": "Knight's Kite Shield",
+        "he": "מגן האבירים"
+      },
       "slot": "shield",
       "classIds": [
         "warrior"
@@ -667,7 +811,10 @@
     },
     {
       "id": "orb_3",
-      "name": "Knight's Orb",
+      "name": {
+        "en": "Knight's Orb",
+        "he": "כדור האבירים"
+      },
       "slot": "shield",
       "classIds": [
         "mage"
@@ -681,7 +828,10 @@
     },
     {
       "id": "helm_3",
-      "name": "Knight's Helm",
+      "name": {
+        "en": "Knight's Helm",
+        "he": "קסדת האבירים"
+      },
       "slot": "helm",
       "classIds": [
         "warrior",
@@ -697,7 +847,10 @@
     },
     {
       "id": "armor_3",
-      "name": "Knight's Armor",
+      "name": {
+        "en": "Knight's Armor",
+        "he": "שריון האבירים"
+      },
       "slot": "armor",
       "classIds": [
         "warrior",
@@ -714,7 +867,10 @@
     },
     {
       "id": "gloves_3",
-      "name": "Knight's Gloves",
+      "name": {
+        "en": "Knight's Gloves",
+        "he": "כפפות האבירים"
+      },
       "slot": "gloves",
       "classIds": [
         "warrior",
@@ -730,7 +886,10 @@
     },
     {
       "id": "pants_3",
-      "name": "Knight's Greaves",
+      "name": {
+        "en": "Knight's Greaves",
+        "he": "מצחות האבירים"
+      },
       "slot": "pants",
       "classIds": [
         "warrior",
@@ -746,7 +905,10 @@
     },
     {
       "id": "boots_3",
-      "name": "Knight's Boots",
+      "name": {
+        "en": "Knight's Boots",
+        "he": "מגפי האבירים"
+      },
       "slot": "boots",
       "classIds": [
         "warrior",
@@ -762,7 +924,10 @@
     },
     {
       "id": "wpn_warrior_4",
-      "name": "Runed Greatsword",
+      "name": {
+        "en": "Runed Greatsword",
+        "he": "חרב הרונות הכבדה"
+      },
       "slot": "weapon",
       "classIds": [
         "warrior"
@@ -775,7 +940,10 @@
     },
     {
       "id": "wpn_mage_4",
-      "name": "Runed Staff",
+      "name": {
+        "en": "Runed Staff",
+        "he": "מטה הרונות"
+      },
       "slot": "weapon",
       "classIds": [
         "mage"
@@ -788,7 +956,10 @@
     },
     {
       "id": "wpn_archer_4",
-      "name": "Runed Longbow",
+      "name": {
+        "en": "Runed Longbow",
+        "he": "קשת הרונות הארוכה"
+      },
       "slot": "weapon",
       "classIds": [
         "archer"
@@ -801,7 +972,10 @@
     },
     {
       "id": "wpn_assassin_4",
-      "name": "Runed Daggers",
+      "name": {
+        "en": "Runed Daggers",
+        "he": "פגיונות הרונות"
+      },
       "slot": "weapon",
       "classIds": [
         "assassin"
@@ -814,7 +988,10 @@
     },
     {
       "id": "shield_4",
-      "name": "Runed Kite Shield",
+      "name": {
+        "en": "Runed Kite Shield",
+        "he": "מגן הרונות"
+      },
       "slot": "shield",
       "classIds": [
         "warrior"
@@ -827,7 +1004,10 @@
     },
     {
       "id": "orb_4",
-      "name": "Runed Orb",
+      "name": {
+        "en": "Runed Orb",
+        "he": "כדור הרונות"
+      },
       "slot": "shield",
       "classIds": [
         "mage"
@@ -841,7 +1021,10 @@
     },
     {
       "id": "wpn_warrior_5",
-      "name": "Crimson Greatsword",
+      "name": {
+        "en": "Crimson Greatsword",
+        "he": "חרב הארגמן הכבדה"
+      },
       "slot": "weapon",
       "classIds": [
         "warrior"
@@ -854,7 +1037,10 @@
     },
     {
       "id": "wpn_mage_5",
-      "name": "Crimson Staff",
+      "name": {
+        "en": "Crimson Staff",
+        "he": "מטה הארגמן"
+      },
       "slot": "weapon",
       "classIds": [
         "mage"
@@ -867,7 +1053,10 @@
     },
     {
       "id": "wpn_archer_5",
-      "name": "Crimson Longbow",
+      "name": {
+        "en": "Crimson Longbow",
+        "he": "קשת הארגמן הארוכה"
+      },
       "slot": "weapon",
       "classIds": [
         "archer"
@@ -880,7 +1069,10 @@
     },
     {
       "id": "wpn_assassin_5",
-      "name": "Crimson Daggers",
+      "name": {
+        "en": "Crimson Daggers",
+        "he": "פגיונות הארגמן"
+      },
       "slot": "weapon",
       "classIds": [
         "assassin"
@@ -893,7 +1085,10 @@
     },
     {
       "id": "shield_5",
-      "name": "Crimson Kite Shield",
+      "name": {
+        "en": "Crimson Kite Shield",
+        "he": "מגן הארגמן"
+      },
       "slot": "shield",
       "classIds": [
         "warrior"
@@ -906,7 +1101,10 @@
     },
     {
       "id": "orb_5",
-      "name": "Crimson Orb",
+      "name": {
+        "en": "Crimson Orb",
+        "he": "כדור הארגמן"
+      },
       "slot": "shield",
       "classIds": [
         "mage"
@@ -920,7 +1118,10 @@
     },
     {
       "id": "helm_5",
-      "name": "Crimson Helm",
+      "name": {
+        "en": "Crimson Helm",
+        "he": "קסדת הארגמן"
+      },
       "slot": "helm",
       "classIds": [
         "warrior",
@@ -936,7 +1137,10 @@
     },
     {
       "id": "armor_5",
-      "name": "Crimson Armor",
+      "name": {
+        "en": "Crimson Armor",
+        "he": "שריון הארגמן"
+      },
       "slot": "armor",
       "classIds": [
         "warrior",
@@ -953,7 +1157,10 @@
     },
     {
       "id": "gloves_5",
-      "name": "Crimson Gloves",
+      "name": {
+        "en": "Crimson Gloves",
+        "he": "כפפות הארגמן"
+      },
       "slot": "gloves",
       "classIds": [
         "warrior",
@@ -969,7 +1176,10 @@
     },
     {
       "id": "pants_5",
-      "name": "Crimson Greaves",
+      "name": {
+        "en": "Crimson Greaves",
+        "he": "מצחות הארגמן"
+      },
       "slot": "pants",
       "classIds": [
         "warrior",
@@ -985,7 +1195,10 @@
     },
     {
       "id": "boots_5",
-      "name": "Crimson Boots",
+      "name": {
+        "en": "Crimson Boots",
+        "he": "מגפי הארגמן"
+      },
       "slot": "boots",
       "classIds": [
         "warrior",
@@ -1001,7 +1214,10 @@
     },
     {
       "id": "wpn_warrior_6",
-      "name": "Citadel Greatsword",
+      "name": {
+        "en": "Citadel Greatsword",
+        "he": "חרב המצודה הכבדה"
+      },
       "slot": "weapon",
       "classIds": [
         "warrior"
@@ -1014,7 +1230,10 @@
     },
     {
       "id": "wpn_mage_6",
-      "name": "Citadel Staff",
+      "name": {
+        "en": "Citadel Staff",
+        "he": "מטה המצודה"
+      },
       "slot": "weapon",
       "classIds": [
         "mage"
@@ -1027,7 +1246,10 @@
     },
     {
       "id": "wpn_archer_6",
-      "name": "Citadel Longbow",
+      "name": {
+        "en": "Citadel Longbow",
+        "he": "קשת המצודה הארוכה"
+      },
       "slot": "weapon",
       "classIds": [
         "archer"
@@ -1040,7 +1262,10 @@
     },
     {
       "id": "wpn_assassin_6",
-      "name": "Citadel Daggers",
+      "name": {
+        "en": "Citadel Daggers",
+        "he": "פגיונות המצודה"
+      },
       "slot": "weapon",
       "classIds": [
         "assassin"
@@ -1053,7 +1278,10 @@
     },
     {
       "id": "shield_6",
-      "name": "Citadel Kite Shield",
+      "name": {
+        "en": "Citadel Kite Shield",
+        "he": "מגן המצודה"
+      },
       "slot": "shield",
       "classIds": [
         "warrior"
@@ -1066,7 +1294,10 @@
     },
     {
       "id": "orb_6",
-      "name": "Citadel Orb",
+      "name": {
+        "en": "Citadel Orb",
+        "he": "כדור המצודה"
+      },
       "slot": "shield",
       "classIds": [
         "mage"
@@ -1080,7 +1311,10 @@
     },
     {
       "id": "wpn_warrior_7",
-      "name": "Abyssal Greatsword",
+      "name": {
+        "en": "Abyssal Greatsword",
+        "he": "חרב התהום הכבדה"
+      },
       "slot": "weapon",
       "classIds": [
         "warrior"
@@ -1093,7 +1327,10 @@
     },
     {
       "id": "wpn_mage_7",
-      "name": "Abyssal Staff",
+      "name": {
+        "en": "Abyssal Staff",
+        "he": "מטה התהום"
+      },
       "slot": "weapon",
       "classIds": [
         "mage"
@@ -1106,7 +1343,10 @@
     },
     {
       "id": "wpn_archer_7",
-      "name": "Abyssal Longbow",
+      "name": {
+        "en": "Abyssal Longbow",
+        "he": "קשת התהום הארוכה"
+      },
       "slot": "weapon",
       "classIds": [
         "archer"
@@ -1119,7 +1359,10 @@
     },
     {
       "id": "wpn_assassin_7",
-      "name": "Abyssal Daggers",
+      "name": {
+        "en": "Abyssal Daggers",
+        "he": "פגיונות התהום"
+      },
       "slot": "weapon",
       "classIds": [
         "assassin"
@@ -1132,7 +1375,10 @@
     },
     {
       "id": "shield_7",
-      "name": "Abyssal Kite Shield",
+      "name": {
+        "en": "Abyssal Kite Shield",
+        "he": "מגן התהום"
+      },
       "slot": "shield",
       "classIds": [
         "warrior"
@@ -1145,7 +1391,10 @@
     },
     {
       "id": "orb_7",
-      "name": "Abyssal Orb",
+      "name": {
+        "en": "Abyssal Orb",
+        "he": "כדור התהום"
+      },
       "slot": "shield",
       "classIds": [
         "mage"
@@ -1159,7 +1408,10 @@
     },
     {
       "id": "helm_7",
-      "name": "Abyssal Helm",
+      "name": {
+        "en": "Abyssal Helm",
+        "he": "קסדת התהום"
+      },
       "slot": "helm",
       "classIds": [
         "warrior",
@@ -1175,7 +1427,10 @@
     },
     {
       "id": "armor_7",
-      "name": "Abyssal Armor",
+      "name": {
+        "en": "Abyssal Armor",
+        "he": "שריון התהום"
+      },
       "slot": "armor",
       "classIds": [
         "warrior",
@@ -1192,7 +1447,10 @@
     },
     {
       "id": "gloves_7",
-      "name": "Abyssal Gloves",
+      "name": {
+        "en": "Abyssal Gloves",
+        "he": "כפפות התהום"
+      },
       "slot": "gloves",
       "classIds": [
         "warrior",
@@ -1208,7 +1466,10 @@
     },
     {
       "id": "pants_7",
-      "name": "Abyssal Greaves",
+      "name": {
+        "en": "Abyssal Greaves",
+        "he": "מצחות התהום"
+      },
       "slot": "pants",
       "classIds": [
         "warrior",
@@ -1224,7 +1485,10 @@
     },
     {
       "id": "boots_7",
-      "name": "Abyssal Boots",
+      "name": {
+        "en": "Abyssal Boots",
+        "he": "מגפי התהום"
+      },
       "slot": "boots",
       "classIds": [
         "warrior",
@@ -1240,7 +1504,10 @@
     },
     {
       "id": "wpn_warrior_8",
-      "name": "Voidforged Greatsword",
+      "name": {
+        "en": "Voidforged Greatsword",
+        "he": "חרב הריק המחושל"
+      },
       "slot": "weapon",
       "classIds": [
         "warrior"
@@ -1253,7 +1520,10 @@
     },
     {
       "id": "wpn_mage_8",
-      "name": "Voidcaller Staff",
+      "name": {
+        "en": "Voidcaller Staff",
+        "he": "מטה קוראת-הריק"
+      },
       "slot": "weapon",
       "classIds": [
         "mage"
@@ -1266,7 +1536,10 @@
     },
     {
       "id": "wpn_archer_8",
-      "name": "Riftwind Longbow",
+      "name": {
+        "en": "Riftwind Longbow",
+        "he": "קשת רוח-הבקע"
+      },
       "slot": "weapon",
       "classIds": [
         "archer"
@@ -1279,7 +1552,10 @@
     },
     {
       "id": "wpn_assassin_8",
-      "name": "Voidshade Daggers",
+      "name": {
+        "en": "Voidshade Daggers",
+        "he": "פגיונות צל-הריק"
+      },
       "slot": "weapon",
       "classIds": [
         "assassin"
@@ -1292,7 +1568,10 @@
     },
     {
       "id": "shield_8",
-      "name": "Voidforged Bulwark",
+      "name": {
+        "en": "Voidforged Bulwark",
+        "he": "חומת הריק המחושל"
+      },
       "slot": "shield",
       "classIds": [
         "warrior"
@@ -1305,7 +1584,10 @@
     },
     {
       "id": "orb_8",
-      "name": "Voidcaller Orb",
+      "name": {
+        "en": "Voidcaller Orb",
+        "he": "כדור קוראת-הריק"
+      },
       "slot": "shield",
       "classIds": [
         "mage"
@@ -1319,7 +1601,10 @@
     },
     {
       "id": "helm_warrior_2",
-      "name": "Runeguard Helm",
+      "name": {
+        "en": "Runeguard Helm",
+        "he": "קסדת שומר-הרונות"
+      },
       "slot": "helm",
       "classIds": [
         "warrior"
@@ -1332,7 +1617,10 @@
     },
     {
       "id": "armor_warrior_2",
-      "name": "Runeguard Plate",
+      "name": {
+        "en": "Runeguard Plate",
+        "he": "שריון שומר-הרונות"
+      },
       "slot": "armor",
       "classIds": [
         "warrior"
@@ -1346,7 +1634,10 @@
     },
     {
       "id": "gloves_warrior_2",
-      "name": "Runeguard Gauntlets",
+      "name": {
+        "en": "Runeguard Gauntlets",
+        "he": "כפפות שומר-הרונות"
+      },
       "slot": "gloves",
       "classIds": [
         "warrior"
@@ -1359,7 +1650,10 @@
     },
     {
       "id": "pants_warrior_2",
-      "name": "Runeguard Greaves",
+      "name": {
+        "en": "Runeguard Greaves",
+        "he": "מצחות שומר-הרונות"
+      },
       "slot": "pants",
       "classIds": [
         "warrior"
@@ -1372,7 +1666,10 @@
     },
     {
       "id": "boots_warrior_2",
-      "name": "Runeguard Sabatons",
+      "name": {
+        "en": "Runeguard Sabatons",
+        "he": "מגפי שומר-הרונות"
+      },
       "slot": "boots",
       "classIds": [
         "warrior"
@@ -1385,7 +1682,10 @@
     },
     {
       "id": "helm_mage_2",
-      "name": "Runeweaver Circlet",
+      "name": {
+        "en": "Runeweaver Circlet",
+        "he": "נזר אורגת-הרונות"
+      },
       "slot": "helm",
       "classIds": [
         "mage"
@@ -1398,7 +1698,10 @@
     },
     {
       "id": "armor_mage_2",
-      "name": "Runeweaver Robe",
+      "name": {
+        "en": "Runeweaver Robe",
+        "he": "גלימת אורגת-הרונות"
+      },
       "slot": "armor",
       "classIds": [
         "mage"
@@ -1412,7 +1715,10 @@
     },
     {
       "id": "gloves_mage_2",
-      "name": "Runeweaver Wraps",
+      "name": {
+        "en": "Runeweaver Wraps",
+        "he": "עטיפות אורגת-הרונות"
+      },
       "slot": "gloves",
       "classIds": [
         "mage"
@@ -1425,7 +1731,10 @@
     },
     {
       "id": "pants_mage_2",
-      "name": "Runeweaver Leggings",
+      "name": {
+        "en": "Runeweaver Leggings",
+        "he": "חותלות אורגת-הרונות"
+      },
       "slot": "pants",
       "classIds": [
         "mage"
@@ -1438,7 +1747,10 @@
     },
     {
       "id": "boots_mage_2",
-      "name": "Runeweaver Slippers",
+      "name": {
+        "en": "Runeweaver Slippers",
+        "he": "סנדלי אורגת-הרונות"
+      },
       "slot": "boots",
       "classIds": [
         "mage"
@@ -1451,7 +1763,10 @@
     },
     {
       "id": "helm_archer_2",
-      "name": "Wildstalker Hood",
+      "name": {
+        "en": "Wildstalker Hood",
+        "he": "ברדס אורב-הפרא"
+      },
       "slot": "helm",
       "classIds": [
         "archer"
@@ -1464,7 +1779,10 @@
     },
     {
       "id": "armor_archer_2",
-      "name": "Wildstalker Jerkin",
+      "name": {
+        "en": "Wildstalker Jerkin",
+        "he": "מקטורן אורב-הפרא"
+      },
       "slot": "armor",
       "classIds": [
         "archer"
@@ -1478,7 +1796,10 @@
     },
     {
       "id": "gloves_archer_2",
-      "name": "Wildstalker Bracers",
+      "name": {
+        "en": "Wildstalker Bracers",
+        "he": "מגיני הזרוע של אורב-הפרא"
+      },
       "slot": "gloves",
       "classIds": [
         "archer"
@@ -1491,7 +1812,10 @@
     },
     {
       "id": "pants_archer_2",
-      "name": "Wildstalker Leggings",
+      "name": {
+        "en": "Wildstalker Leggings",
+        "he": "חותלות אורב-הפרא"
+      },
       "slot": "pants",
       "classIds": [
         "archer"
@@ -1504,7 +1828,10 @@
     },
     {
       "id": "boots_archer_2",
-      "name": "Wildstalker Boots",
+      "name": {
+        "en": "Wildstalker Boots",
+        "he": "מגפי אורב-הפרא"
+      },
       "slot": "boots",
       "classIds": [
         "archer"
@@ -1517,7 +1844,10 @@
     },
     {
       "id": "helm_assassin_2",
-      "name": "Nightblade Mask",
+      "name": {
+        "en": "Nightblade Mask",
+        "he": "מסכת להב-הלילה"
+      },
       "slot": "helm",
       "classIds": [
         "assassin"
@@ -1530,7 +1860,10 @@
     },
     {
       "id": "armor_assassin_2",
-      "name": "Nightblade Vest",
+      "name": {
+        "en": "Nightblade Vest",
+        "he": "אפודת להב-הלילה"
+      },
       "slot": "armor",
       "classIds": [
         "assassin"
@@ -1544,7 +1877,10 @@
     },
     {
       "id": "gloves_assassin_2",
-      "name": "Nightblade Grips",
+      "name": {
+        "en": "Nightblade Grips",
+        "he": "כפפות להב-הלילה"
+      },
       "slot": "gloves",
       "classIds": [
         "assassin"
@@ -1557,7 +1893,10 @@
     },
     {
       "id": "pants_assassin_2",
-      "name": "Nightblade Pants",
+      "name": {
+        "en": "Nightblade Pants",
+        "he": "מכנסי להב-הלילה"
+      },
       "slot": "pants",
       "classIds": [
         "assassin"
@@ -1570,7 +1909,10 @@
     },
     {
       "id": "boots_assassin_2",
-      "name": "Nightblade Treads",
+      "name": {
+        "en": "Nightblade Treads",
+        "he": "נעלי להב-הלילה"
+      },
       "slot": "boots",
       "classIds": [
         "assassin"
@@ -1583,7 +1925,10 @@
     },
     {
       "id": "helm_warrior_3",
-      "name": "Warden Greathelm",
+      "name": {
+        "en": "Warden Greathelm",
+        "he": "קסדת הנוטר הגדולה"
+      },
       "slot": "helm",
       "classIds": [
         "warrior"
@@ -1596,7 +1941,10 @@
     },
     {
       "id": "armor_warrior_3",
-      "name": "Warden Plate",
+      "name": {
+        "en": "Warden Plate",
+        "he": "שריון הנוטר"
+      },
       "slot": "armor",
       "classIds": [
         "warrior"
@@ -1610,7 +1958,10 @@
     },
     {
       "id": "gloves_warrior_3",
-      "name": "Warden Gauntlets",
+      "name": {
+        "en": "Warden Gauntlets",
+        "he": "כפפות הנוטר"
+      },
       "slot": "gloves",
       "classIds": [
         "warrior"
@@ -1623,7 +1974,10 @@
     },
     {
       "id": "pants_warrior_3",
-      "name": "Warden Greaves",
+      "name": {
+        "en": "Warden Greaves",
+        "he": "מצחות הנוטר"
+      },
       "slot": "pants",
       "classIds": [
         "warrior"
@@ -1636,7 +1990,10 @@
     },
     {
       "id": "boots_warrior_3",
-      "name": "Warden Sabatons",
+      "name": {
+        "en": "Warden Sabatons",
+        "he": "מגפי הנוטר"
+      },
       "slot": "boots",
       "classIds": [
         "warrior"
@@ -1649,7 +2006,10 @@
     },
     {
       "id": "helm_mage_3",
-      "name": "Starcaller Circlet",
+      "name": {
+        "en": "Starcaller Circlet",
+        "he": "נזר קוראת-הכוכבים"
+      },
       "slot": "helm",
       "classIds": [
         "mage"
@@ -1662,7 +2022,10 @@
     },
     {
       "id": "armor_mage_3",
-      "name": "Starcaller Robe",
+      "name": {
+        "en": "Starcaller Robe",
+        "he": "גלימת קוראת-הכוכבים"
+      },
       "slot": "armor",
       "classIds": [
         "mage"
@@ -1676,7 +2039,10 @@
     },
     {
       "id": "gloves_mage_3",
-      "name": "Starcaller Gloves",
+      "name": {
+        "en": "Starcaller Gloves",
+        "he": "כפפות קוראת-הכוכבים"
+      },
       "slot": "gloves",
       "classIds": [
         "mage"
@@ -1689,7 +2055,10 @@
     },
     {
       "id": "pants_mage_3",
-      "name": "Starcaller Leggings",
+      "name": {
+        "en": "Starcaller Leggings",
+        "he": "חותלות קוראת-הכוכבים"
+      },
       "slot": "pants",
       "classIds": [
         "mage"
@@ -1702,7 +2071,10 @@
     },
     {
       "id": "boots_mage_3",
-      "name": "Starcaller Boots",
+      "name": {
+        "en": "Starcaller Boots",
+        "he": "מגפי קוראת-הכוכבים"
+      },
       "slot": "boots",
       "classIds": [
         "mage"
@@ -1715,7 +2087,10 @@
     },
     {
       "id": "helm_archer_3",
-      "name": "Stormwind Hood",
+      "name": {
+        "en": "Stormwind Hood",
+        "he": "ברדס רוח-הסערה"
+      },
       "slot": "helm",
       "classIds": [
         "archer"
@@ -1728,7 +2103,10 @@
     },
     {
       "id": "armor_archer_3",
-      "name": "Stormwind Jerkin",
+      "name": {
+        "en": "Stormwind Jerkin",
+        "he": "מקטורן רוח-הסערה"
+      },
       "slot": "armor",
       "classIds": [
         "archer"
@@ -1742,7 +2120,10 @@
     },
     {
       "id": "gloves_archer_3",
-      "name": "Stormwind Bracers",
+      "name": {
+        "en": "Stormwind Bracers",
+        "he": "מגיני הזרוע של רוח-הסערה"
+      },
       "slot": "gloves",
       "classIds": [
         "archer"
@@ -1755,7 +2136,10 @@
     },
     {
       "id": "pants_archer_3",
-      "name": "Stormwind Leggings",
+      "name": {
+        "en": "Stormwind Leggings",
+        "he": "חותלות רוח-הסערה"
+      },
       "slot": "pants",
       "classIds": [
         "archer"
@@ -1768,7 +2152,10 @@
     },
     {
       "id": "boots_archer_3",
-      "name": "Stormwind Boots",
+      "name": {
+        "en": "Stormwind Boots",
+        "he": "מגפי רוח-הסערה"
+      },
       "slot": "boots",
       "classIds": [
         "archer"
@@ -1781,7 +2168,10 @@
     },
     {
       "id": "helm_assassin_3",
-      "name": "Duskreaver Hood",
+      "name": {
+        "en": "Duskreaver Hood",
+        "he": "ברדס קוצר-הדמדומים"
+      },
       "slot": "helm",
       "classIds": [
         "assassin"
@@ -1794,7 +2184,10 @@
     },
     {
       "id": "armor_assassin_3",
-      "name": "Duskreaver Vest",
+      "name": {
+        "en": "Duskreaver Vest",
+        "he": "אפודת קוצר-הדמדומים"
+      },
       "slot": "armor",
       "classIds": [
         "assassin"
@@ -1808,7 +2201,10 @@
     },
     {
       "id": "gloves_assassin_3",
-      "name": "Duskreaver Gloves",
+      "name": {
+        "en": "Duskreaver Gloves",
+        "he": "כפפות קוצר-הדמדומים"
+      },
       "slot": "gloves",
       "classIds": [
         "assassin"
@@ -1821,7 +2217,10 @@
     },
     {
       "id": "pants_assassin_3",
-      "name": "Duskreaver Pants",
+      "name": {
+        "en": "Duskreaver Pants",
+        "he": "מכנסי קוצר-הדמדומים"
+      },
       "slot": "pants",
       "classIds": [
         "assassin"
@@ -1834,7 +2233,10 @@
     },
     {
       "id": "boots_assassin_3",
-      "name": "Duskreaver Boots",
+      "name": {
+        "en": "Duskreaver Boots",
+        "he": "מגפי קוצר-הדמדומים"
+      },
       "slot": "boots",
       "classIds": [
         "assassin"
@@ -1847,7 +2249,10 @@
     },
     {
       "id": "helm_warrior_4",
-      "name": "Voidforged Helm",
+      "name": {
+        "en": "Voidforged Helm",
+        "he": "קסדת הריק המחושל"
+      },
       "slot": "helm",
       "classIds": [
         "warrior"
@@ -1860,7 +2265,10 @@
     },
     {
       "id": "armor_warrior_4",
-      "name": "Voidforged Plate",
+      "name": {
+        "en": "Voidforged Plate",
+        "he": "שריון הריק המחושל"
+      },
       "slot": "armor",
       "classIds": [
         "warrior"
@@ -1874,7 +2282,10 @@
     },
     {
       "id": "gloves_warrior_4",
-      "name": "Voidforged Gauntlets",
+      "name": {
+        "en": "Voidforged Gauntlets",
+        "he": "כפפות הריק המחושל"
+      },
       "slot": "gloves",
       "classIds": [
         "warrior"
@@ -1887,7 +2298,10 @@
     },
     {
       "id": "pants_warrior_4",
-      "name": "Voidforged Greaves",
+      "name": {
+        "en": "Voidforged Greaves",
+        "he": "מצחות הריק המחושל"
+      },
       "slot": "pants",
       "classIds": [
         "warrior"
@@ -1900,7 +2314,10 @@
     },
     {
       "id": "boots_warrior_4",
-      "name": "Voidforged Sabatons",
+      "name": {
+        "en": "Voidforged Sabatons",
+        "he": "מגפי הריק המחושל"
+      },
       "slot": "boots",
       "classIds": [
         "warrior"
@@ -1913,7 +2330,10 @@
     },
     {
       "id": "helm_mage_4",
-      "name": "Voidcaller Crown",
+      "name": {
+        "en": "Voidcaller Crown",
+        "he": "כתר קוראת-הריק"
+      },
       "slot": "helm",
       "classIds": [
         "mage"
@@ -1926,7 +2346,10 @@
     },
     {
       "id": "armor_mage_4",
-      "name": "Voidcaller Robe",
+      "name": {
+        "en": "Voidcaller Robe",
+        "he": "גלימת קוראת-הריק"
+      },
       "slot": "armor",
       "classIds": [
         "mage"
@@ -1940,7 +2363,10 @@
     },
     {
       "id": "gloves_mage_4",
-      "name": "Voidcaller Gloves",
+      "name": {
+        "en": "Voidcaller Gloves",
+        "he": "כפפות קוראת-הריק"
+      },
       "slot": "gloves",
       "classIds": [
         "mage"
@@ -1953,7 +2379,10 @@
     },
     {
       "id": "pants_mage_4",
-      "name": "Voidcaller Leggings",
+      "name": {
+        "en": "Voidcaller Leggings",
+        "he": "חותלות קוראת-הריק"
+      },
       "slot": "pants",
       "classIds": [
         "mage"
@@ -1966,7 +2395,10 @@
     },
     {
       "id": "boots_mage_4",
-      "name": "Voidcaller Boots",
+      "name": {
+        "en": "Voidcaller Boots",
+        "he": "מגפי קוראת-הריק"
+      },
       "slot": "boots",
       "classIds": [
         "mage"
@@ -1979,7 +2411,10 @@
     },
     {
       "id": "helm_archer_4",
-      "name": "Riftwind Hood",
+      "name": {
+        "en": "Riftwind Hood",
+        "he": "ברדס רוח-הבקע"
+      },
       "slot": "helm",
       "classIds": [
         "archer"
@@ -1992,7 +2427,10 @@
     },
     {
       "id": "armor_archer_4",
-      "name": "Riftwind Jerkin",
+      "name": {
+        "en": "Riftwind Jerkin",
+        "he": "מקטורן רוח-הבקע"
+      },
       "slot": "armor",
       "classIds": [
         "archer"
@@ -2006,7 +2444,10 @@
     },
     {
       "id": "gloves_archer_4",
-      "name": "Riftwind Bracers",
+      "name": {
+        "en": "Riftwind Bracers",
+        "he": "מגיני הזרוע של רוח-הבקע"
+      },
       "slot": "gloves",
       "classIds": [
         "archer"
@@ -2019,7 +2460,10 @@
     },
     {
       "id": "pants_archer_4",
-      "name": "Riftwind Leggings",
+      "name": {
+        "en": "Riftwind Leggings",
+        "he": "חותלות רוח-הבקע"
+      },
       "slot": "pants",
       "classIds": [
         "archer"
@@ -2032,7 +2476,10 @@
     },
     {
       "id": "boots_archer_4",
-      "name": "Riftwind Boots",
+      "name": {
+        "en": "Riftwind Boots",
+        "he": "מגפי רוח-הבקע"
+      },
       "slot": "boots",
       "classIds": [
         "archer"
@@ -2045,7 +2492,10 @@
     },
     {
       "id": "helm_assassin_4",
-      "name": "Voidshade Cowl",
+      "name": {
+        "en": "Voidshade Cowl",
+        "he": "ברדס צל-הריק"
+      },
       "slot": "helm",
       "classIds": [
         "assassin"
@@ -2058,7 +2508,10 @@
     },
     {
       "id": "armor_assassin_4",
-      "name": "Voidshade Vest",
+      "name": {
+        "en": "Voidshade Vest",
+        "he": "אפודת צל-הריק"
+      },
       "slot": "armor",
       "classIds": [
         "assassin"
@@ -2072,7 +2525,10 @@
     },
     {
       "id": "gloves_assassin_4",
-      "name": "Voidshade Gloves",
+      "name": {
+        "en": "Voidshade Gloves",
+        "he": "כפפות צל-הריק"
+      },
       "slot": "gloves",
       "classIds": [
         "assassin"
@@ -2085,7 +2541,10 @@
     },
     {
       "id": "pants_assassin_4",
-      "name": "Voidshade Pants",
+      "name": {
+        "en": "Voidshade Pants",
+        "he": "מכנסי צל-הריק"
+      },
       "slot": "pants",
       "classIds": [
         "assassin"
@@ -2098,7 +2557,10 @@
     },
     {
       "id": "boots_assassin_4",
-      "name": "Voidshade Boots",
+      "name": {
+        "en": "Voidshade Boots",
+        "he": "מגפי צל-הריק"
+      },
       "slot": "boots",
       "classIds": [
         "assassin"

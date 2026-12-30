@@ -254,6 +254,9 @@
 
 <div id="site-footer"></div>
 
+<audio id="bgMusic" src="audio/title-theme.mp3" loop preload="none"></audio>
+<button type="button" id="musicToggle" aria-label="Toggle background music" aria-pressed="false">&#9834;</button>
+
 <script src="js/i18n.js"></script>
 <script src="js/common.js"></script>
 <script src="js/nav.js"></script>
@@ -285,6 +288,26 @@
     document.querySelectorAll('.shots img').forEach((img) => {
       img.style.cursor = 'zoom-in';
       img.addEventListener('click', () => BVCommon.openImageModal({ src: img.src, title: img.alt }));
+    });
+  })();
+
+  // Ambient title-theme music, off by default -- only starts on an explicit click (satisfies
+  // browser autoplay policy too, since play() is called directly inside the click handler).
+  (function () {
+    const btn = document.getElementById('musicToggle');
+    const audio = document.getElementById('bgMusic');
+    if (!btn || !audio) return;
+    audio.volume = 0.35;
+    btn.addEventListener('click', () => {
+      if (audio.paused) {
+        audio.play();
+        btn.classList.add('playing');
+        btn.setAttribute('aria-pressed', 'true');
+      } else {
+        audio.pause();
+        btn.classList.remove('playing');
+        btn.setAttribute('aria-pressed', 'false');
+      }
     });
   })();
 

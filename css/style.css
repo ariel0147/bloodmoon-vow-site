@@ -43,12 +43,14 @@ body {
   line-height: 1.6;
   padding-top: var(--nav-h);
   background:
-    radial-gradient(ellipse 140% 120% at 50% 45%, transparent 55%, rgba(0,0,0,0.55) 100%),
-    radial-gradient(ellipse 900px 600px at 15% -5%, rgba(41,174,250,0.16), transparent 60%),
-    radial-gradient(ellipse 800px 500px at 100% 20%, rgba(142,20,36,0.2), transparent 60%),
-    radial-gradient(ellipse 900px 700px at 50% 100%, rgba(201,162,74,0.1), transparent 65%),
-    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.3'/></svg>"),
-    linear-gradient(170deg, #061024 0%, var(--bg-deep) 45%, #040b18 100%);
+    radial-gradient(ellipse 140% 120% at 50% 45%, transparent 50%, rgba(0,0,0,0.5) 100%),
+    radial-gradient(ellipse 1000px 700px at 12% -5%, rgba(41,174,250,0.22), transparent 62%),
+    radial-gradient(ellipse 900px 600px at 100% 15%, rgba(176,26,42,0.26), transparent 62%),
+    radial-gradient(ellipse 1000px 800px at 50% 105%, rgba(201,162,74,0.14), transparent 68%),
+    radial-gradient(ellipse 700px 500px at 60% 45%, rgba(94,38,140,0.1), transparent 70%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/></svg>"),
+    linear-gradient(170deg, #0a1530 0%, #0d1226 40%, var(--bg-deep) 75%, #050a18 100%);
+  background-blend-mode: normal, normal, normal, normal, normal, overlay, normal;
   background-attachment: fixed;
 }
 html[lang="he"] body { font-family: var(--font-body-he); }

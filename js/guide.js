@@ -56,6 +56,26 @@
   }
 
   // ---------- Zones ----------
+  /** A horizontal (desktop) / vertical (mobile) path of nodes, one per public hunting ground in
+   * order, mirroring the in-game world map's progression line. Purely a navigation aid over the
+   * same real zone data already rendered below — no new facts, just another way to see them. */
+  function renderZonePath(data, lang) {
+    const mount = document.getElementById('zonePathMount');
+    mount.innerHTML = '';
+    const path = el('div', { class: 'zone-path' });
+    (data.zones.zones || []).filter((z) => !z.secret).forEach((z) => {
+      const node = el('a', { class: 'zone-path-node', href: '#zone-' + z.id }, [
+        el('span', { class: 'zone-path-dot' }),
+        el('span', { class: 'zone-path-label' }, [
+          el('strong', {}, pick(z.name, lang)),
+          el('span', { class: 'zone-path-level' }, `Lv. ${z.levelRange[0]}–${z.levelRange[1]}`),
+        ]),
+      ]);
+      path.appendChild(node);
+    });
+    mount.appendChild(path);
+  }
+
   function renderZones(data, lang) {
     const mount = document.getElementById('zonesMount');
     mount.innerHTML = '';
@@ -63,7 +83,7 @@
     (data.monsters.monsters || []).forEach((m) => { (monstersByZone[m.zoneId] ??= []).push(m); });
 
     (data.zones.zones || []).forEach((z) => {
-      const block = el('div', { class: 'zone-block', 'data-search-block': '1' });
+      const block = el('div', { class: 'zone-block', id: 'zone-' + z.id, 'data-search-block': '1' });
       const head = el('div', { class: 'zone-head' }, [
         el('h3', {}, pick(z.name, lang)),
         el('span', { class: 'zone-level' }, z.secret ? '' : `Lv. ${z.levelRange[0]}–${z.levelRange[1]}`),
@@ -307,8 +327,17 @@
         const c = data.classes.classes.find((x) => x.id === id);
         return c ? pick(c.name, lang) : id;
       }).join(', ');
+      const iconBtn = el('button', { type: 'button', class: 'gear-icon-btn', 'aria-label': iName }, [
+        el('img', { src: itemImg(i), alt: '', width: '32', height: '32', loading: 'lazy' }),
+      ]);
+      const subLines = [
+        `${pick(data.items.slotNames[i.slot], lang) || i.slot} • ${classNames}`,
+        (lang === 'he' ? `רמה נדרשת ${i.levelReq}` : `Level req ${i.levelReq}`) + (statsText ? ` • ${statsText}` : ''),
+        (lang === 'he' ? `מחיר קנייה: ${i.buyPrice.toLocaleString()}` : `Buy price: ${i.buyPrice.toLocaleString()}`),
+      ];
+      iconBtn.addEventListener('click', () => window.BVCommon.openImageModal({ src: itemImg(i), title: iName, subtitle: subLines.join('\n') }));
       tbody.appendChild(el('tr', { 'data-search-name': iName.toLowerCase() }, [
-        el('td', { class: 'gear-icon-cell' }, el('img', { src: itemImg(i), alt: '', width: '32', height: '32', loading: 'lazy' })),
+        el('td', { class: 'gear-icon-cell' }, iconBtn),
         el('td', {}, iName), el('td', {}, pick(data.items.slotNames[i.slot], lang) || i.slot), el('td', {}, classNames),
         el('td', {}, String(i.levelReq)), el('td', {}, statsText), el('td', {}, i.buyPrice.toLocaleString()),
       ]));
@@ -380,15 +409,18 @@
   function renderAchievements(data, lang) {
     const mount = document.getElementById('achMount');
     mount.innerHTML = '';
-    const table = el('table');
-    table.appendChild(el('thead', {}, el('tr', {}, [el('th', {}, lang === 'he' ? 'קטגוריה' : 'Category'), el('th', {}, lang === 'he' ? 'מספר הישגים' : 'Count')])));
-    const tbody = el('tbody');
+    const grid = el('div', { class: 'ach-grid' });
     Object.entries(data.achievements.byCategory).forEach(([cat, count]) => {
       const catName = pick(data.achievements.categoryNames?.[cat], lang) || cat;
-      tbody.appendChild(el('tr', {}, [el('td', {}, catName), el('td', {}, String(count))]));
+      grid.appendChild(el('div', { class: 'frame ach-tile' }, [
+        el('div', { class: 'frame-corner tl' }), el('div', { class: 'frame-corner br' }),
+        el('div', { class: 'ach-tile-count' }, String(count)),
+        el('div', { class: 'ach-tile-name' }, catName),
+      ]));
     });
-    table.appendChild(tbody);
-    mount.appendChild(el('div', { class: 'table-scroll frame' }, table));
+    mount.appendChild(grid);
+    mount.appendChild(el('p', { style: 'color:var(--text-dim);font-size:0.85rem;margin:14px 0 0' },
+      (lang === 'he' ? `${data.achievements.total} הישגים בסך הכול.` : `${data.achievements.total} achievements in total.`)));
 
     const legend = el('div', { class: 'tier-legend' });
     (data.achievements.tiers || []).forEach((t) => {
@@ -445,6 +477,7 @@
       const lang = BVI18n.getLang();
       window.BVI18n.applyStrings(document.body);
       applyCopy(data.copy, lang);
+      renderZonePath(data, lang);
       renderZones(data, lang);
       renderClasses(data, lang, CLASS_ORDER[0]);
       renderGearRarity(data, lang);
@@ -456,6 +489,7 @@
       renderAchievements(data, lang);
       renderStore(data, lang);
       renderGlossary(data, lang);
+      window.BVCommon.mountScrollReveal();
     }
 
     document.getElementById('gearClassFilter').addEventListener('change', () => renderGearTable(data, BVI18n.getLang()));

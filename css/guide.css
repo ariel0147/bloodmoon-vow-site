@@ -31,8 +31,33 @@ html[lang="he"] .guide-toc .toc-title { font-family: var(--font-head-he); letter
 .checklist { color: var(--text-dim); padding-inline-start: 22px; }
 .checklist li { margin-bottom: 6px; }
 
+/* ---------- Zone progression path (mirrors the in-game world map's order) ---------- */
+.zone-path { position: relative; display: flex; gap: 0; margin: 20px 0 36px; overflow-x: auto; padding: 10px 4px 18px; }
+.zone-path::before {
+  content: ''; position: absolute; left: 24px; right: 24px; top: 24px; height: 2px;
+  background: linear-gradient(90deg, var(--gold) 0%, var(--azure-glow) 100%); opacity: 0.4;
+}
+.zone-path-node {
+  position: relative; display: flex; flex-direction: column; align-items: center; gap: 8px;
+  flex: 1 0 140px; min-width: 140px; text-decoration: none; color: var(--text); padding: 0 8px; text-align: center;
+}
+.zone-path-dot {
+  width: 16px; height: 16px; border-radius: 50%; background: var(--bg-panel); border: 2px solid var(--gold);
+  box-shadow: 0 0 0 4px var(--bg-deep), 0 0 12px rgba(201,162,74,0.5); z-index: 1; transition: background-color .15s ease, box-shadow .15s ease;
+}
+.zone-path-node:hover .zone-path-dot { background: var(--gold); box-shadow: 0 0 0 4px var(--bg-deep), 0 0 18px rgba(240,213,138,0.8); }
+.zone-path-label strong { display: block; font-size: 0.82rem; color: var(--text); transition: color .15s ease; }
+.zone-path-node:hover .zone-path-label strong { color: var(--gold-bright); }
+.zone-path-level { display: block; font-size: 0.7rem; color: var(--text-dim); margin-top: 2px; }
+@media (max-width: 640px) {
+  .zone-path { flex-direction: column; align-items: stretch; overflow-x: visible; gap: 18px; padding-inline-start: 20px; }
+  .zone-path::before { inset-inline-start: 7px; left: auto; right: auto; top: 10px; bottom: 10px; height: auto; width: 2px; background: linear-gradient(180deg, var(--gold), var(--azure-glow)); }
+  .zone-path-node { flex-direction: row; align-items: center; width: 100%; min-width: 0; text-align: start; padding: 0; }
+  .zone-path-label { min-width: 0; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+}
+
 /* ---------- Zones ---------- */
-.zone-block { margin-bottom: 44px; }
+.zone-block { margin-bottom: 44px; scroll-margin-top: calc(var(--nav-h) + 16px); }
 .zone-head { display: flex; flex-wrap: wrap; gap: 10px; align-items: baseline; justify-content: space-between; }
 .zone-head h3 { margin: 0; font-size: 1.3rem; }
 .zone-level { color: var(--gold); font-size: 0.85rem; }
@@ -125,8 +150,23 @@ html[lang="he"] .class-tab { font-family: var(--font-head-he); letter-spacing: 0
 /* ---------- Gear ---------- */
 .gear-filters { display: flex; gap: 14px; flex-wrap: wrap; margin: 16px 0; font-size: 0.85rem; color: var(--text-dim); }
 .gear-filters select { background: var(--bg-panel); color: var(--text); border: 1px solid rgba(201,162,74,0.35); border-radius: 4px; padding: 6px 10px; margin-inline-start: 6px; }
-.gear-table .gear-icon-cell { width: 44px; }
-.gear-table .gear-icon-cell img { width: 32px; height: 32px; display: block; }
+.gear-table .gear-icon-cell { width: 44px; padding: 4px 10px; }
+.gear-icon-btn {
+  background: none; border: 1px solid transparent; border-radius: 6px; padding: 3px; cursor: pointer;
+  display: block; transition: border-color .15s ease, transform .15s ease, background-color .15s ease;
+}
+.gear-icon-btn:hover { border-color: rgba(201,162,74,0.5); background: rgba(240,213,138,0.08); transform: scale(1.1); }
+.gear-icon-btn img { width: 32px; height: 32px; display: block; }
+
+/* ---------- Achievements trophy case ---------- */
+.ach-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; }
+.ach-tile { padding: 20px 14px; text-align: center; }
+.ach-tile-count {
+  font-family: var(--font-head-en); font-size: 1.8rem; color: var(--gold-bright); line-height: 1;
+  text-shadow: 0 0 16px rgba(240,213,138,0.35);
+}
+html[lang="he"] .ach-tile-count { font-family: var(--font-head-he); }
+.ach-tile-name { margin-top: 8px; font-size: 0.85rem; color: var(--text-dim); }
 
 /* Real achievement-tier colors, from the game's own theme.ts (theme.achTier). */
 .tier-legend { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 10px; font-size: 0.8rem; color: var(--text-dim); }

@@ -14,9 +14,10 @@
 <style>
   .hero { position: relative; min-height: calc(100vh - var(--nav-h)); display: flex; overflow: hidden; }
   .hero::before {
-    content: ''; position: absolute; inset: 0;
+    content: ''; position: absolute; left: 0; right: 0; top: -60px; bottom: -60px;
     background: center / cover no-repeat url('img/keyart-bg.webp');
     filter: saturate(0.9) brightness(0.55);
+    transform: translateY(var(--parallax-y, 0px));
   }
   .hero::after {
     content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 240px;
@@ -238,6 +239,25 @@
 <script src="js/i18n.js"></script>
 <script src="js/common.js"></script>
 <script src="js/nav.js"></script>
+<script>
+  // Subtle parallax on the hero key art: the background drifts slower than the page scrolls.
+  // `.hero::before` is oversized (top/bottom -60px) and clipped by `.hero`'s overflow:hidden,
+  // so moving it never reveals an edge.
+  (function () {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const hero = document.querySelector('.hero');
+    if (!hero) return;
+    let ticking = false;
+    function update() {
+      const y = Math.max(0, Math.min(window.scrollY, hero.offsetHeight));
+      hero.style.setProperty('--parallax-y', Math.round(y * 0.18) + 'px');
+      ticking = false;
+    }
+    window.addEventListener('scroll', () => {
+      if (!ticking) { requestAnimationFrame(update); ticking = true; }
+    }, { passive: true });
+  })();
+</script>
 <script>
   BVCommon.mountFooter();
   (async function () {

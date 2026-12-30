@@ -50,5 +50,64 @@ window.BVCommon = (function () {
     onScroll();
   }
 
-  return { fetchJSON, pick, el, mountFooter, mountBackToTop };
+  /** Fades cards/sections in as they scroll into view. Safe to call repeatedly (e.g. after a
+   * dynamic re-render on language change) — already-bound elements are skipped via `.reveal-bound`,
+   * and anything already on screen at call time reveals immediately instead of waiting on a
+   * scroll event that may never come. */
+  function mountScrollReveal(root) {
+    const scope = root || document;
+    const selector = ['.frame', '.feature', '.class-card', '.mon-card', '.boss-card', '.news-card', '.section-head']
+      .map((s) => s + ':not(.reveal-bound)').join(', ');
+    const targets = scope.querySelectorAll(selector);
+    if (!targets.length) return;
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    targets.forEach((t) => t.classList.add('reveal-bound'));
+    if (prefersReduced) return;
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    targets.forEach((t) => {
+      t.classList.add('reveal');
+      obs.observe(t);
+    });
+  }
+
+  /** A small reusable lightbox for zooming in on a single image with a caption — used by the
+   * game guide's gear table so a 32px row icon can be inspected at full size. */
+  function openImageModal({ src, title, subtitle }) {
+    let modal = document.getElementById('bvModal');
+    if (!modal) {
+      modal = el('div', { id: 'bvModal', class: 'bv-modal', role: 'dialog', 'aria-modal': 'true' }, [
+        el('div', { class: 'bv-modal-backdrop' }),
+        el('div', { class: 'bv-modal-card' }, [
+          el('button', { type: 'button', class: 'bv-modal-close', 'aria-label': 'Close' }, '×'),
+          el('img', { class: 'bv-modal-img', alt: '' }),
+          el('h3', { class: 'bv-modal-title' }),
+          el('p', { class: 'bv-modal-sub' }),
+        ]),
+      ]);
+      document.body.appendChild(modal);
+      modal.querySelector('.bv-modal-backdrop').addEventListener('click', closeImageModal);
+      modal.querySelector('.bv-modal-close').addEventListener('click', closeImageModal);
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeImageModal(); });
+    }
+    modal.querySelector('.bv-modal-img').src = src;
+    modal.querySelector('.bv-modal-img').alt = title || '';
+    modal.querySelector('.bv-modal-title').textContent = title || '';
+    modal.querySelector('.bv-modal-sub').textContent = subtitle || '';
+    modal.classList.add('open');
+    document.body.classList.add('modal-open');
+  }
+  function closeImageModal() {
+    const modal = document.getElementById('bvModal');
+    if (modal) modal.classList.remove('open');
+    document.body.classList.remove('modal-open');
+  }
+
+  return { fetchJSON, pick, el, mountFooter, mountBackToTop, mountScrollReveal, openImageModal, closeImageModal };
 })();

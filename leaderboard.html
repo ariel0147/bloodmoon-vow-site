@@ -123,6 +123,7 @@
     renderTabs(lang);
     renderBody(lang);
     window.BVI18n.applyStrings(document.body);
+    window.BVCommon.mountScrollReveal();
   }
 
   document.getElementById('lbSearch').addEventListener('input', () => renderBody(BVI18n.getLang()));

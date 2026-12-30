@@ -398,6 +398,16 @@
     const slotFilter = document.getElementById('gearSlotFilter').value;
     const rows = data.items.items.filter((i) =>
       (!classFilter || i.classIds.includes(classFilter)) && (!slotFilter || i.slot === slotFilter));
+    mount.innerHTML = '';
+    if (rows.length === 0) {
+      mount.appendChild(el('div', { class: 'empty-state' }, [
+        el('strong', {}, lang === 'he' ? 'אין ציוד תואם' : 'No matching gear'),
+        lang === 'he'
+          ? 'אין פריטים במשבצת הזו עבור המחלקה שנבחרה — נסו שילוב אחר של מחלקה ומשבצת.'
+          : 'No items in this slot for the chosen class — try a different class/slot combination.',
+      ]));
+      return;
+    }
     const table = el('table', { class: 'gear-table' });
     table.appendChild(el('thead', {}, el('tr', {}, [
       el('th', {}, ''), el('th', {}, lang === 'he' ? 'שם' : 'Name'), el('th', {}, lang === 'he' ? 'משבצת' : 'Slot'),
@@ -428,7 +438,6 @@
       ]));
     });
     table.appendChild(tbody);
-    mount.innerHTML = '';
     mount.appendChild(table);
   }
 

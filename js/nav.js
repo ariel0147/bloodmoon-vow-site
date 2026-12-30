@@ -66,6 +66,7 @@
     window.addEventListener('scroll', onScroll, { passive: true });
     window.BVCommon.mountBackToTop();
     window.BVCommon.mountScrollReveal();
+    window.BVCommon.mountMusicToggle();
 
     document.addEventListener('bv:langchange', () => {
       window.BVI18n.applyStrings(mount);

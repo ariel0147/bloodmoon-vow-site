@@ -144,8 +144,35 @@ window.BVCommon = (function () {
     update();
   }
 
+  /** The ambient title-theme toggle, shared across every page so the choice (and the track
+   * itself) follows the visitor as they navigate. Defaults to "on" unless the visitor has
+   * explicitly turned it off before (remembered in localStorage) — a fresh page load still has
+   * to honor the browser's autoplay policy, so the first-ever visit may need one click, but every
+   * page after that first click attempts to keep playing automatically. */
+  function mountMusicToggle() {
+    if (document.getElementById('musicToggle')) return;
+    const KEY = 'bv_music_on';
+    const audio = el('audio', { id: 'bgMusic', src: 'audio/title-theme.mp3', loop: '', preload: 'none' });
+    const btn = el('button', { type: 'button', id: 'musicToggle', 'aria-label': 'Toggle background music', 'aria-pressed': 'false' }, '♪');
+    document.body.appendChild(audio);
+    document.body.appendChild(btn);
+    audio.volume = 0.35;
+    function setVisual(on) {
+      btn.classList.toggle('playing', on);
+      btn.setAttribute('aria-pressed', String(on));
+    }
+    function tryPlay() {
+      audio.play().then(() => setVisual(true)).catch(() => setVisual(false));
+    }
+    btn.addEventListener('click', () => {
+      if (audio.paused) { localStorage.setItem(KEY, '1'); tryPlay(); }
+      else { audio.pause(); localStorage.setItem(KEY, '0'); setVisual(false); }
+    });
+    if (localStorage.getItem(KEY) !== '0') tryPlay();
+  }
+
   return {
     fetchJSON, pick, el, mountFooter, mountBackToTop, mountScrollReveal, openImageModal, closeImageModal,
-    attachTilt, mountScrollProgress,
+    attachTilt, mountScrollProgress, mountMusicToggle,
   };
 })();

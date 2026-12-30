@@ -41,6 +41,18 @@
       if (a.getAttribute('data-page') === page) a.classList.add('active');
     });
 
+    // "New" dot on the News link when there's an update the visitor hasn't seen yet.
+    window.BVCommon.fetchJSON('data/news.json').then((news) => {
+      const newsLink = mount.querySelector('a[data-page="news"]');
+      if (!newsLink) return;
+      const SEEN_KEY = 'bv_news_seen';
+      if (page === 'news') {
+        localStorage.setItem(SEEN_KEY, news.currentVersion);
+      } else if (localStorage.getItem(SEEN_KEY) !== news.currentVersion) {
+        newsLink.classList.add('has-news-dot');
+      }
+    }).catch(() => {});
+
     window.BVI18n.applyStrings(mount);
     window.BVI18n.applyStrings(document.body);
     syncLangButtons();
@@ -67,6 +79,7 @@
     window.BVCommon.mountBackToTop();
     window.BVCommon.mountScrollReveal();
     window.BVCommon.mountMusicToggle();
+    window.BVCommon.mountSpotlight();
 
     document.addEventListener('bv:langchange', () => {
       window.BVI18n.applyStrings(mount);

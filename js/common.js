@@ -171,8 +171,23 @@ window.BVCommon = (function () {
     if (localStorage.getItem(KEY) !== '0') tryPlay();
   }
 
+  /** A soft glow that follows the cursor across any `.frame` card (CSS reads --spot-x/--spot-y
+   * via `.frame::after`). One delegated listener for the whole page, skipped on touch devices. */
+  function mountSpotlight() {
+    if (window.__bvSpotlightBound) return;
+    window.__bvSpotlightBound = true;
+    if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+    document.addEventListener('mousemove', (e) => {
+      const card = e.target.closest('.frame');
+      if (!card) return;
+      const rect = card.getBoundingClientRect();
+      card.style.setProperty('--spot-x', ((e.clientX - rect.left) / rect.width * 100).toFixed(1) + '%');
+      card.style.setProperty('--spot-y', ((e.clientY - rect.top) / rect.height * 100).toFixed(1) + '%');
+    }, { passive: true });
+  }
+
   return {
     fetchJSON, pick, el, mountFooter, mountBackToTop, mountScrollReveal, openImageModal, closeImageModal,
-    attachTilt, mountScrollProgress, mountMusicToggle,
+    attachTilt, mountScrollProgress, mountMusicToggle, mountSpotlight,
   };
 })();

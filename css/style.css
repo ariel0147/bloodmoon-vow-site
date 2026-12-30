@@ -43,6 +43,7 @@ body {
   line-height: 1.6;
   padding-top: var(--nav-h);
   background:
+    radial-gradient(ellipse 140% 120% at 50% 45%, transparent 55%, rgba(0,0,0,0.55) 100%),
     radial-gradient(ellipse 900px 600px at 15% -5%, rgba(41,174,250,0.10), transparent 60%),
     radial-gradient(ellipse 800px 500px at 100% 20%, rgba(142,20,36,0.12), transparent 60%),
     radial-gradient(ellipse 900px 700px at 50% 100%, rgba(201,162,74,0.06), transparent 65%),
@@ -167,8 +168,14 @@ body.modal-open { overflow: hidden; }
     0 10px 24px rgba(0,0,0,0.35);
   transition: box-shadow .25s ease, border-color .25s ease, transform .25s ease;
 }
-.frame::before, .frame::after,
-.frame .corner-tl, .frame .corner-br { content: ''; }
+/* Cursor-follow spotlight: BVCommon.mountSpotlight() tracks the pointer and sets --spot-x/--spot-y
+   in percent on whichever .frame it's over; this just paints a soft glow at that point on hover. */
+.frame::after {
+  content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: radial-gradient(circle 180px at var(--spot-x, 50%) var(--spot-y, 50%), rgba(240,213,138,0.1), transparent 70%);
+  opacity: 0; transition: opacity .2s ease;
+}
+.frame:hover::after { opacity: 1; }
 .frame-corner {
   position: absolute; width: 16px; height: 16px; pointer-events: none;
   border: 2px solid var(--gold); opacity: 0.85;
@@ -222,6 +229,14 @@ html[lang="he"] .nav-links a, html[lang="he"] .nav-links button.nav-link {
 .nav-links a:hover, .nav-links a.active, .nav-links button.nav-link:hover { color: var(--gold-bright); background: rgba(240,213,138,0.06); }
 .nav-links a:hover::after, .nav-links a.active::after { transform: scaleX(1); }
 .nav-links a.active { text-shadow: 0 0 10px rgba(240,213,138,0.7); }
+.nav-links a.has-news-dot::before {
+  content: ''; position: absolute; top: 6px; inset-inline-end: 4px; width: 7px; height: 7px;
+  border-radius: 50%; background: var(--blood-bright); box-shadow: 0 0 6px rgba(224,42,58,0.8);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .nav-links a.has-news-dot::before { animation: newsDotPulse 1.6s ease-in-out infinite; }
+}
+@keyframes newsDotPulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.3); opacity: 0.7; } }
 .nav-links .has-sub:hover .submenu, .nav-links .has-sub.open .submenu { display: block; }
 @media (prefers-reduced-motion: no-preference) {
   .nav-links .has-sub:hover .submenu { animation: submenuOpen .18s ease; }
@@ -292,6 +307,15 @@ footer a { color: var(--text-dim); text-decoration: underline; }
 
 /* ---------- Utility ---------- */
 .container-narrow { max-width: 820px; margin: 0 auto; padding: 0 20px; }
+.skeleton-block {
+  height: 160px; border-radius: 6px; margin-bottom: 14px;
+  background: linear-gradient(100deg, var(--bg-panel) 30%, var(--bg-panel-hi) 50%, var(--bg-panel) 70%);
+  background-size: 200% 100%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .skeleton-block { animation: skeletonShimmer 1.4s ease-in-out infinite; }
+}
+@keyframes skeletonShimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
 .empty-state { text-align: center; padding: 36px 20px; color: var(--text-dim); }
 .empty-state strong { display: block; color: var(--gold-bright); margin-bottom: 6px; font-size: 1rem; }
 .rarity-common { color: var(--rarity-common); }

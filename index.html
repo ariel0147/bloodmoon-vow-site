@@ -39,12 +39,22 @@
   }
   .hero-art img { max-height: 78vh; width: auto; max-width: 92vw; object-fit: contain; border-radius: 4px; filter: drop-shadow(0 20px 40px rgba(0,0,0,0.6)); }
   @media (min-width: 860px) { .hero-art img { max-height: 84vh; max-width: 50vw; } }
-  .hero-copy { text-align: center; order: 2; max-width: 520px; }
+  .hero-copy { text-align: center; order: 2; max-width: 520px; --class-accent: var(--gold); }
   @media (min-width: 860px) { .hero-copy { text-align: start; } }
   .hero-copy h1 { font-size: clamp(2.1rem, 6vw, 3.6rem); margin: 0 0 8px; }
-  .hero-copy .tagline { color: var(--gold); font-family: var(--font-head-en); letter-spacing: 0.22em; font-size: clamp(0.75rem, 2vw, 1rem); margin-bottom: 22px; }
+  .hero-copy .tagline { color: var(--class-accent); transition: color .2s ease; font-family: var(--font-head-en); letter-spacing: 0.22em; font-size: clamp(0.75rem, 2vw, 1rem); margin-bottom: 22px; }
   html[lang="he"] .hero-copy .tagline { font-family: var(--font-head-he); letter-spacing: 0.02em; }
   .hero-copy .badge { margin-bottom: 18px; }
+  .hero-class-picks { display: flex; gap: 10px; justify-content: center; margin: 4px 0 2px; }
+  @media (min-width: 860px) { .hero-class-picks { justify-content: flex-start; } }
+  .hero-class-pick {
+    padding: 0; width: 44px; height: 44px; border-radius: 50%; overflow: hidden; cursor: pointer;
+    border: 2px solid rgba(201,162,74,0.4); background: none; transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+  }
+  .hero-class-pick img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .hero-class-pick:hover { transform: translateY(-2px); }
+  .hero-class-pick.active { border-color: var(--class-accent); box-shadow: 0 0 14px var(--class-accent); }
+  .hero-class-blurb { min-height: 1.3em; color: var(--text-dim); font-size: 0.92rem; margin: 8px 0 0; }
   .hero-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 18px; }
   @media (min-width: 860px) { .hero-actions { justify-content: flex-start; } }
   .btn {
@@ -71,6 +81,7 @@
   .class-card {
     position: relative; overflow: hidden; text-decoration: none; display: block; color: var(--text);
     border-radius: 8px; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+    perspective: 700px;
   }
   .class-card:hover { transform: translateY(-5px); box-shadow: 0 16px 30px rgba(0,0,0,0.45); }
   .class-card img { width: 100%; display: block; aspect-ratio: 2/3; object-fit: cover; transition: transform .35s ease; }
@@ -122,6 +133,13 @@
       <div class="tagline" data-i18n="home.motto"></div>
       <div><span class="badge" data-i18n="home.badge"></span></div>
       <p style="color:var(--text-dim)" data-i18n="home.tagline"></p>
+      <div class="hero-class-picks" role="group" aria-label="Quick class look">
+        <button type="button" class="hero-class-pick" data-class="warrior"><img src="img/heroes/warrior.webp" alt="Warrior" width="44" height="44"></button>
+        <button type="button" class="hero-class-pick" data-class="mage"><img src="img/heroes/mage.webp" alt="Mage" width="44" height="44"></button>
+        <button type="button" class="hero-class-pick" data-class="archer"><img src="img/heroes/archer.webp" alt="Archer" width="44" height="44"></button>
+        <button type="button" class="hero-class-pick" data-class="assassin"><img src="img/heroes/assassin.webp" alt="Assassin" width="44" height="44"></button>
+      </div>
+      <p class="hero-class-blurb" id="heroClassBlurb">&nbsp;</p>
       <div class="hero-actions">
         <a class="btn btn-gold" href="guide.html" data-i18n="cta.readGuide"></a>
         <a class="btn btn-ghost" href="news.html" data-i18n="cta.news"></a>
@@ -256,6 +274,37 @@
     window.addEventListener('scroll', () => {
       if (!ticking) { requestAnimationFrame(update); ticking = true; }
     }, { passive: true });
+  })();
+
+  // Mouse-tilt on the class portraits (homepage cards) and a click-to-enlarge gallery for the
+  // gameplay screenshots, reusing the same lightbox the guide's gear table uses.
+  (function () {
+    document.querySelectorAll('.class-card img').forEach((img) => {
+      BVCommon.attachTilt(img, { maxTilt: 8, baseTransform: 'scale(1.05) ' });
+    });
+    document.querySelectorAll('.shots img').forEach((img) => {
+      img.style.cursor = 'zoom-in';
+      img.addEventListener('click', () => BVCommon.openImageModal({ src: img.src, title: img.alt }));
+    });
+  })();
+
+  // Quick class picker: swaps the hero's accent color and shows that class's real one-line
+  // description (the same text already shown on its card below — no new data).
+  (function () {
+    const picks = document.querySelectorAll('.hero-class-pick');
+    const blurb = document.getElementById('heroClassBlurb');
+    const heroCopy = document.querySelector('.hero-copy');
+    if (!picks.length || !blurb || !heroCopy) return;
+    picks.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const id = btn.getAttribute('data-class');
+        picks.forEach((b) => b.classList.toggle('active', b === btn));
+        const accent = getComputedStyle(document.documentElement).getPropertyValue('--class-' + id).trim();
+        if (accent) heroCopy.style.setProperty('--class-accent', accent);
+        const desc = document.querySelector('.class-card.' + id + ' .cc-body p');
+        blurb.textContent = desc ? desc.textContent : '';
+      });
+    });
   })();
 </script>
 <script>

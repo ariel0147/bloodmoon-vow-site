@@ -56,6 +56,23 @@ html[lang="he"] .guide-toc .toc-title { font-family: var(--font-head-he); letter
   .zone-path-label { min-width: 0; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
 }
 
+/* ---------- Class stat radar ---------- */
+.class-radar-frame { padding: 22px; text-align: center; margin-bottom: 20px; }
+.class-radar-wrap { display: flex; justify-content: center; }
+.class-radar-canvas { max-width: 100%; }
+.class-radar-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 14px; }
+.class-radar-chip { display: inline-flex; align-items: center; gap: 6px; font-size: 0.82rem; color: var(--text-dim); }
+.class-radar-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+
+/* A connected skill-unlock chain reuses the zone-path visuals, with a real skill icon in place
+   of the plain dot. Not a navigation control (no anchor targets), so no pointer cursor. */
+.skill-chain .zone-path-node { cursor: default; }
+.skill-chain-icon {
+  width: 28px; height: 28px; border-radius: 50%; padding: 4px; object-fit: contain;
+  background: var(--bg-panel); border: 2px solid var(--gold);
+  box-shadow: 0 0 0 4px var(--bg-deep), 0 0 10px rgba(201,162,74,0.4); z-index: 1;
+}
+
 /* ---------- Zones ---------- */
 .zone-block { margin-bottom: 44px; scroll-margin-top: calc(var(--nav-h) + 16px); }
 .zone-head { display: flex; flex-wrap: wrap; gap: 10px; align-items: baseline; justify-content: space-between; }
@@ -119,7 +136,7 @@ html[lang="he"] .class-tab { font-family: var(--font-head-he); letter-spacing: 0
 .class-tab.active { background: var(--gold); color: #1a1406; border-color: var(--gold); }
 .class-panel { display: none; }
 .class-panel.active { display: block; }
-.class-head { display: grid; grid-template-columns: 160px 1fr; gap: 20px; padding: 20px; margin-bottom: 20px; }
+.class-head { display: grid; grid-template-columns: 160px 1fr; gap: 20px; padding: 20px; margin-bottom: 20px; perspective: 700px; }
 .class-head > img { grid-column: 1; grid-row: 1; }
 .class-head > div { grid-column: 2; grid-row: 1; min-width: 0; }
 @media (max-width: 640px) {
@@ -149,7 +166,7 @@ html[lang="he"] .class-tab { font-family: var(--font-head-he); letter-spacing: 0
 
 /* ---------- Gear ---------- */
 .gear-filters { display: flex; gap: 14px; flex-wrap: wrap; margin: 16px 0; font-size: 0.85rem; color: var(--text-dim); }
-.gear-filters select { background: var(--bg-panel); color: var(--text); border: 1px solid rgba(201,162,74,0.35); border-radius: 4px; padding: 6px 10px; margin-inline-start: 6px; }
+.gear-filters .styled-select { margin-inline-start: 6px; }
 .gear-table .gear-icon-cell { width: 44px; padding: 4px 10px; }
 .gear-icon-btn {
   background: none; border: 1px solid transparent; border-radius: 6px; padding: 3px; cursor: pointer;

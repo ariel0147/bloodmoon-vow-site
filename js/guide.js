@@ -176,6 +176,77 @@
     ]);
   }
 
+  /** A small canvas radar chart comparing all four classes' real base stats at a glance —
+   * the same STR/DEF/AGI/INT numbers shown per-class below, just overlaid for comparison. */
+  function renderClassRadar(data, lang) {
+    const mount = document.getElementById('classRadarMount');
+    mount.innerHTML = '';
+    mount.appendChild(el('h3', { style: 'margin-top:0' }, lang === 'he' ? 'השוואת סטטים בין המחלקות' : 'Class Stat Comparison'));
+    const size = 300;
+    const canvas = el('canvas', { width: String(size), height: String(size), class: 'class-radar-canvas' });
+    const wrap = el('div', { class: 'class-radar-wrap' }, [canvas]);
+    mount.appendChild(wrap);
+    const legend = el('div', { class: 'class-radar-legend' });
+    mount.appendChild(legend);
+
+    const classesInOrder = CLASS_ORDER.map((id) => data.classes.classes.find((c) => c.id === id)).filter(Boolean);
+    const maxStat = Math.max(...classesInOrder.flatMap((c) => STAT_KEYS.map((k) => c.baseStats[k])));
+    const rootStyle = getComputedStyle(document.documentElement);
+    const colorFor = (id) => rootStyle.getPropertyValue('--class-' + id).trim();
+
+    const ctx = canvas.getContext('2d');
+    const cx = size / 2, cy = size / 2, radius = size * 0.32;
+    const axisCount = STAT_KEYS.length;
+    const angleFor = (i) => -Math.PI / 2 + (i * 2 * Math.PI) / axisCount;
+
+    [0.25, 0.5, 0.75, 1].forEach((f) => {
+      ctx.beginPath();
+      for (let i = 0; i <= axisCount; i++) {
+        const a = angleFor(i % axisCount);
+        const x = cx + Math.cos(a) * radius * f, y = cy + Math.sin(a) * radius * f;
+        if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+      }
+      ctx.strokeStyle = 'rgba(255,255,255,0.12)';
+      ctx.lineWidth = 1;
+      ctx.stroke();
+    });
+
+    ctx.fillStyle = 'rgba(232,236,245,0.85)';
+    ctx.font = '12px Inter, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    STAT_KEYS.forEach((k, i) => {
+      const a = angleFor(i);
+      ctx.strokeStyle = 'rgba(255,255,255,0.15)';
+      ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.cos(a) * radius, cy + Math.sin(a) * radius); ctx.stroke();
+      ctx.fillText(k, cx + Math.cos(a) * (radius + 18), cy + Math.sin(a) * (radius + 18));
+    });
+
+    classesInOrder.forEach((c) => {
+      const color = colorFor(c.id);
+      ctx.beginPath();
+      STAT_KEYS.forEach((k, i) => {
+        const v = c.baseStats[k] / maxStat;
+        const a = angleFor(i);
+        const x = cx + Math.cos(a) * radius * v, y = cy + Math.sin(a) * radius * v;
+        if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+      });
+      ctx.closePath();
+      ctx.fillStyle = color + '2e';
+      ctx.fill();
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 2;
+      ctx.stroke();
+    });
+
+    classesInOrder.forEach((c) => {
+      legend.appendChild(el('span', { class: 'class-radar-chip' }, [
+        el('span', { class: 'class-radar-dot', style: `background:${colorFor(c.id)}` }),
+        pick(c.name, lang),
+      ]));
+    });
+  }
+
   function renderClasses(data, lang, active) {
     renderClassTabs(data, lang, active);
     const mount = document.getElementById('classesMount');
@@ -185,8 +256,10 @@
     const maxStat = Math.max(...STAT_KEYS.map((k) => c.baseStats[k]));
 
     const panel = el('div', { class: 'class-panel active' });
+    const portrait = el('img', { src: `img/heroes/${active}.webp`, alt: pick(c.name, lang), width: '160', height: '240' });
+    window.BVCommon.attachTilt(portrait, { maxTilt: 10 });
     const head = el('div', { class: 'frame class-head' }, [
-      el('img', { src: `img/heroes/${active}.webp`, alt: pick(c.name, lang), width: '160', height: '240' }),
+      portrait,
       el('div', {}, [
         el('h3', {}, pick(c.name, lang)),
         el('p', { style: 'color:var(--gold)' }, pick(c.tagline, lang)),
@@ -212,6 +285,18 @@
       STAT_KEYS.map((k) => `${pick(c.statNames[k], lang)} ${c.recommended[k]}`).join(' · ')));
 
     panel.appendChild(el('h3', {}, lang === 'he' ? 'מיומנויות' : 'Skills'));
+    const chain = el('div', { class: 'zone-path skill-chain' });
+    skillsForClass.slice().sort((a, b) => a.unlockLevel - b.unlockLevel).forEach((s) => {
+      const iconPath = data.iconManifest && data.iconManifest.skills[s.id];
+      chain.appendChild(el('div', { class: 'zone-path-node' }, [
+        iconPath ? el('img', { class: 'skill-chain-icon', src: 'img/' + iconPath, alt: '' }) : el('span', { class: 'zone-path-dot' }),
+        el('span', { class: 'zone-path-label' }, [
+          el('strong', {}, pick(s.name, lang)),
+          el('span', { class: 'zone-path-level' }, `Lv. ${s.unlockLevel}`),
+        ]),
+      ]));
+    });
+    panel.appendChild(chain);
     const table = el('table', { class: 'skill-table' });
     const thead = el('thead', {}, el('tr', {}, [
       el('th', {}, ''), el('th', {}, lang === 'he' ? 'מיומנות' : 'Skill'), el('th', {}, lang === 'he' ? 'רמה' : 'Lv'),
@@ -479,6 +564,7 @@
       applyCopy(data.copy, lang);
       renderZonePath(data, lang);
       renderZones(data, lang);
+      renderClassRadar(data, lang);
       renderClasses(data, lang, CLASS_ORDER[0]);
       renderGearRarity(data, lang);
       populateGearFilters(data, lang);
@@ -495,6 +581,7 @@
     document.getElementById('gearClassFilter').addEventListener('change', () => renderGearTable(data, BVI18n.getLang()));
     document.getElementById('gearSlotFilter').addEventListener('change', () => renderGearTable(data, BVI18n.getLang()));
     setupSearch();
+    window.BVCommon.mountScrollProgress();
 
     renderAllSections();
     document.addEventListener('bv:langchange', renderAllSections);

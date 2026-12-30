@@ -95,6 +95,7 @@ window.BVCommon = (function () {
       modal.querySelector('.bv-modal-backdrop').addEventListener('click', closeImageModal);
       modal.querySelector('.bv-modal-close').addEventListener('click', closeImageModal);
       document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeImageModal(); });
+      attachTilt(modal.querySelector('.bv-modal-img'), { maxTilt: 12 });
     }
     modal.querySelector('.bv-modal-img').src = src;
     modal.querySelector('.bv-modal-img').alt = title || '';
@@ -109,5 +110,42 @@ window.BVCommon = (function () {
     document.body.classList.remove('modal-open');
   }
 
-  return { fetchJSON, pick, el, mountFooter, mountBackToTop, mountScrollReveal, openImageModal, closeImageModal };
+  /** A light mouse-move tilt (rotateX/rotateY) for portraits/icons, skipped on touch devices
+   * (no hover) and when the visitor prefers reduced motion. `el` must sit inside a parent with
+   * CSS `perspective` set for the 3D effect to read. */
+  function attachTilt(target, opts) {
+    if (!target) return;
+    if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const tilt = (opts && opts.maxTilt) || 10;
+    const base = (opts && opts.baseTransform) || '';
+    target.classList.add('bv-tilt');
+    target.addEventListener('mousemove', (e) => {
+      const rect = target.getBoundingClientRect();
+      const x = (e.clientX - rect.left) / rect.width - 0.5;
+      const y = (e.clientY - rect.top) / rect.height - 0.5;
+      target.style.transform = `${base}rotateY(${(x * tilt).toFixed(2)}deg) rotateX(${(-y * tilt).toFixed(2)}deg)`;
+    });
+    target.addEventListener('mouseleave', () => { target.style.transform = ''; });
+  }
+
+  /** A thin fixed progress bar under the nav, filled by how far down the page the visitor has
+   * scrolled — for long pages like the game guide. Safe to call more than once. */
+  function mountScrollProgress() {
+    if (document.getElementById('bvScrollProgress')) return;
+    const fill = el('div', { class: 'bv-scroll-progress-fill' });
+    document.body.appendChild(el('div', { id: 'bvScrollProgress', class: 'bv-scroll-progress' }, [fill]));
+    function update() {
+      const h = document.documentElement;
+      const scrollable = h.scrollHeight - h.clientHeight;
+      fill.style.width = (scrollable > 0 ? Math.min(100, (h.scrollTop / scrollable) * 100) : 0) + '%';
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+  }
+
+  return {
+    fetchJSON, pick, el, mountFooter, mountBackToTop, mountScrollReveal, openImageModal, closeImageModal,
+    attachTilt, mountScrollProgress,
+  };
 })();

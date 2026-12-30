@@ -563,27 +563,55 @@
     });
   }
 
+  function showDataHealthBanner(data, lang) {
+    const mount = document.getElementById('dataHealthBanner');
+    if (!mount) return;
+    const required = ['zones', 'monsters', 'classes', 'skills', 'items', 'upgrades', 'resets', 'pets', 'quests', 'achievements'];
+    const missing = required.filter((k) => !data[k]);
+    mount.innerHTML = '';
+    if (!missing.length) return;
+    const banner = el('div', { class: 'frame empty-state', style: 'margin-bottom:20px' }, [
+      el('strong', {}, lang === 'he' ? 'חלק מהתוכן לא נטען' : 'Some content didn’t load'),
+      lang === 'he'
+        ? 'כנראה בעיית רשת זמנית. רענון הדף אמור לפתור את זה.'
+        : 'Likely a temporary connection hiccup — reloading the page should fix it.',
+    ]);
+    const btn = el('button', { type: 'button', class: 'btn btn-ghost', style: 'margin-top:12px' }, lang === 'he' ? 'רענן' : 'Reload');
+    btn.addEventListener('click', () => location.reload());
+    banner.appendChild(btn);
+    mount.appendChild(banner);
+  }
+
   async function main() {
     const data = await loadAll();
     if (!data.zones || !data.classes) return;
 
+    // One of the ~14 parallel fetches in loadAll() can occasionally fail on a flaky connection
+    // (loadAll() turns that into a null dataset rather than rejecting). A single unguarded render
+    // call throwing on a null dataset used to abort every section after it, leaving the rest of
+    // the page silently blank with no visible error -- wrap each section so the others still render.
+    function safeRender(name, fn) {
+      try { fn(); } catch (err) { console.error('[guide] ' + name + ' failed to render:', err); }
+    }
+
     function renderAllSections() {
       const lang = BVI18n.getLang();
       window.BVI18n.applyStrings(document.body);
-      applyCopy(data.copy, lang);
-      renderZonePath(data, lang);
-      renderZones(data, lang);
-      renderClassRadar(data, lang);
-      renderClasses(data, lang, CLASS_ORDER[0]);
-      renderGearRarity(data, lang);
-      populateGearFilters(data, lang);
-      renderGearTable(data, lang);
-      renderUpgrades(data, lang);
-      renderResetsKeep(data, lang);
-      renderPets(data, lang);
-      renderAchievements(data, lang);
-      renderStore(data, lang);
-      renderGlossary(data, lang);
+      showDataHealthBanner(data, lang);
+      safeRender('copy', () => applyCopy(data.copy, lang));
+      safeRender('zonePath', () => renderZonePath(data, lang));
+      safeRender('zones', () => renderZones(data, lang));
+      safeRender('classRadar', () => renderClassRadar(data, lang));
+      safeRender('classes', () => renderClasses(data, lang, CLASS_ORDER[0]));
+      safeRender('gearRarity', () => renderGearRarity(data, lang));
+      safeRender('gearFilters', () => populateGearFilters(data, lang));
+      safeRender('gearTable', () => renderGearTable(data, lang));
+      safeRender('upgrades', () => renderUpgrades(data, lang));
+      safeRender('resetsKeep', () => renderResetsKeep(data, lang));
+      safeRender('pets', () => renderPets(data, lang));
+      safeRender('achievements', () => renderAchievements(data, lang));
+      safeRender('store', () => renderStore(data, lang));
+      safeRender('glossary', () => renderGlossary(data, lang));
       window.BVCommon.mountScrollReveal();
     }
 

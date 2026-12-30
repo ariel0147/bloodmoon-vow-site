@@ -186,8 +186,24 @@ window.BVCommon = (function () {
     }, { passive: true });
   }
 
+  function mountBloodMoon() {
+    if (document.getElementById('bvBloodMoon')) return;
+    const moon = el('div', { id: 'bvBloodMoon' });
+    document.body.appendChild(moon);
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      let ticking = false;
+      function update() {
+        moon.style.setProperty('--moon-y', Math.min(70, window.scrollY * 0.05).toFixed(1) + 'px');
+        ticking = false;
+      }
+      window.addEventListener('scroll', () => {
+        if (!ticking) { requestAnimationFrame(update); ticking = true; }
+      }, { passive: true });
+    }
+  }
+
   return {
     fetchJSON, pick, el, mountFooter, mountBackToTop, mountScrollReveal, openImageModal, closeImageModal,
-    attachTilt, mountScrollProgress, mountMusicToggle, mountSpotlight,
+    attachTilt, mountScrollProgress, mountMusicToggle, mountSpotlight, mountBloodMoon,
   };
 })();

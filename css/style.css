@@ -44,11 +44,11 @@ body {
   padding-top: var(--nav-h);
   background:
     radial-gradient(ellipse 140% 120% at 50% 45%, transparent 55%, rgba(0,0,0,0.55) 100%),
-    radial-gradient(ellipse 900px 600px at 15% -5%, rgba(41,174,250,0.10), transparent 60%),
-    radial-gradient(ellipse 800px 500px at 100% 20%, rgba(142,20,36,0.12), transparent 60%),
-    radial-gradient(ellipse 900px 700px at 50% 100%, rgba(201,162,74,0.06), transparent 65%),
-    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/></svg>"),
-    var(--bg-deep);
+    radial-gradient(ellipse 900px 600px at 15% -5%, rgba(41,174,250,0.16), transparent 60%),
+    radial-gradient(ellipse 800px 500px at 100% 20%, rgba(142,20,36,0.2), transparent 60%),
+    radial-gradient(ellipse 900px 700px at 50% 100%, rgba(201,162,74,0.1), transparent 65%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.3'/></svg>"),
+    linear-gradient(170deg, #061024 0%, var(--bg-deep) 45%, #040b18 100%);
   background-attachment: fixed;
 }
 html[lang="he"] body { font-family: var(--font-body-he); }
@@ -87,6 +87,29 @@ section { padding: 64px 0; }
   .page-head::before { animation: moonPulse 6s ease-in-out infinite; }
 }
 @keyframes moonPulse { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
+
+/* ---------- Ambient blood moon (BVCommon.mountBloodMoon, every page) ----------
+   A CSS-shaded sphere, not a literal 3D/WebGL model -- this is a static HTML/CSS/JS site with
+   no 3D engine, so a real rendered model is out of scope, but layered radial-gradients convincingly
+   fake a lit, cratered orb. Fixed to the viewport (always "with you"), drifts a little further
+   down as you scroll for a sense of depth, and sits at z-index:-1 so it paints behind every
+   section's own content but in front of the body's own background layers. */
+#bvBloodMoon {
+  position: fixed; top: 9%; inset-inline-end: -70px; width: 240px; height: 240px; border-radius: 50%;
+  pointer-events: none; z-index: -1; opacity: 0.6;
+  background:
+    radial-gradient(circle at 32% 28%, rgba(255,140,130,0.95), rgba(224,42,58,0.6) 38%, rgba(74,10,16,0.88) 68%, rgba(1,7,21,0.96) 100%);
+  box-shadow:
+    0 0 90px 24px rgba(224,42,58,0.3),
+    inset -22px -22px 55px rgba(0,0,0,0.65),
+    inset 12px 12px 34px rgba(255,190,180,0.22);
+  transform: translateY(var(--moon-y, 0px));
+}
+@media (max-width: 860px) { #bvBloodMoon { width: 130px; height: 130px; top: 7%; inset-inline-end: -36px; opacity: 0.5; } }
+@media (prefers-reduced-motion: no-preference) {
+  #bvBloodMoon { animation: bloodMoonFloat 11s ease-in-out infinite; }
+}
+@keyframes bloodMoonFloat { 0%, 100% { margin-top: 0; } 50% { margin-top: 16px; } }
 
 /* ---------- Mouse-tilt portraits ---------- */
 .bv-tilt { transition: transform .15s ease-out; transform-style: preserve-3d; will-change: transform; }
@@ -318,6 +341,22 @@ footer a { color: var(--text-dim); text-decoration: underline; }
 @keyframes skeletonShimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
 .empty-state { text-align: center; padding: 36px 20px; color: var(--text-dim); }
 .empty-state strong { display: block; color: var(--gold-bright); margin-bottom: 6px; font-size: 1rem; }
+
+/* ---------- Buttons (shared across every page) ---------- */
+.btn {
+  display: inline-block; padding: 12px 22px; border-radius: 6px; font-weight: 700; text-decoration: none;
+  font-size: 0.9rem; letter-spacing: 0.03em; transition: transform .15s ease, box-shadow .2s ease, filter .2s ease;
+  border: none; cursor: pointer; font-family: inherit;
+}
+.btn-gold {
+  background: linear-gradient(180deg, var(--gold-bright), var(--gold));
+  color: #1a1406; box-shadow: inset 0 1px 0 rgba(255,255,255,0.5), 0 6px 16px rgba(201,162,74,0.35);
+}
+.btn-gold:hover { transform: translateY(-2px); box-shadow: inset 0 1px 0 rgba(255,255,255,0.5), 0 10px 22px rgba(201,162,74,0.5); filter: brightness(1.05); }
+.btn-ghost {
+  border: 1px solid rgba(201,162,74,0.5); color: var(--gold-bright); background: rgba(240,213,138,0.04);
+}
+.btn-ghost:hover { transform: translateY(-2px); background: rgba(240,213,138,0.1); box-shadow: 0 8px 18px rgba(0,0,0,0.3); }
 .rarity-common { color: var(--rarity-common); }
 .rarity-rare { color: var(--rarity-rare); }
 .rarity-epic { color: var(--rarity-epic); }

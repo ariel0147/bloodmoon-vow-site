@@ -81,6 +81,7 @@
     window.BVCommon.mountMusicToggle();
     window.BVCommon.mountSpotlight();
     window.BVCommon.mountBloodMoon();
+    window.BVCommon.mountAtmosphere();
 
     document.addEventListener('bv:langchange', () => {
       window.BVI18n.applyStrings(mount);

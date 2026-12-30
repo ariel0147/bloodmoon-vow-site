@@ -115,7 +115,7 @@
       const boss = (monstersByZone[z.id] || []).find((m) => m.isBoss);
       if (boss) {
         const title = pick(boss.titleLocalized, lang) || pick(boss.name, lang);
-        const bc = el('div', { class: 'frame boss-card', 'data-search-name': title.toLowerCase() });
+        const bc = el('div', { class: 'frame frame-sigil boss-card', 'data-search-name': title.toLowerCase() });
         bc.appendChild(imgFrame(monsterImg(boss.id, data.monsterManifest), title, 420, 'boss-img'));
         const body = el('div', { class: 'boss-body' });
         body.appendChild(el('h4', {}, title));
@@ -258,7 +258,7 @@
     const panel = el('div', { class: 'class-panel active' });
     const portrait = el('img', { src: `img/heroes/${active}.webp`, alt: pick(c.name, lang), width: '160', height: '240' });
     window.BVCommon.attachTilt(portrait, { maxTilt: 10 });
-    const head = el('div', { class: 'frame class-head' }, [
+    const head = el('div', { class: 'frame frame-sigil class-head' }, [
       portrait,
       el('div', {}, [
         el('h3', {}, pick(c.name, lang)),

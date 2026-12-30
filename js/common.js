@@ -32,6 +32,13 @@ window.BVCommon = (function () {
     mount.innerHTML = `
       <footer>
         <div class="wrap">
+          <div class="footer-sigil">◆</div>
+          <div class="footer-classes">
+            <img src="img/heroes/warrior.webp" alt="Warrior" loading="lazy">
+            <img src="img/heroes/mage.webp" alt="Mage" loading="lazy">
+            <img src="img/heroes/archer.webp" alt="Archer" loading="lazy">
+            <img src="img/heroes/assassin.webp" alt="Assassin" loading="lazy">
+          </div>
           <p data-i18n="footer.rights"></p>
           <p><a href="https://ariel0147.github.io/bloodmoon-vow-privacy/" data-i18n="footer.privacy"></a></p>
         </div>
@@ -202,8 +209,33 @@ window.BVCommon = (function () {
     }
   }
 
+  function mountAtmosphere() {
+    if (document.getElementById('bvAtmosphere')) return;
+    document.body.appendChild(el('div', { id: 'bvAtmosphere' }));
+  }
+
+  /** A handful of embers drifting up through `container` (the hero, usually) — randomized so
+   * they don't look like a single repeating sprite. Skips entirely under reduced motion since
+   * the CSS animation is already gated the same way; no point creating dead nodes. */
+  function mountEmbers(container, count) {
+    if (!container || container.querySelector('.ember')) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    for (let i = 0; i < (count || 14); i++) {
+      const left = (Math.random() * 100).toFixed(1) + '%';
+      const duration = (6 + Math.random() * 5).toFixed(1) + 's';
+      const delay = (Math.random() * 10).toFixed(1) + 's';
+      const drift = Math.round((Math.random() - 0.5) * 60) + 'px';
+      const scale = (0.6 + Math.random() * 0.9).toFixed(2);
+      container.appendChild(el('div', {
+        class: 'ember',
+        style: `left:${left}; --ember-drift:${drift}; animation-duration:${duration}; animation-delay:${delay}; transform: scale(${scale});`,
+      }));
+    }
+  }
+
   return {
     fetchJSON, pick, el, mountFooter, mountBackToTop, mountScrollReveal, openImageModal, closeImageModal,
     attachTilt, mountScrollProgress, mountMusicToggle, mountSpotlight, mountBloodMoon,
+    mountAtmosphere, mountEmbers,
   };
 })();

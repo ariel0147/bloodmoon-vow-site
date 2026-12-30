@@ -44,13 +44,9 @@ body {
   padding-top: var(--nav-h);
   background:
     radial-gradient(ellipse 140% 120% at 50% 45%, transparent 50%, rgba(0,0,0,0.5) 100%),
-    radial-gradient(ellipse 1000px 700px at 12% -5%, rgba(41,174,250,0.22), transparent 62%),
-    radial-gradient(ellipse 900px 600px at 100% 15%, rgba(176,26,42,0.26), transparent 62%),
-    radial-gradient(ellipse 1000px 800px at 50% 105%, rgba(201,162,74,0.14), transparent 68%),
-    radial-gradient(ellipse 700px 500px at 60% 45%, rgba(94,38,140,0.1), transparent 70%),
     url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/></svg>"),
     linear-gradient(170deg, #0a1530 0%, #0d1226 40%, var(--bg-deep) 75%, #050a18 100%);
-  background-blend-mode: normal, normal, normal, normal, normal, overlay, normal;
+  background-blend-mode: normal, overlay, normal;
   background-attachment: fixed;
 }
 html[lang="he"] body { font-family: var(--font-body-he); }
@@ -113,6 +109,66 @@ section { padding: 64px 0; }
 }
 @keyframes bloodMoonFloat { 0%, 100% { margin-top: 0; } 50% { margin-top: 16px; } }
 
+/* ---------- Living atmosphere (BVCommon.mountAtmosphere, every page) ----------
+   The three color glows used to be static layers on body's own background; pulled out into
+   their own slowly-drifting element so the world feels alive rather than painted-on-once. Moves
+   a few percent over a long (36s) loop -- too slow to be distracting, enough to read as weather
+   or ambient magic shifting through the scene. */
+#bvAtmosphere {
+  position: fixed; inset: -12%; z-index: -2; pointer-events: none;
+  background:
+    radial-gradient(ellipse 1000px 700px at 15% 0%, rgba(41,174,250,0.22), transparent 62%),
+    radial-gradient(ellipse 900px 600px at 95% 20%, rgba(176,26,42,0.26), transparent 62%),
+    radial-gradient(ellipse 1000px 800px at 50% 100%, rgba(201,162,74,0.14), transparent 68%),
+    radial-gradient(ellipse 700px 500px at 60% 45%, rgba(94,38,140,0.12), transparent 70%);
+}
+@media (prefers-reduced-motion: no-preference) {
+  #bvAtmosphere { animation: atmosphereDrift 36s ease-in-out infinite alternate; }
+}
+@keyframes atmosphereDrift {
+  0% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(1.5%, -2%) scale(1.03); }
+  100% { transform: translate(-2%, 1%) scale(1); }
+}
+
+/* ---------- Drifting embers (BVCommon.mountEmbers, hero section only) ---------- */
+.ember {
+  position: absolute; bottom: -20px; width: 4px; height: 4px; border-radius: 50%;
+  background: radial-gradient(circle, #ffd27a, var(--blood-bright) 70%, transparent 100%);
+  box-shadow: 0 0 6px 1px rgba(224,42,58,0.7); pointer-events: none; opacity: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ember { animation: emberRise linear infinite; }
+}
+@keyframes emberRise {
+  0% { transform: translateY(0) translateX(0); opacity: 0; }
+  10% { opacity: 0.9; }
+  100% { transform: translateY(-420px) translateX(var(--ember-drift, 20px)); opacity: 0; }
+}
+
+/* ---------- Candlelit corner brackets ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .frame-corner { animation: cornerFlicker 5s ease-in-out infinite; }
+  .frame-corner.tr, .img-frame .frame-corner.tr { animation-delay: .6s; }
+  .frame-corner.bl, .img-frame .frame-corner.bl { animation-delay: 1.3s; }
+  .frame-corner.br, .img-frame .frame-corner.br { animation-delay: 2.1s; }
+}
+@keyframes cornerFlicker {
+  0%, 100% { opacity: 0.85; }
+  40% { opacity: 0.85; }
+  45% { opacity: 0.55; }
+  50% { opacity: 0.9; }
+  78% { opacity: 0.7; }
+  82% { opacity: 0.85; }
+}
+
+/* ---------- Themed scrollbar ---------- */
+html { scrollbar-width: thin; scrollbar-color: var(--gold) var(--bg-panel); }
+::-webkit-scrollbar { width: 11px; height: 11px; }
+::-webkit-scrollbar-track { background: var(--bg-panel); }
+::-webkit-scrollbar-thumb { background: linear-gradient(var(--gold), var(--azure-glow)); border-radius: 6px; border: 2px solid var(--bg-panel); }
+::-webkit-scrollbar-thumb:hover { background: var(--gold-bright); }
+
 /* ---------- Mouse-tilt portraits ---------- */
 .bv-tilt { transition: transform .15s ease-out; transform-style: preserve-3d; will-change: transform; }
 
@@ -130,6 +186,14 @@ section { padding: 64px 0; }
 }
 html[dir="rtl"] .styled-select { background-position: left 10px center; padding: 7px 12px 7px 28px; }
 .styled-select:hover, .styled-select:focus { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(201,162,74,0.15); outline: none; }
+
+/* ---------- Corner sigil (a few showcase panels only, not every .frame) ---------- */
+.frame-sigil::before {
+  content: '\25C6'; position: absolute; top: -10px; left: 50%; transform: translateX(-50%);
+  width: 19px; height: 19px; display: flex; align-items: center; justify-content: center;
+  font-size: 0.68rem; color: var(--gold); background: var(--bg-deep);
+  border: 1px solid rgba(201,162,74,0.55); border-radius: 50%; z-index: 1;
+}
 
 /* ---------- Scroll reveal ---------- */
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
@@ -311,8 +375,22 @@ html[lang="he"] .submenu a { font-size: 0.9rem; }
 }
 
 /* ---------- Footer ---------- */
-footer { border-top: 1px solid rgba(201,162,74,0.25); padding: 28px 0 40px; text-align: center; color: var(--text-dim); font-size: 0.85rem; }
+footer {
+  position: relative; border-top: 1px solid rgba(201,162,74,0.25); padding: 34px 0 40px;
+  text-align: center; color: var(--text-dim); font-size: 0.85rem;
+}
+footer::before {
+  content: ''; position: absolute; top: -1px; left: 50%; transform: translateX(-50%);
+  width: 160px; height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
 footer a { color: var(--text-dim); text-decoration: underline; }
+.footer-sigil { color: var(--gold); font-size: 0.75rem; opacity: 0.8; margin-bottom: 14px; }
+.footer-classes { display: flex; justify-content: center; gap: 10px; margin-bottom: 16px; }
+.footer-classes img {
+  width: 34px; height: 34px; border-radius: 50%; object-fit: cover;
+  border: 1px solid rgba(201,162,74,0.35); opacity: 0.8; transition: opacity .2s ease, transform .2s ease, border-color .2s ease;
+}
+.footer-classes img:hover { opacity: 1; transform: translateY(-2px); border-color: var(--gold); }
 
 /* ---------- Buttons / badges ---------- */
 .badge {

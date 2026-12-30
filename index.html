@@ -136,7 +136,7 @@
 
 <section class="news-preview">
   <div class="wrap">
-    <div class="frame news-preview-card">
+    <div class="frame frame-sigil news-preview-card">
       <div class="frame-corner tl"></div><div class="frame-corner tr"></div>
       <div class="frame-corner bl"></div><div class="frame-corner br"></div>
       <span class="status-tag tag-improve" id="previewTag">UPDATE</span>
@@ -272,6 +272,7 @@
       img.style.cursor = 'zoom-in';
       img.addEventListener('click', () => BVCommon.openImageModal({ src: img.src, title: img.alt }));
     });
+    BVCommon.mountEmbers(document.querySelector('.hero'));
   })();
 
   // Ambient title-theme music, off by default -- only starts on an explicit click (satisfies

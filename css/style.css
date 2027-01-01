@@ -131,6 +131,29 @@ section { padding: 64px 0; }
   100% { transform: translate(-2%, 1%) scale(1); }
 }
 
+/* ---------- Crimson storm lightning (BVCommon.mountLightning, every page) ----------
+   Two thin jagged bolts plus a soft full-screen wash, all opacity-only (compositor-friendly,
+   no layout/paint cost beyond the initial paint) and irregular-feeling without any JS timer: one
+   long keyframe loop with short, unevenly-spaced spikes reads as a storm rather than a strobe.
+   Sits with the atmosphere layer (z-index:-2), behind every .frame panel, so it never washes out
+   text. Skipped entirely under reduced motion, same gating convention as the rest of this file. */
+#bvLightning {
+  position: fixed; inset: 0; z-index: -2; pointer-events: none; opacity: 0;
+  background:
+    linear-gradient(115deg, transparent 46%, rgba(255,210,205,0.9) 49.3%, rgba(224,42,58,0.5) 50.2%, transparent 53%),
+    linear-gradient(100deg, transparent 68%, rgba(255,210,205,0.75) 70.4%, rgba(224,42,58,0.4) 71.1%, transparent 74%),
+    radial-gradient(ellipse 1400px 900px at 50% -10%, rgba(224,42,58,0.35), transparent 60%);
+}
+@media (prefers-reduced-motion: no-preference) {
+  #bvLightning { animation: lightningStorm 14s linear infinite; }
+}
+@keyframes lightningStorm {
+  0%, 100% { opacity: 0; }
+  2% { opacity: 0.8; } 2.6% { opacity: 0.1; } 3% { opacity: 0.55; } 3.4% { opacity: 0; }
+  34% { opacity: 0; } 34.5% { opacity: 0.9; } 35% { opacity: 0.15; } 35.6% { opacity: 0; }
+  71% { opacity: 0; } 71.4% { opacity: 0.6; } 72% { opacity: 0; } 72.6% { opacity: 0.4; } 73.1% { opacity: 0; }
+}
+
 /* ---------- Drifting embers (BVCommon.mountEmbers, hero section only) ---------- */
 .ember {
   position: absolute; bottom: -20px; width: 4px; height: 4px; border-radius: 50%;

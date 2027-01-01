@@ -12,7 +12,10 @@
 <link rel="apple-touch-icon" href="img/icon.png">
 <link rel="stylesheet" href="css/style.css">
 <style>
-  .hero { position: relative; min-height: calc(100vh - var(--nav-h)); display: flex; overflow: hidden; }
+  /* Full-bleed: the nav is fixed with a transparent background until scrolled, so pulling the hero
+     up by --nav-h and padding it back down the same amount lets the key-art paint behind the nav
+     for true max-viewport coverage, while hero content still clears the nav's own height. */
+  .hero { position: relative; min-height: 100vh; margin-top: calc(-1 * var(--nav-h)); padding-top: var(--nav-h); display: flex; overflow: hidden; }
   .hero::before {
     content: ''; position: absolute; left: 0; right: 0; top: -60px; bottom: -60px;
     background: center / cover no-repeat url('img/keyart-bg.webp');
@@ -70,9 +73,24 @@
     perspective: 700px;
   }
   .class-card:hover { transform: translateY(-5px); box-shadow: 0 16px 30px rgba(0,0,0,0.45); }
-  .class-card img { width: 100%; display: block; aspect-ratio: 2/3; object-fit: cover; transition: transform .35s ease; }
+  /* Section-linked 3D hero: a class-colored glow recedes behind the portrait (translateZ, within
+     .class-card's own perspective) so tilting or hovering reads as two separated depth layers, not
+     a flat image. Stays inside the card's own bounds (overflow:hidden clips the frame to .frame's
+     rounded corners), so the glow bleeds only a little rather than past the edges. */
+  .class-card::before {
+    content: ''; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+    background: radial-gradient(ellipse 72% 60% at 50% 34%, var(--card-glow, rgba(201,162,74,0.4)), transparent 72%);
+    opacity: 0.5; transform: translateZ(-50px) scale(1.12);
+    transition: opacity .3s ease, transform .3s ease;
+  }
+  .class-card:hover::before { opacity: 0.85; transform: translateZ(-80px) scale(1.2); }
+  .class-card.warrior { --card-glow: rgba(111,163,255,0.4); }
+  .class-card.mage { --card-glow: rgba(169,139,255,0.4); }
+  .class-card.archer { --card-glow: rgba(159,214,90,0.4); }
+  .class-card.assassin { --card-glow: rgba(255,107,122,0.4); }
+  .class-card img { position: relative; z-index: 1; width: 100%; display: block; aspect-ratio: 2/3; object-fit: cover; transition: transform .35s ease; }
   .class-card:hover img { transform: scale(1.05); }
-  .class-card .cc-body { padding: 16px; position: relative; }
+  .class-card .cc-body { padding: 16px; position: relative; z-index: 2; }
   .class-card h3 { margin: 0 0 4px; font-size: 1.05rem; letter-spacing: 0.08em; }
   .class-card p { margin: 0; color: var(--text-dim); font-size: 0.85rem; }
   .class-card.warrior h3 { color: var(--class-warrior); }
@@ -92,14 +110,70 @@
   html[lang="he"] .feature h3 { font-family: var(--font-head-he); }
   .feature p { margin: 0; color: var(--text-dim); font-size: 0.92rem; }
 
-  .shots { display: flex; gap: 14px; overflow-x: auto; padding: 4px 0 18px; scroll-snap-type: x mandatory; }
-  .shots::-webkit-scrollbar { height: 8px; }
-  .shots::-webkit-scrollbar-thumb { background: var(--bg-panel-hi); border-radius: 4px; }
-  .shots img {
-    scroll-snap-align: start; height: 220px; border-radius: 8px; border: 1px solid rgba(201,162,74,0.3); flex: 0 0 auto;
+  /* ---------- "The Device": a 3D projector gallery for the 8 real screenshots ----------
+     Desktop + fine pointer + motion-ok: a dark arcane pedestal projects the same 8 screenshots
+     floating in a slow auto-rotating ring above it — CSS 3D only (perspective/preserve-3d/rotateY),
+     no WebGL, matching this site's established no-3D-engine architecture (see common.js
+     mountBloodMoon's own comment). Everyone else (mobile, coarse pointer, reduced motion): the
+     exact same <button><img></button> elements fall back to the plain flat scroll-snap row this
+     section always used — one DOM, one set of image requests, only CSS decides the layout, so the
+     heavier 3D variant never even reaches a low-power device's compositor. */
+  .projector { position: relative; }
+  .projector-base { display: none; }
+  .projector-stage { position: static; }
+  .projector-ring { display: flex; gap: 14px; overflow-x: auto; padding: 4px 0 18px; scroll-snap-type: x mandatory; }
+  .projector-ring::-webkit-scrollbar { height: 8px; }
+  .projector-ring::-webkit-scrollbar-thumb { background: var(--bg-panel-hi); border-radius: 4px; }
+  .projector-item {
+    scroll-snap-align: start; flex: 0 0 auto; display: block; cursor: zoom-in;
+    border: 1px solid rgba(201,162,74,0.3); border-radius: 8px; overflow: hidden; padding: 0; background: none;
     box-shadow: 0 10px 24px rgba(0,0,0,0.4); transition: transform .2s ease, border-color .2s ease;
   }
-  .shots img:hover { transform: translateY(-3px) scale(1.02); border-color: var(--gold); }
+  .projector-item img { height: 220px; width: auto; display: block; }
+  .projector-item:hover, .projector-item:focus-visible { transform: translateY(-3px) scale(1.02); border-color: var(--gold); }
+  .projector-item:focus-visible { outline: 2px solid var(--azure-glow); outline-offset: 2px; }
+
+  @media (min-width: 861px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    /* .projector-stage reserves real flow height (items/base are all absolutely positioned and
+       otherwise contribute none) so the section after this one starts below the floating gallery
+       instead of the next section's own content landing where the images still visually sit.
+       padding-top shifts the anchor down from the stage's own top edge so items (whose -95px top
+       margin centers them on the anchor) never bleed above the reserved box either. */
+    .projector-stage { position: relative; width: 1px; height: 330px; padding-top: 110px; margin: 0 auto; perspective: 1100px; }
+    .projector-base {
+      display: block; position: absolute; top: 210px; left: 50%; transform: translateX(-50%); z-index: 0;
+      width: 340px; height: 86px; border-radius: 50%; pointer-events: none;
+      background: radial-gradient(ellipse at center, var(--bg-panel-hi) 0%, var(--bg-deep) 62%, transparent 75%);
+      border: 1px solid rgba(201,162,74,0.5);
+      box-shadow: 0 1px 0 rgba(240,213,138,0.3) inset, 0 16px 34px rgba(0,0,0,0.6);
+    }
+    .projector-base::before {
+      content: ''; position: absolute; left: 50%; bottom: 92%; transform: translateX(-50%); z-index: 0;
+      width: 230px; height: 300px;
+      background: linear-gradient(0deg, rgba(41,174,250,0.26), rgba(41,174,250,0.05) 65%, transparent 100%);
+      clip-path: polygon(40% 100%, 60% 100%, 100% 0%, 0% 0%);
+    }
+    .projector-ring {
+      display: block; overflow: visible; padding: 0; scroll-snap-type: none;
+      position: absolute; top: 0; left: 0; transform-style: preserve-3d;
+      animation: projectorSpin 50s linear infinite;
+    }
+    .projector-stage:hover .projector-ring, .projector-stage:focus-within .projector-ring { animation-play-state: paused; }
+    .projector-item {
+      position: absolute; top: 0; left: 0; margin: -95px 0 0 -125px; z-index: 1;
+      width: 250px; backface-visibility: hidden; box-shadow: 0 16px 34px rgba(0,0,0,0.55);
+    }
+    .projector-item img { height: 188px; width: 250px; object-fit: cover; }
+    .projector-item:nth-child(1) { transform: rotateY(0deg) translateZ(310px); }
+    .projector-item:nth-child(2) { transform: rotateY(45deg) translateZ(310px); }
+    .projector-item:nth-child(3) { transform: rotateY(90deg) translateZ(310px); }
+    .projector-item:nth-child(4) { transform: rotateY(135deg) translateZ(310px); }
+    .projector-item:nth-child(5) { transform: rotateY(180deg) translateZ(310px); }
+    .projector-item:nth-child(6) { transform: rotateY(225deg) translateZ(310px); }
+    .projector-item:nth-child(7) { transform: rotateY(270deg) translateZ(310px); }
+    .projector-item:nth-child(8) { transform: rotateY(315deg) translateZ(310px); }
+  }
+  @keyframes projectorSpin { from { transform: rotateY(0deg); } to { transform: rotateY(360deg); } }
 
   .cta { text-align: center; }
   .cta p { color: var(--text-dim); max-width: 480px; margin: 14px auto 0; }
@@ -215,15 +289,20 @@
       <h2 data-i18n="home.shots.title"></h2>
       <p data-i18n="home.shots.desc"></p>
     </div>
-    <div class="shots">
-      <img src="img/shots/01-title.webp" alt="Title screen" loading="lazy">
-      <img src="img/shots/02-character-select.webp" alt="Character select" loading="lazy">
-      <img src="img/shots/03-combat.webp" alt="Combat" loading="lazy">
-      <img src="img/shots/04-boss.webp" alt="Boss fight" loading="lazy">
-      <img src="img/shots/05-forge.webp" alt="Gear upgrade" loading="lazy">
-      <img src="img/shots/06-map.webp" alt="World map" loading="lazy">
-      <img src="img/shots/07-achievements.webp" alt="Achievements" loading="lazy">
-      <img src="img/shots/08-store-vip.webp" alt="VIP store" loading="lazy">
+    <div class="projector">
+      <div class="projector-stage">
+        <div class="projector-base" aria-hidden="true"></div>
+        <div class="projector-ring" id="projectorRing">
+          <button type="button" class="projector-item"><img src="img/shots/01-title.webp" alt="Title screen" loading="lazy"></button>
+          <button type="button" class="projector-item"><img src="img/shots/02-character-select.webp" alt="Character select" loading="lazy"></button>
+          <button type="button" class="projector-item"><img src="img/shots/03-combat.webp" alt="Combat" loading="lazy"></button>
+          <button type="button" class="projector-item"><img src="img/shots/04-boss.webp" alt="Boss fight" loading="lazy"></button>
+          <button type="button" class="projector-item"><img src="img/shots/05-forge.webp" alt="Gear upgrade" loading="lazy"></button>
+          <button type="button" class="projector-item"><img src="img/shots/06-map.webp" alt="World map" loading="lazy"></button>
+          <button type="button" class="projector-item"><img src="img/shots/07-achievements.webp" alt="Achievements" loading="lazy"></button>
+          <button type="button" class="projector-item"><img src="img/shots/08-store-vip.webp" alt="VIP store" loading="lazy"></button>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -268,9 +347,12 @@
     document.querySelectorAll('.class-card img').forEach((img) => {
       BVCommon.attachTilt(img, { maxTilt: 8, baseTransform: 'scale(1.05) ' });
     });
-    document.querySelectorAll('.shots img').forEach((img) => {
-      img.style.cursor = 'zoom-in';
-      img.addEventListener('click', () => BVCommon.openImageModal({ src: img.src, title: img.alt }));
+    // The projector gallery's items are real <button>s (native Enter/Space activation, focus-visible
+    // outline) in both the flat and the rotating-3D CSS variant — one listener covers both.
+    document.querySelectorAll('.projector-item').forEach((btn) => {
+      const img = btn.querySelector('img');
+      btn.setAttribute('aria-label', img.alt);
+      btn.addEventListener('click', () => BVCommon.openImageModal({ src: img.src, title: img.alt }));
     });
     BVCommon.mountEmbers(document.querySelector('.hero'));
   })();

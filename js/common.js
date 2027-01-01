@@ -214,6 +214,13 @@ window.BVCommon = (function () {
     document.body.appendChild(el('div', { id: 'bvAtmosphere' }));
   }
 
+  /** Intermittent crimson lightning inside the storm clouds (site-wide, like the blood moon and
+   * atmosphere it sits alongside). Pure CSS keyframe, no JS timer — this just mounts the node. */
+  function mountLightning() {
+    if (document.getElementById('bvLightning')) return;
+    document.body.appendChild(el('div', { id: 'bvLightning' }));
+  }
+
   /** A handful of embers drifting up through `container` (the hero, usually) — randomized so
    * they don't look like a single repeating sprite. Skips entirely under reduced motion since
    * the CSS animation is already gated the same way; no point creating dead nodes. */
@@ -236,6 +243,6 @@ window.BVCommon = (function () {
   return {
     fetchJSON, pick, el, mountFooter, mountBackToTop, mountScrollReveal, openImageModal, closeImageModal,
     attachTilt, mountScrollProgress, mountMusicToggle, mountSpotlight, mountBloodMoon,
-    mountAtmosphere, mountEmbers,
+    mountAtmosphere, mountEmbers, mountLightning,
   };
 })();

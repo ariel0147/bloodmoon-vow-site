@@ -1,0 +1,4 @@
+# Claude Code skill tooling: regenerable from skills-lock.json via `npx skills experimental_install`,
+# not worth committing (third-party assets, several MB) into this public static-site repo.
+.agents/
+.claude/

@@ -109,6 +109,29 @@ section { padding: 64px 0; }
 }
 @keyframes bloodMoonFloat { 0%, 100% { margin-top: 0; } 50% { margin-top: 16px; } }
 
+/* ---------- Real 3D blood moon (js/moon3d.js, homepage hero only) ----------
+   Same placement/float/glow as #bvBloodMoon above (that element doesn't mount on this page — see
+   its own early-return) so the two are visually interchangeable; only the sphere itself is now
+   actual lit 3D geometry instead of a radial-gradient illusion. */
+/* Deliberately `right`, not `inset-inline-end`: unlike the rest of this site's per-element RTL
+   handling, this flagship 3D moon stays anchored to the visual right in both languages (the
+   user's explicit call), rather than mirroring to the left under Hebrew. */
+/* z-index:0 (not -1 like #bvBloodMoon/#bvAtmosphere): on this page `.hero::before` — the
+   full-bleed key-art background — is itself a positioned element with no explicit z-index, which
+   places it one tier above anything at z-index:-1 regardless of DOM order, silently painting over
+   and fully hiding the moon behind the hero art. 0 sits below .hero-inner's real z-index:1 (the
+   hero's own text/art stay in front) but wins the tie against .hero::before's implicit tier since
+   this canvas is appended later in the document. */
+#bvMoon3D {
+  position: fixed; top: 9%; right: -70px; width: 240px; height: 240px;
+  pointer-events: none; z-index: 0;
+  filter: drop-shadow(0 0 50px rgba(224,42,58,0.3));
+}
+@media (max-width: 860px) { #bvMoon3D { width: 130px; height: 130px; top: 7%; right: -36px; } }
+@media (prefers-reduced-motion: no-preference) {
+  #bvMoon3D { animation: bloodMoonFloat 11s ease-in-out infinite; }
+}
+
 /* ---------- Living atmosphere (BVCommon.mountAtmosphere, every page) ----------
    The three color glows used to be static layers on body's own background; pulled out into
    their own slowly-drifting element so the world feels alive rather than painted-on-once. Moves
@@ -132,26 +155,52 @@ section { padding: 64px 0; }
 }
 
 /* ---------- Crimson storm lightning (BVCommon.mountLightning, every page) ----------
-   Two thin jagged bolts plus a soft full-screen wash, all opacity-only (compositor-friendly,
-   no layout/paint cost beyond the initial paint) and irregular-feeling without any JS timer: one
-   long keyframe loop with short, unevenly-spaced spikes reads as a storm rather than a strobe.
-   Sits with the atmosphere layer (z-index:-2), behind every .frame panel, so it never washes out
-   text. Skipped entirely under reduced motion, same gating convention as the rest of this file. */
-#bvLightning {
-  position: fixed; inset: 0; z-index: -2; pointer-events: none; opacity: 0;
-  background:
-    linear-gradient(115deg, transparent 46%, rgba(255,210,205,0.9) 49.3%, rgba(224,42,58,0.5) 50.2%, transparent 53%),
-    linear-gradient(100deg, transparent 68%, rgba(255,210,205,0.75) 70.4%, rgba(224,42,58,0.4) 71.1%, transparent 74%),
-    radial-gradient(ellipse 1400px 900px at 50% -10%, rgba(224,42,58,0.35), transparent 60%);
+   Two actual jagged bolt shapes (clip-path zigzags, a flash-icon silhouette reads too geometric,
+   so these are irregular multi-segment outlines) plus a soft full-screen sky wash, all
+   opacity-only (compositor-friendly, no layout/paint cost beyond the initial paint). Each bolt's
+   strike is a real double-flash (a near-instant rise, strong ease-out per emil-design-eng's
+   entrance token, then a slower decay) rather than a single linear blink. One long keyframe loop
+   with unevenly-spaced strikes reads as a storm, not a strobe, without any JS timer. Sits with the
+   atmosphere layer (z-index:-2), behind every .frame panel, so it never washes out text. Skipped
+   entirely under reduced motion, same gating convention as the rest of this file. */
+#bvLightning { position: fixed; inset: 0; z-index: -2; pointer-events: none; }
+#bvLightning .bv-wash {
+  position: absolute; inset: 0; opacity: 0;
+  background: radial-gradient(ellipse 1400px 900px at 50% -10%, rgba(224,42,58,0.38), transparent 60%);
+}
+#bvLightning .bv-bolt {
+  position: absolute; top: -6%; width: 16%; height: 58%; opacity: 0;
+  background: linear-gradient(180deg, #fff 0%, #ffe3dd 22%, rgba(224,42,58,0.95) 55%, rgba(224,42,58,0.4) 80%, transparent 100%);
+  filter: drop-shadow(0 0 10px rgba(255,200,195,0.85)) drop-shadow(0 0 26px rgba(224,42,58,0.6));
+  clip-path: polygon(50% 0%, 58% 14%, 46% 17%, 62% 33%, 50% 36%, 70% 52%, 54% 55%, 66% 70%, 48% 73%, 58% 100%, 38% 62%, 52% 59%, 30% 40%, 46% 37%, 34% 20%, 48% 17%);
+}
+#bvLightning .bv-bolt.b1 { left: 20%; transform: rotate(5deg); }
+#bvLightning .bv-bolt.b2 {
+  left: 66%; width: 11%; height: 42%; transform: rotate(-9deg);
+  clip-path: polygon(46% 0%, 58% 18%, 42% 22%, 64% 46%, 48% 50%, 90% 78%, 52% 74%, 62% 100%, 22% 64%, 44% 58%, 14% 28%, 44% 24%);
 }
 @media (prefers-reduced-motion: no-preference) {
-  #bvLightning { animation: lightningStorm 14s linear infinite; }
+  #bvLightning .bv-bolt.b1 { animation: boltStrikeA 14s linear infinite; }
+  #bvLightning .bv-bolt.b2 { animation: boltStrikeB 14s linear infinite; }
+  #bvLightning .bv-wash { animation: skyWash 14s linear infinite; }
 }
-@keyframes lightningStorm {
+/* Strong ease-out (emil-design-eng's --ease-out token) into each flash, a plain fade on the decay. */
+@keyframes boltStrikeA {
   0%, 100% { opacity: 0; }
-  2% { opacity: 0.8; } 2.6% { opacity: 0.1; } 3% { opacity: 0.55; } 3.4% { opacity: 0; }
-  34% { opacity: 0; } 34.5% { opacity: 0.9; } 35% { opacity: 0.15; } 35.6% { opacity: 0; }
-  71% { opacity: 0; } 71.4% { opacity: 0.6; } 72% { opacity: 0; } 72.6% { opacity: 0.4; } 73.1% { opacity: 0; }
+  2% { opacity: 0.95; animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1); }
+  2.4% { opacity: 0.15; } 2.7% { opacity: 0.8; } 3.3% { opacity: 0; }
+  34.5% { opacity: 0.85; animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1); } 35.2% { opacity: 0; }
+}
+@keyframes boltStrikeB {
+  0%, 100% { opacity: 0; }
+  2.1% { opacity: 0; } 2.3% { opacity: 0.7; animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1); } 2.9% { opacity: 0; }
+  71.4% { opacity: 0.9; animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1); } 71.8% { opacity: 0.1; } 72.1% { opacity: 0.6; } 72.7% { opacity: 0; }
+}
+@keyframes skyWash {
+  0%, 100% { opacity: 0; }
+  2% { opacity: 0.7; animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1); } 3.4% { opacity: 0; }
+  34.5% { opacity: 0.55; animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1); } 35.8% { opacity: 0; }
+  71.4% { opacity: 0.45; animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1); } 73% { opacity: 0; }
 }
 
 /* ---------- Drifting embers (BVCommon.mountEmbers, hero section only) ---------- */
@@ -234,6 +283,11 @@ html[dir="rtl"] .styled-select { background-position: left 10px center; padding:
   perspective: 600px;
 }
 .bv-modal-img { width: 160px; height: 160px; object-fit: contain; margin: 0 auto 14px; display: block; filter: drop-shadow(0 8px 20px rgba(0,0,0,0.5)); }
+/* Photos (real screenshots, not icons): drop the fixed 160px icon-zoom box for a large one sized
+   off the image's own aspect ratio, so a 16:9 screenshot reads clearly instead of letterboxing
+   into a small square. */
+.bv-modal-card.is-photo { max-width: min(92vw, 980px); }
+.bv-modal-card.is-photo .bv-modal-img { width: auto; height: auto; max-width: 100%; max-height: min(80vh, 760px); }
 .bv-modal-title { margin: 0 0 4px; font-size: 1.1rem; }
 .bv-modal-sub { margin: 0; color: var(--text-dim); font-size: 0.85rem; white-space: pre-line; }
 .bv-modal-close {

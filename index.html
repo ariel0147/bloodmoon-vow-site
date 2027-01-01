@@ -158,6 +158,13 @@
       position: absolute; top: 0; left: 0; transform-style: preserve-3d;
       animation: projectorSpin 50s linear infinite;
     }
+    /* Pulls the whole ring back along Z before it rotates, so even the item closest to the
+       camera never lands in front of its own native-resolution plane. Without this, perspective
+       projection of translateZ(310px) renders a front-facing item ~39% larger on screen than the
+       box it was rasterized at (1100/(1100-310)) — the browser upscales an already-painted raster,
+       which is what read as "blurry" (the carousel itself, not the click-to-inspect modal). With
+       the ring pulled back, the nearest item projects to ~96% of native size (downscale, crisp)
+       and every other angle is smaller still. */
     .projector-stage:hover .projector-ring, .projector-stage:focus-within .projector-ring { animation-play-state: paused; }
     .projector-item {
       position: absolute; top: 0; left: 0; margin: -95px 0 0 -125px; z-index: 1;
@@ -173,7 +180,10 @@
     .projector-item:nth-child(7) { transform: rotateY(270deg) translateZ(310px); }
     .projector-item:nth-child(8) { transform: rotateY(315deg) translateZ(310px); }
   }
-  @keyframes projectorSpin { from { transform: rotateY(0deg); } to { transform: rotateY(360deg); } }
+  @keyframes projectorSpin {
+    from { transform: translateZ(-360px) rotateY(0deg); }
+    to { transform: translateZ(-360px) rotateY(360deg); }
+  }
 
   .cta { text-align: center; }
   .cta p { color: var(--text-dim); max-width: 480px; margin: 14px auto 0; }
@@ -319,6 +329,11 @@
 
 <div id="site-footer"></div>
 
+<script>document.documentElement.dataset.moon3d = '1';</script>
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js" } }
+</script>
+<script type="module" src="js/moon3d.js"></script>
 <script src="js/i18n.js"></script>
 <script src="js/common.js"></script>
 <script src="js/nav.js"></script>
@@ -352,7 +367,7 @@
     document.querySelectorAll('.projector-item').forEach((btn) => {
       const img = btn.querySelector('img');
       btn.setAttribute('aria-label', img.alt);
-      btn.addEventListener('click', () => BVCommon.openImageModal({ src: img.src, title: img.alt }));
+      btn.addEventListener('click', () => BVCommon.openImageModal({ src: img.src, title: img.alt, photo: true }));
     });
     BVCommon.mountEmbers(document.querySelector('.hero'));
   })();

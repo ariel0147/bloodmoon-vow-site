@@ -85,8 +85,10 @@ window.BVCommon = (function () {
   }
 
   /** A small reusable lightbox for zooming in on a single image with a caption — used by the
-   * game guide's gear table so a 32px row icon can be inspected at full size. */
-  function openImageModal({ src, title, subtitle }) {
+   * game guide's gear table so a 32px row icon can be inspected at full size, and by the homepage
+   * gallery for full screenshots. `photo: true` (screenshots, real photos) drops the fixed 160px
+   * icon-zoom box for a large responsive one sized off the image's own aspect ratio instead. */
+  function openImageModal({ src, title, subtitle, photo }) {
     let modal = document.getElementById('bvModal');
     if (!modal) {
       modal = el('div', { id: 'bvModal', class: 'bv-modal', role: 'dialog', 'aria-modal': 'true' }, [
@@ -108,6 +110,7 @@ window.BVCommon = (function () {
     modal.querySelector('.bv-modal-img').alt = title || '';
     modal.querySelector('.bv-modal-title').textContent = title || '';
     modal.querySelector('.bv-modal-sub').textContent = subtitle || '';
+    modal.querySelector('.bv-modal-card').classList.toggle('is-photo', !!photo);
     modal.classList.add('open');
     document.body.classList.add('modal-open');
   }
@@ -195,6 +198,8 @@ window.BVCommon = (function () {
 
   function mountBloodMoon() {
     if (document.getElementById('bvBloodMoon')) return;
+    // The homepage mounts a real three.js moon instead (js/moon3d.js) — set before this runs.
+    if (document.documentElement.dataset.moon3d === '1') return;
     const moon = el('div', { id: 'bvBloodMoon' });
     document.body.appendChild(moon);
     if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -215,10 +220,15 @@ window.BVCommon = (function () {
   }
 
   /** Intermittent crimson lightning inside the storm clouds (site-wide, like the blood moon and
-   * atmosphere it sits alongside). Pure CSS keyframe, no JS timer — this just mounts the node. */
+   * atmosphere it sits alongside): two jagged bolts plus a sky wash. Pure CSS keyframes, no JS
+   * timer — this just mounts the nodes. */
   function mountLightning() {
     if (document.getElementById('bvLightning')) return;
-    document.body.appendChild(el('div', { id: 'bvLightning' }));
+    document.body.appendChild(el('div', { id: 'bvLightning' }, [
+      el('div', { class: 'bv-wash' }),
+      el('div', { class: 'bv-bolt b1' }),
+      el('div', { class: 'bv-bolt b2' }),
+    ]));
   }
 
   /** A handful of embers drifting up through `container` (the hero, usually) — randomized so
